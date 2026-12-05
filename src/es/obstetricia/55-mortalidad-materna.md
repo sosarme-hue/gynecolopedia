@@ -52,7 +52,7 @@ El informe *Trends in maternal mortality 2000 to 2023* (OMS, UNICEF, UNFPA, Banc
 ### En España
 
 - El **INE** registró una razón de **3,43 por 100.000 nacidos vivos en 2023** y de **5,03 en 2024** (indicador 3.1.1 de la Agenda 2030). Son cifras muy bajas en comparación internacional, pero con pocas muertes cualquier variación anual es grande.
-- Hay **infrarregistro**: un registro impulsado por el **Grupo Español de Seguridad Obstétrica** estimó para 2021 una razón de **13,76 por 100.000 partos**, frente a 3,26 en la cifra oficial de ese año. El registro cubrió aproximadamente un tercio de los nacimientos y muchas muertes por COVID-19 en embarazadas no se codificaron como maternas, por lo que debe interpretarse como un indicio, no como dato oficial.
+- Hay **infrarregistro**: un registro impulsado por el **Grupo Español de Seguridad Obstétrica** estimó para 2021 una razón de **13,76 por 100.000 partos**, frente a 3,26 en la cifra oficial publicada entonces; en julio de 2024 el INE recalculó la serie desde 2016 (incluyendo también las causas múltiples de defunción), por lo que las cifras antiguas y las actuales no son directamente comparables. El registro cubrió aproximadamente un tercio de los nacimientos y muchas muertes por COVID-19 en embarazadas no se codificaron como maternas, por lo que debe interpretarse como un indicio, no como dato oficial.
 - La causa del infrarregistro es conocida en todos los países: en el certificado de defunción no siempre consta el embarazo reciente. Por eso se recomiendan sistemas de **vigilancia confidencial** que crucen registros.
 
 ### En el Reino Unido
@@ -60,7 +60,7 @@ El informe *Trends in maternal mortality 2000 to 2023* (OMS, UNICEF, UNFPA, Banc
 El programa **MBRRACE-UK** (Universidad de Oxford) investiga de forma confidencial cada muerte materna desde hace décadas:
 
 - En **2022-2024**, la razón fue de **12,80 por 100.000 maternidades** (252 muertes), sin cambios significativos respecto a 2021-2023 (12,82) y un **20 % más alta que en 2009-2011**.
-- Las principales causas fueron la **trombosis y la tromboembolia**, seguidas de la **cardiopatía** y de las causas relacionadas con la **salud mental** (suicidio y consumo de sustancias).
+- El informe completo *Saving Lives, Improving Mothers' Care* (septiembre de 2026) señala que la **trombosis y la tromboembolia**, la **cardiopatía** y las causas **psiquiátricas** siguen entre las principales causas de muerte materna.
 - Las mujeres **negras** tuvieron una mortalidad casi **tres veces mayor** que las blancas, y las de las zonas más desfavorecidas, el **doble** que las de las menos desfavorecidas.
 
 ## Causas y factores de riesgo
@@ -156,7 +156,7 @@ Ver también [tratamiento de la hemorragia posparto](../../tratamientos/tratamie
 2. Instituto Nacional de Estadística. [Indicadores de la Agenda 2030. Indicador 3.1.1: tasa de mortalidad materna](https://www.ine.es/dyngs/ODS/es/indicador.htm?id=4848). Consultado en diciembre de 2026.
 3. Redacción Médica. [La mortalidad materna en España cuadruplica la cifra oficial del INE](https://www.redaccionmedica.com/secciones/sanidad-hoy/la-mortalidad-materna-en-espana-cuadruplica-la-cifra-oficial-del-ine-1524).
 4. MBRRACE-UK. [Maternal mortality 2022-2024: data brief](https://www.npeu.ox.ac.uk/mbrrace-uk/data-brief/maternal-mortality-2022-2024). Oxford: NPEU, Universidad de Oxford; enero de 2026.
-5. MBRRACE-UK. Saving Lives, Improving Mothers' Care. Oxford: NPEU, Universidad de Oxford; 2025 y 2026.
+5. MBRRACE-UK. [Saving Lives, Improving Mothers' Care: Confidential Enquiries into Maternal Deaths and Morbidity 2022-24](https://www.npeu.ox.ac.uk/mbrrace-uk/reports/maternal-reports/maternal-report-2022-2024). Oxford: NPEU, Universidad de Oxford; septiembre de 2026.
 6. Say L, et al. Global causes of maternal death: a WHO systematic analysis. *Lancet Glob Health*. 2014;2:e323-33.
 7. Thaddeus S, Maine D. Too far to walk: maternal mortality in context. *Soc Sci Med*. 1994;38:1091-110.
 8. WOMAN Trial Collaborators. Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN). *Lancet*. 2017;389:2105-16.

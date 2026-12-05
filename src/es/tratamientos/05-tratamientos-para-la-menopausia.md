@@ -39,14 +39,14 @@ Estrógeno (estradiol oral, en parche, gel o espray) y, si hay útero, un proges
 
 - **Eficacia:** reduce la frecuencia de los sofocos alrededor de un 75 % frente al placebo y mejora el sueño y la sequedad vaginal; previene las fracturas osteoporóticas.
 - **Riesgos:** trombosis venosa e ictus con la vía oral (menor o ausente con la transdérmica en estudios observacionales); aumento pequeño del riesgo de cáncer de mama con la combinada que crece con la duración (Collaborative Group, *Lancet*, 2019).
-- **Mensaje actual:** la posición de The Menopause Society (2022) y la NICE NG23, actualizada en noviembre de 2024 y en 2026, coinciden en que para la mayoría de las mujeres sintomáticas **menores de 60 años o en los 10 primeros años** tras la menopausia, los beneficios superan los riesgos. En noviembre de 2025 la FDA anunció la retirada del recuadro negro de advertencia de estos productos en Estados Unidos.
+- **Mensaje actual:** la posición de The Menopause Society (2022) y la NICE NG23, actualizada en noviembre de 2024 y en 2026, coinciden en que, para la mayoría de las mujeres sintomáticas **menores de 60 años o en los 10 primeros años** tras la menopausia, los beneficios superan los riesgos. En noviembre de 2025 la FDA anunció la retirada del recuadro negro de advertencia de estos productos en Estados Unidos.
 
 ### Fármacos no hormonales
 
 | Fármaco | Mecanismo | Datos de eficacia | Precauciones |
 |---|---|---|---|
-| **Fezolinetant** | Antagonista del receptor NK3 | Ensayos SKYLIGHT 1 y 2 (2023): menos sofocos que el placebo a las 12 semanas | Análisis hepáticos antes y durante los primeros meses (comunicación de la EMA sobre daño hepático) |
-| **Elinzanetant** | Antagonista dual NK1 y NK3 | **OASIS 1 y 2** (Pinkerton, *JAMA*, 2024): unos 3 sofocos diarios menos que con placebo a las 12 semanas, con mejoría del sueño | Somnolencia, cefalea; autorizado en la UE en noviembre de 2025, también para sofocos por hormonoterapia del cáncer de mama |
+| **Fezolinetant** | Antagonista del receptor NK3 | Ensayos SKYLIGHT 1 y 2 (2023): menos sofocos que el placebo a las 12 semanas | Análisis hepáticos antes de empezar y cada mes durante los 3 primeros meses (comunicación de la EMA, enero de 2025, por riesgo de daño hepático; la FDA añadió una advertencia en recuadro en diciembre de 2024) |
+| **Elinzanetant** | Antagonista dual NK1 y NK3 | **OASIS 1 y 2** (Pinkerton, *JAMA*, 2024): unos 3 sofocos diarios menos que con placebo a las 12 semanas, con mejoría del sueño | Somnolencia, cefalea; autorizado en la UE el 17 de noviembre de 2025, también para sofocos por hormonoterapia del cáncer de mama |
 | **ISRS e IRSN** (paroxetina, escitalopram, venlafaxina) | Modulan la serotonina y la noradrenalina | Reducción moderada | Interacción de la paroxetina y la fluoxetina con el tamoxifeno |
 | **Gabapentina** | Neuromodulador | Útil sobre todo con sofocos nocturnos | Mareo, somnolencia |
 | **Oxibutinina** | Antimuscarínico | Eficaz en ensayos | Efectos anticolinérgicos; precaución en mayores por riesgo cognitivo |

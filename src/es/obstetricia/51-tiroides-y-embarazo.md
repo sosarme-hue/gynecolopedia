@@ -47,7 +47,7 @@ En **España**, la mayor parte de la población tiene hoy una ingesta de yodo su
 - **Hipertiroidismo**: la **enfermedad de Graves**, autoinmune, en la que los anticuerpos **TRAb** estimulan la glándula; con menos frecuencia, nódulos tóxicos.
 - **Tirotoxicosis gestacional transitoria**: exceso de hCG; se asocia a la [hiperémesis gravídica](../hiperemesis-gravidica/), el [embarazo múltiple](../embarazo-multiple/) y la [enfermedad trofoblástica gestacional](../enfermedad-trofoblastica-gestacional/).
 
-Factores que justifican pedir un análisis (búsqueda de casos): antecedente de enfermedad tiroidea o cirugía del tiroides, bocio, síntomas, anticuerpos conocidos, **diabetes tipo 1** u otras enfermedades autoinmunes, antecedentes familiares, **edad de 30 años o más**, **obesidad**, **infertilidad** o **pérdidas gestacionales** previas, parto prematuro previo, radiación de cabeza o cuello y vivir en zonas con déficit de yodo.
+Factores que justifican pedir un análisis (búsqueda de casos): antecedente de enfermedad tiroidea o cirugía del tiroides, bocio, síntomas, anticuerpos conocidos, **diabetes tipo 1** u otras enfermedades autoinmunes, antecedentes familiares, **infertilidad** o **pérdidas gestacionales** previas, parto prematuro previo, radiación de cabeza o cuello y vivir en zonas con déficit de yodo. La guía de 2017 incluía también la edad de 30 años o más y la obesidad mórbida, pero la **actualización de la ATA de 2026** considera que la edad, el número de embarazos o la obesidad, por sí solos, no justifican pedir el análisis.
 
 ## Síntomas
 
@@ -78,7 +78,7 @@ Factores que justifican pedir un análisis (búsqueda de casos): antecedente de 
 
 ### ¿Cribado universal?
 
-Es un tema debatido. La ATA y la ACOG **no recomiendan** el cribado universal y prefieren la **búsqueda de casos** en mujeres con factores de riesgo, porque los ensayos no han demostrado beneficio de tratar las formas leves. En **España**, varias sociedades y muchas comunidades autónomas han optado por pedir la **TSH a todas las embarazadas** en el primer trimestre, dentro de la analítica de la [primera visita prenatal](../primera-visita-prenatal/). Lo importante es interpretar el resultado con rangos adecuados para no sobretratar.
+Es un tema debatido. La ATA (también en su guía de 2026) y la ACOG **no recomiendan** el cribado universal y prefieren la **búsqueda de casos** en mujeres con factores de riesgo, porque los ensayos no han demostrado beneficio de tratar las formas leves. En **España**, varias sociedades y muchas comunidades autónomas han optado por pedir la **TSH a todas las embarazadas** en el primer trimestre, dentro de la analítica de la [primera visita prenatal](../primera-visita-prenatal/). Lo importante es interpretar el resultado con rangos adecuados para no sobretratar.
 
 ## Tratamiento
 
@@ -89,7 +89,7 @@ Es un tema debatido. La ATA y la ACOG **no recomiendan** el cribado universal y 
 - **Control**: TSH cada 4 semanas aproximadamente en la primera mitad del embarazo y al menos una vez hacia la semana 30, con el objetivo de mantenerla en la mitad baja del rango del embarazo.
 - Tomarla **en ayunas** y **separada** del hierro, el calcio y algunos suplementos prenatales (unas 4 horas), que reducen su absorción.
 - **Hipotiroidismo subclínico**: la ATA sugiere tratar si la TSH supera el límite del embarazo y hay anti-TPO positivos, y considerar el tratamiento en otros supuestos. Los grandes ensayos de Lazarus y colaboradores (*N Engl J Med*, 2012) y de Casey y colaboradores (*N Engl J Med*, 2017) **no mostraron mejor cociente intelectual** en los niños al tratar el hipotiroidismo subclínico o la hipotiroxinemia durante el embarazo.
-- **Anti-TPO positivos con TSH normal**: el ensayo **TABLET** (Dhillon-Smith y colaboradores, *N Engl J Med*, 2019) no encontró más nacidos vivos con levotiroxina en mujeres con anticuerpos y función normal, incluidas las que tenían [pérdidas gestacionales recurrentes](../../salud-reproductiva/perdida-gestacional-recurrente/).
+- **Anti-TPO positivos con TSH normal**: el ensayo **TABLET** (Dhillon-Smith y colaboradores, *N Engl J Med*, 2019) no encontró más nacidos vivos con levotiroxina en mujeres con anticuerpos y función normal, incluidas las que tenían [pérdidas gestacionales recurrentes](../../salud-reproductiva/perdida-gestacional-recurrente/). Por eso la guía de la ATA de 2026 ya no indica levotiroxina en mujeres con anti-TPO positivos y función normal por infertilidad o pérdidas gestacionales recurrentes.
 
 ### Hipertiroidismo
 
@@ -150,5 +150,7 @@ La OMS recomienda una ingesta de **250 µg diarios** de yodo en el embarazo y la
 6. Dhillon-Smith RK, et al. Levothyroxine in women with thyroid peroxidase antibodies before conception. *N Engl J Med*. 2019;380:1316-25.
 7. National Institute for Health and Care Excellence. [Thyroid disease: assessment and management (NG145)](https://www.nice.org.uk/guidance/ng145). 2019.
 8. World Health Organization, UNICEF, ICCIDD. Assessment of iodine deficiency disorders and monitoring their elimination. 3.ª ed. Ginebra: OMS; 2007.
+9. American Thyroid Association. Guías de 2026 para la enfermedad tiroidea en el embarazo y el posparto (actualización de la guía de 2017). *Thyroid*. 2026.
+10. Royal College of Obstetricians and Gynaecologists. Thyroid disease in and around pregnancy. Green-top Guideline. Londres: RCOG; 2025.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

@@ -120,6 +120,6 @@ In the UK, investigation of postmenopausal bleeding usually takes place in a rap
 4. Systematic review and meta-analysis of the diagnostic accuracy of endometrial sampling (Pipelle and D&C) for endometrial cancer. *BMJ Open*. 2023. PMID 37355271.
 5. American College of Obstetricians and Gynecologists. Committee Opinion No. 734: The role of transvaginal ultrasonography in evaluating the endometrium of women with postmenopausal bleeding. *Obstet Gynecol*. 2018;131:e124-e129 (reaffirmed).
 6. Timmermans A, Opmeer BC, Khan KS, et al. Endometrial thickness measurement for detecting endometrial cancer in women with postmenopausal bleeding: a systematic review and meta-analysis. *Obstet Gynecol*. 2010;116(1):160-7.
-7. National Institute for Health and Care Excellence. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88).
+7. National Institute for Health and Care Excellence. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88). 2018; last updated July 2026.
 
 *Sources reviewed and updated in December 2026.*

@@ -113,6 +113,6 @@ La histeroscopia diagnóstica en consulta es **segura**. Lo habitual es dolor ti
 4. Clark TJ, Voit D, Gupta JK, et al. Accuracy of hysteroscopy in the diagnosis of endometrial cancer and hyperplasia: a systematic quantitative review. *JAMA*. 2002;288(13):1610-21.
 5. El-Toukhy T, Campo R, Khalaf Y, et al. Hysteroscopy in recurrent in-vitro fertilisation failure (TROPHY): a multicentre, randomised controlled trial. *Lancet*. 2016;387:2614-21.
 6. Smit JG, Kasius JC, Eijkemans MJC, et al. Hysteroscopy before in-vitro fertilisation (inSIGHT): a multicentre, randomised controlled trial. *Lancet*. 2016;387:2622-9.
-7. National Institute for Health and Care Excellence. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88).
+7. National Institute for Health and Care Excellence. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88). 2018; última actualización en julio de 2026.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

@@ -37,7 +37,7 @@ El cambio de 2025 se basa en un metaanálisis de la OMS con datos individuales d
 ## Cuánto afecta
 
 - **Mundo**: el informe *Trends in maternal mortality 2000 to 2023* (OMS, UNICEF, UNFPA, Banco Mundial y División de Población de la ONU, abril de 2025) estimó **260.000 muertes maternas en 2023**, con una razón de 197 por 100.000 nacidos vivos; el 70 % ocurrieron en África subsahariana. La OMS calculaba en 2023 que unos **14 millones de mujeres** sufren una HPP cada año, y en octubre de 2025 cifró en **casi 45.000** las muertes anuales; más del 85 % de ellas ocurren en África subsahariana y el sur de Asia (documentos previos de la OMS hablaban de unas 70.000).
-- **Reino Unido**: en el último informe de MBRRACE-UK (muertes de 2021-2023), la mortalidad materna fue de **11,33 por 100.000 maternidades** (excluyendo la COVID-19). La hemorragia obstétrica fue la cuarta causa directa, por detrás de la trombosis, la sepsis y el suicidio.
+- **Reino Unido**: según el último resumen de datos de MBRRACE-UK (muertes de 2022-2024, publicado en enero de 2026), la mortalidad materna fue de **12,80 por 100.000 maternidades** (252 muertes), sin cambios significativos respecto a 2021-2023. La hemorragia obstétrica sigue siendo una de las causas directas que el programa investiga de forma confidencial, por detrás de la trombosis, que se mantiene como primera causa.
 - **España**: la mortalidad materna es baja, pero el INE la infraestima. Los registros impulsados desde la obstetricia española (SEGO) han encontrado más muertes maternas que la estadística oficial, por lo que la cifra real es probablemente varias veces superior. La hemorragia sigue figurando entre las primeras causas de muerte y de **morbilidad materna grave** (ingreso en UCI, histerectomía, transfusión masiva). Ver [mortalidad materna](../mortalidad-materna/).
 
 ## Causas y factores de riesgo
@@ -156,7 +156,7 @@ Haber tenido una HPP aumenta el riesgo de repetirla. En el siguiente embarazo co
 6. WOMAN-2 Trial Collaborators. Tranexamic acid for the prevention of postpartum bleeding in women with anaemia (WOMAN-2). *Lancet*. 2024;404:1645-56.
 7. WOMAN Trial Collaborators. Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN). *Lancet*. 2017;389:2105-16.
 8. Widmer M, et al. Heat-stable carbetocin versus oxytocin to prevent hemorrhage after vaginal birth. *N Engl J Med*. 2018;379:743-52.
-9. MBRRACE-UK. [Maternal mortality 2021-2023: data brief](https://www.npeu.ox.ac.uk/mbrrace-uk/data-brief/maternal-mortality-2021-2023). Oxford: NPEU; 2025.
+9. MBRRACE-UK. [Maternal mortality 2022-2024: data brief](https://www.npeu.ox.ac.uk/mbrrace-uk/data-brief/maternal-mortality-2022-2024). Oxford: NPEU; enero de 2026.
 10. American College of Obstetricians and Gynecologists. Postpartum hemorrhage. Practice Bulletin No. 183. *Obstet Gynecol*. 2017;130:e168-86.
 11. Mavrides E, et al., Royal College of Obstetricians and Gynaecologists. Prevention and management of postpartum haemorrhage. Green-top Guideline No. 52. *BJOG*. 2017;124:e106-49.
 

@@ -125,7 +125,7 @@ After birth, glucose usually returns to normal, but the lifetime risk of **type 
 
 ## Sources
 
-1. World Health Organization. *Recommendations on the care of women with diabetes during pregnancy*. Geneva: WHO; November 2025.
+1. World Health Organization. *Recommendations on the care of women with diabetes during pregnancy*. Geneva: WHO; 14 November 2025 (WHO's first global guideline on pre-existing and gestational diabetes in pregnancy).
 2. American Diabetes Association Professional Practice Committee. 15. Management of diabetes in pregnancy: *Standards of Care in Diabetes—2026*. *Diabetes Care*. 2026;49(Suppl 1).
 3. Grupo Español de Diabetes y Embarazo (GEDE), SED, SEGO. [Diabetes mellitus y embarazo. Guía de práctica clínica actualizada 2020](https://www.sediabetes.org/wp-content/uploads/GUIA-DIABETES-MELLITUS-Y-EMBARAZO.Nov-2020_V1.pdf).
 4. NICE. [Diabetes in pregnancy: management from preconception to the postnatal period (NG3)](https://www.nice.org.uk/guidance/ng3). 2015, updated 2020.

@@ -118,6 +118,6 @@ No afecta a la fertilidad futura.
 4. Revisión sistemática y metaanálisis de la precisión diagnóstica del muestreo endometrial (Pipelle y legrado) en el cáncer de endometrio. *BMJ Open*. 2023. PMID 37355271.
 5. American College of Obstetricians and Gynecologists. Committee Opinion No. 734: The role of transvaginal ultrasonography in evaluating the endometrium of women with postmenopausal bleeding. *Obstet Gynecol*. 2018;131:e124-e129 (reafirmada).
 6. Timmermans A, Opmeer BC, Khan KS, et al. Endometrial thickness measurement for detecting endometrial cancer in women with postmenopausal bleeding: a systematic review and meta-analysis. *Obstet Gynecol*. 2010;116(1):160-7.
-7. National Institute for Health and Care Excellence. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88).
+7. National Institute for Health and Care Excellence. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88). 2018; última actualización en julio de 2026.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

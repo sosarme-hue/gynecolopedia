@@ -39,7 +39,7 @@ Antes de inseminar, el laboratorio **capacita** el semen: separa los espermatozo
 | Mujeres sin pareja masculina o parejas de mujeres | Primera opción habitual con semen de donante, si no hay otros factores |
 | Factor masculino leve | Posible si tras capacitar quedan suficientes espermatozoides móviles (muchos centros piden al menos varios millones) |
 | Dificultad para el coito (vaginismo, disfunción eréctil, lesión medular) | Indicación clara |
-| Infertilidad sin causa aparente | ESHRE (guía de 2023) recomienda la IIU **con estimulación ovárica** como opción; NICE (CG156) no la recomienda de forma rutinaria y prefiere intentar el embarazo natural y luego FIV |
+| Infertilidad sin causa aparente | ESHRE (guía de 2023) recomienda la IIU **con estimulación ovárica** como opción; la guía NICE anterior (CG156) no la recomendaba de forma rutinaria y prefería intentar el embarazo natural y luego FIV |
 | Seropositividad para VIH del varón con carga viral detectable | Lavado seminal en centros específicos (hoy menos necesario con tratamiento eficaz) |
 | Endometriosis mínima o leve | Opción en mujeres jóvenes con trompas sanas (ver [fertilidad y endometriosis](../fertilidad-y-endometriosis/)) |
 
@@ -121,7 +121,7 @@ La **cartera común de servicios del Sistema Nacional de Salud** incluye la inse
 3. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026.
 4. ESHRE Guideline Group on Unexplained Infertility. Evidence-based guideline: unexplained infertility. *Hum Reprod*. 2023.
 5. ESHRE. [Ovarian stimulation for IVF/ICSI: guideline update](https://www.eshre.eu/Guidelines-and-Legal/Guidelines). Noviembre de 2025.
-6. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). Última actualización 2017.
+6. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). Londres: NICE; 2026.
 7. Brannigan RE, et al. Updates to Male Infertility: AUA/ASRM Guideline (2024). *J Urol*. 2024;212(6):789-99.
 8. Ministerio de Sanidad. Cartera común de servicios del Sistema Nacional de Salud: técnicas de reproducción humana asistida.
 

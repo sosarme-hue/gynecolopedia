@@ -62,7 +62,7 @@ El porcentaje de personas de 50 a 69 años que declara haberse hecho un test de 
 | Pulmón | Estudiar la viabilidad con TC de baja dosis en población de alto riesgo | Grupo de trabajo de la Ponencia de Cribado (2023) y proyectos piloto, como Cassandra (SEPAR) |
 | Próstata | Evaluar programas organizados con PSA y resonancia hasta los 70 años | Sin programa poblacional |
 | Estómago | Cribado y tratamiento de *Helicobacter pylori* en zonas de alta incidencia | Sin programa poblacional |
-| Mama, ampliación de edad | 45-74 años | Algunas comunidades estudian ampliar; la cartera común mantiene 50-69 |
+| Mama, ampliación de edad | 45-74 años | Proyecto de orden aprobado por el Consejo Interterritorial el 23-10-2026; entra en vigor al publicarse en el BOE, con plazos de implantación para las comunidades |
 
 ## Comparación con el Reino Unido
 

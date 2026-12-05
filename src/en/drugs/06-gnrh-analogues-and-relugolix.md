@@ -43,7 +43,7 @@ Doses and duration are always decided by the specialist according to the indicat
 
 ### Endometriosis
 
-Guidelines from **ESHRE (2022)** and **NICE NG73** place GnRH agonists and antagonists as **second-line** treatment for endometriosis pain, when combined contraceptives or progestogens are not enough or are not tolerated (see [medical treatment of endometriosis](../../tratamientos/tratamiento-medico-de-la-endometriosis/)). In the European Union, Ryeqo (since 2023) and Yselty (since December 2024) are licensed for the symptomatic treatment of endometriosis in adult women with previous medical or surgical treatment. They do not remove lesions permanently: pain usually returns after stopping. Nor do they improve fertility on their own (see [fertility and endometriosis](../../salud-reproductiva/fertilidad-y-endometriosis/)).
+Guidelines from **ESHRE (2022)** and **NICE NG73** place GnRH agonists and antagonists as **second-line** treatment for endometriosis pain, when combined contraceptives or progestogens are not enough or are not tolerated (see [medical treatment of endometriosis](../../tratamientos/tratamiento-medico-de-la-endometriosis/)). In the European Union, Ryeqo (since November 2023) and Yselty (since December 2024) are licensed for the symptomatic treatment of endometriosis in adult women with previous medical or surgical treatment. They do not remove lesions permanently: pain usually returns after stopping. Nor do they improve fertility on their own (see [fertility and endometriosis](../../salud-reproductiva/fertilidad-y-endometriosis/)).
 
 ### Uterine fibroids
 
@@ -98,7 +98,7 @@ They are **contraindicated in pregnancy** and breastfeeding. Pregnancy must be e
 
 ## Availability in Spain and the UK
 
-In Spain, agonists (leuprorelin, triptorelin, goserelin) and injectable antagonists for IVF have been licensed for years and are used mainly in hospitals and fertility units. Ryeqo is listed as licensed and marketed in Spain (EU marketing authorisation in July 2021 for fibroids, extended to endometriosis in 2023). Reimbursement conditions for oral antagonists may change: check the product information on the AEMPS CIMA database and ask your clinician. In the UK, relugolix combination therapy is available on the NHS for fibroids in line with NICE TA832.
+In Spain, agonists (leuprorelin, triptorelin, goserelin) and injectable antagonists for IVF have been licensed for years and are used mainly in hospitals and fertility units. Ryeqo is listed as licensed and marketed in Spain (EU marketing authorisation in July 2021 for fibroids, extended to endometriosis in November 2023, after a positive CHMP opinion in September 2023). Reimbursement conditions for oral antagonists may change: check the product information on the AEMPS CIMA database and ask your clinician. In the UK, relugolix combination therapy is available on the NHS for fibroids in line with NICE TA832.
 
 ## Sources
 

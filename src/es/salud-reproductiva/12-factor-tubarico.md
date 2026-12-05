@@ -125,6 +125,6 @@ Si tienes antecedentes de daño tubárico, cirugía de trompas o FIV y una prueb
 4. Melo P, et al. Surgical treatment for tubal disease in women due to undergo in vitro fertilisation. *Cochrane Database Syst Rev*. 2020;10:CD002125.
 5. Practice Committee of the American Society for Reproductive Medicine. Role of tubal surgery in the era of assisted reproductive technology: a committee opinion. *Fertil Steril*. 2021;115(5):1143-50.
 6. Sociedad Española de Fertilidad, Ministerio de Sanidad. [Registro Nacional de Actividad 2023 – Registro SEF](https://www.sefertilidad.net/). Presentado en diciembre de 2025.
-7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). Londres: NICE; 2013, actualizada en 2017.
+7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). Londres: NICE; 2026.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

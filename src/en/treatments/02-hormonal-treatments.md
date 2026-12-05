@@ -88,7 +88,7 @@ In Spain, products are authorised by the EMA or the AEMPS and summaries of produ
 ## Sources
 
 1. The 2022 hormone therapy position statement of The North American Menopause Society. *Menopause*. 2022;29:767-94.
-2. NICE. [Menopause: identification and management (NG23)](https://www.nice.org.uk/guidance/ng23). Updated November 2024 and 2026.
+2. NICE. [Menopause: identification and management (NG23)](https://www.nice.org.uk/guidance/ng23). Updated November 2024 and April 2026.
 3. U.S. Food and Drug Administration. Announcement on removal of the boxed warning from menopausal hormone therapy. 10 November 2025; labelling changes approved February 2026.
 4. European Medicines Agency. Combined hormonal contraceptives: article 31 referral (venous thromboembolism risk). 2014.
 5. Mørch LS, et al. Contemporary hormonal contraception and the risk of breast cancer. *N Engl J Med*. 2017;377:2228-39.

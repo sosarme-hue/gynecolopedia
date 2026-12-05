@@ -106,7 +106,7 @@ According to the Spanish Fertility Society's National Activity Register, **168,3
 
 ## Sources
 
-1. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). 2026 (replaces CG156, 2013).
+1. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). 31 March 2026 (replaces CG156, 2013).
 2. Sociedad Española de Fertilidad; Ministerio de Sanidad. [National Activity Register 2023 – SEF Register](https://www.sefertilidad.net/). Presented December 2025.
 3. van Welie N, et al. FOAM trial: hysterosalpingo-foam sonography versus hysterosalpingography in the fertility work-up. *Hum Reprod*. 2022;37(5):969-79. doi:10.1093/humrep/deac034.
 4. Dreyer K, van Rijswijk J, Mijatovic V, et al. Oil-based or water-based contrast for hysterosalpingography in infertile women. *N Engl J Med*. 2017;376(21):2043-52.

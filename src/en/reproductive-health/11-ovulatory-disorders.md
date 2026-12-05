@@ -136,6 +136,6 @@ Seek advice if you have had no period for more than 3 months and are not pregnan
 4. Teede HJ, et al. Recommendations from the 2023 international evidence-based guideline for the assessment and management of polycystic ovary syndrome. *Fertil Steril*. 2023;120(4):767-93.
 5. Legro RS, et al. Letrozole versus clomiphene for infertility in the polycystic ovary syndrome. *N Engl J Med*. 2014;371(2):119-29.
 6. ESHRE Reproductive Endocrinology Guideline Group. [Ovarian stimulation for IVF/ICSI: guideline update 2025](https://www.eshre.eu/Guidelines-and-Legal/Guidelines). ESHRE; November 2025.
-7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). London: NICE; 2013, updated 2017.
+7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). London: NICE; 2026.
 
 *Sources reviewed and updated in December 2026.*

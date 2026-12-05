@@ -126,7 +126,7 @@ La ablación endometrial está incluida en la cartera de servicios del Sistema N
 3. Risk of hysterectomy after endometrial ablation: a systematic review and meta-analysis. *Obstet Gynecol*. 2023. [PubMed 37290114](https://pubmed.ncbi.nlm.nih.gov/37290114/)
 4. Bofill Rodriguez M, Lethaby A, Grigore M, et al. Endometrial resection and ablation techniques for heavy menstrual bleeding. *Cochrane Database Syst Rev*. 2019;(1):CD001501.
 5. Bofill Rodriguez M, Lethaby A, Fergusson RJ. Endometrial resection and ablation versus hysterectomy for heavy menstrual bleeding. *Cochrane Database Syst Rev*. 2021;(2):CD000329.
-6. National Institute for Health and Care Excellence. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88). Londres: NICE; 2018, actualizada en 2021.
+6. National Institute for Health and Care Excellence. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88). Londres: NICE; 2018, última actualización en julio de 2026.
 7. American College of Obstetricians and Gynecologists. Endometrial ablation. Practice Bulletin No. 81. *Obstet Gynecol*. 2007 (reafirmado posteriormente).
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

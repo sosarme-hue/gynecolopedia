@@ -110,7 +110,7 @@ A meta-analysis published in *Human Reproduction* (Fraison and colleagues, 2023)
 
 ## The situation in Spain and the UK
 
-In **Spain**, the **common services portfolio of the National Health System** includes preservation of gametes and gonadal tissue for medical reasons when treatment may compromise fertility, and many hospitals have fast-track referral pathways between oncology and fertility units. **Law 14/2006** on assisted human reproduction regulates the storage and use of gametes, tissue and embryos, including use after death when prior consent exists. See [assisted reproduction in Spain: law and access](../reproduccion-asistida-en-espana-ley-y-acceso/). In the **UK**, NICE fertility guidance (CG156) recommends offering fertility preservation before gonadotoxic treatment, with NHS funding subject to local criteria, and storage is regulated by the HFEA.
+In **Spain**, the **common services portfolio of the National Health System** includes preservation of gametes and gonadal tissue for medical reasons when treatment may compromise fertility, and many hospitals have fast-track referral pathways between oncology and fertility units. **Law 14/2006** on assisted human reproduction regulates the storage and use of gametes, tissue and embryos, including use after death when prior consent exists. See [assisted reproduction in Spain: law and access](../reproduccion-asistida-en-espana-ley-y-acceso/). In the **UK**, the previous NICE fertility guideline (CG156) recommended offering fertility preservation before gonadotoxic treatment, with NHS funding subject to local criteria, and storage is regulated by the HFEA.
 
 ## Warning signs
 
@@ -141,6 +141,6 @@ In **Spain**, the **common services portfolio of the National Health System** in
 6. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility](https://www.who.int/publications/i/item/B09599). Geneva: WHO; 2025.
 7. ESHRE. [Ovarian stimulation for IVF/ICSI: guideline update](https://www.eshre.eu/Guidelines-and-Legal/Guidelines). November 2025.
 8. Ley 14/2006, de 26 de mayo, sobre técnicas de reproducción humana asistida. *BOE*.
-9. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). London: NICE; 2013, updated 2017.
+9. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). London: NICE; 2026.
 
 *Sources reviewed in December 2026.*

@@ -47,7 +47,7 @@ In **Spain**, most of the population now has adequate iodine intake thanks mainl
 - **Hyperthyroidism**: **Graves' disease**, an autoimmune condition in which **TRAb** antibodies stimulate the gland; less often, toxic nodules.
 - **Gestational transient thyrotoxicosis**: excess hCG; associated with [hyperemesis gravidarum](../hiperemesis-gravidica/), [multiple pregnancy](../embarazo-multiple/) and [gestational trophoblastic disease](../enfermedad-trofoblastica-gestacional/).
 
-Factors that justify testing (case finding): history of thyroid disease or surgery, goitre, symptoms, known antibodies, **type 1 diabetes** or other autoimmune disease, family history, **age 30 or over**, **obesity**, **infertility** or previous **pregnancy loss**, previous preterm birth, head or neck radiation and living in an iodine-deficient area.
+Factors that justify testing (case finding): history of thyroid disease or surgery, goitre, symptoms, known antibodies, **type 1 diabetes** or other autoimmune disease, family history, **infertility** or previous **pregnancy loss**, previous preterm birth, head or neck radiation and living in an iodine-deficient area. The 2017 guideline also listed age 30 or over and morbid obesity, but the **2026 ATA update** considers that age, number of pregnancies or obesity on their own do not justify testing.
 
 ## Symptoms
 
@@ -78,7 +78,7 @@ Factors that justify testing (case finding): history of thyroid disease or surge
 
 ### Universal screening?
 
-This is debated. The ATA and ACOG **do not recommend** universal screening and favour **case finding** in women with risk factors, because trials have not shown benefit from treating mild forms. In **Spain**, several societies and many regions have chosen to test **TSH in all pregnant women** in the first trimester, as part of the [booking visit](../primera-visita-prenatal/) bloods. What matters is interpreting results with appropriate ranges to avoid overtreatment.
+This is debated. The ATA (including its 2026 guideline) and ACOG **do not recommend** universal screening and favour **case finding** in women with risk factors, because trials have not shown benefit from treating mild forms. In **Spain**, several societies and many regions have chosen to test **TSH in all pregnant women** in the first trimester, as part of the [booking visit](../primera-visita-prenatal/) bloods. What matters is interpreting results with appropriate ranges to avoid overtreatment.
 
 ## Treatment
 
@@ -89,7 +89,7 @@ This is debated. The ATA and ACOG **do not recommend** universal screening and f
 - **Monitoring**: TSH about every 4 weeks in the first half of pregnancy and at least once around 30 weeks, aiming to keep it in the lower half of the pregnancy range.
 - Take it **on an empty stomach** and **separately** from iron, calcium and some prenatal supplements (about 4 hours apart), which reduce absorption.
 - **Subclinical hypothyroidism**: the ATA suggests treatment if TSH is above the pregnancy limit and anti-TPO antibodies are positive, and considering it in other situations. The large trials by Lazarus and colleagues (*N Engl J Med*, 2012) and Casey and colleagues (*N Engl J Med*, 2017) **showed no improvement in children's IQ** from treating subclinical hypothyroidism or hypothyroxinaemia in pregnancy.
-- **Positive anti-TPO with normal TSH**: the **TABLET** trial (Dhillon-Smith and colleagues, *N Engl J Med*, 2019) found no increase in live births with levothyroxine in women with antibodies and normal function, including those with [recurrent pregnancy loss](../../salud-reproductiva/perdida-gestacional-recurrente/).
+- **Positive anti-TPO with normal TSH**: the **TABLET** trial (Dhillon-Smith and colleagues, *N Engl J Med*, 2019) found no increase in live births with levothyroxine in women with antibodies and normal function, including those with [recurrent pregnancy loss](../../salud-reproductiva/perdida-gestacional-recurrente/). For this reason, the 2026 ATA guideline no longer recommends levothyroxine for euthyroid women with positive anti-TPO because of infertility or recurrent pregnancy loss.
 
 ### Hyperthyroidism
 
@@ -150,5 +150,7 @@ The WHO recommends an iodine intake of **250 µg a day** in pregnancy and breast
 6. Dhillon-Smith RK, et al. Levothyroxine in women with thyroid peroxidase antibodies before conception. *N Engl J Med*. 2019;380:1316-25.
 7. National Institute for Health and Care Excellence. [Thyroid disease: assessment and management (NG145)](https://www.nice.org.uk/guidance/ng145). 2019.
 8. World Health Organization, UNICEF, ICCIDD. Assessment of iodine deficiency disorders and monitoring their elimination. 3rd ed. Geneva: WHO; 2007.
+9. American Thyroid Association. 2026 guidelines for thyroid disease in pregnancy and the postpartum (update of the 2017 guideline). *Thyroid*. 2026.
+10. Royal College of Obstetricians and Gynaecologists. Thyroid disease in and around pregnancy. Green-top Guideline. London: RCOG; 2025.
 
 *Sources reviewed and updated in December 2026.*

@@ -153,6 +153,6 @@ El pronóstico depende de la causa, de la duración de la infertilidad y, de for
 7. Sociedad Española de Fertilidad. Registro Nacional de Actividad 2023 (presentado en diciembre de 2025). [sefertilidad.net](https://www.sefertilidad.net/).
 8. Levine H, et al. Temporal trends in sperm count: a systematic review and meta-regression analysis of samples collected globally in the 20th and 21st centuries. *Hum Reprod Update*. 2023;29(2):157-76.
 9. de Ligny W, et al. Antioxidants for male subfertility. *Cochrane Database Syst Rev*. 2022.
-10. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). Última actualización 2017.
+10. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). Londres: NICE; 2026.
 
 *Fuentes revisadas en diciembre de 2026.*

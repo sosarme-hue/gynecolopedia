@@ -11,7 +11,7 @@ rel: salud-reproductiva/fecundacion-in-vitro-e-icsi, salud-reproductiva/reproduc
 **In brief**
 
 - **What it is:** The use of **eggs** (oocyte donation) or **sperm** from a donor to achieve a pregnancy, through [insemination](../inseminacion-intrauterina/) or [in vitro fertilisation](../fecundacion-in-vitro-e-icsi/). Surplus **embryos** from other couples can also be donated.
-- **How common it is:** Spain is a European leader: according to the **2023 SEF Register** (presented in December 2025), about **20%** of births from assisted reproduction take place outside Spain, mainly to patients from abroad who come to receive donor eggs, and single-embryo transfer reaches **90%** in these cycles.
+- **How common it is:** Spain is a European leader: according to the **2023 SEF Register** (presented in December 2025), about **20%** of births from assisted reproduction take place outside Spain, mainly to patients from abroad who come to receive donor eggs, and single-embryo transfer is the majority practice in these cycles.
 - **Symptoms or how it is found (who it is for):** Low ovarian reserve or older age, premature ovarian insufficiency, repeated IVF failure, absence of sperm, risk of passing on a genetic condition, women without a male partner.
 - **Treatment and follow-up:** In Spain donation is **anonymous, altruistic and with compensatory payment**, and no more than **six children** may be born from one donor. Pregnancies with donor eggs need careful obstetric follow-up because of their higher risk of pre-eclampsia.
 

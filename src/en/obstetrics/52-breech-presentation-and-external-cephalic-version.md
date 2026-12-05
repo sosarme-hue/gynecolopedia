@@ -80,7 +80,7 @@ The procedure lasts a few minutes and is usually **uncomfortable or painful**; i
 | Babies turning back to breech after successful ECV | Under 5% | RCOG 2017 |
 | Vaginal birth after successful ECV | About 8 in 10 | RCOG 2017 |
 
-The **Cochrane** review by Hofmeyr and colleagues (2015) concluded that ECV at term **substantially reduces** breech births and **caesarean births**, without increasing poor perinatal outcomes. Success is more likely with previous births, an unengaged breech, plenty of fluid, a posterior placenta and an easily palpable head.
+The **Cochrane** review by Hofmeyr and colleagues (2015) concluded that ECV at term **substantially reduces** breech births and **caesarean births**, without increasing poor perinatal outcomes. Success is more likely with previous births, an unengaged breech, plenty of fluid, a posterior placenta and an easily palpable head. An updated systematic review (*Am J Perinatol*, 2024) assessed models that estimate the chance of successful ECV from these factors; they can help with counselling but do not replace clinical assessment.
 
 ### Risks
 
@@ -104,7 +104,7 @@ The **Cochrane** review by Hofmeyr and colleagues (2015) concluded that ECV at t
 
 The **Term Breech Trial** (Hannah and colleagues, *Lancet*, 2000), with more than 2,000 women in 26 countries, compared **planned caesarean** with **planned vaginal birth**. Perinatal death or serious neonatal morbidity occurred in **1.6%** with caesarean versus **5.0%** with planned vaginal birth. After its publication, caesarean became the norm in many countries.
 
-The trial was criticised (units with little experience, variable selection and monitoring), and its **two-year** follow-up (Whyte and colleagues, 2004) **found no difference** in death or neurodevelopmental delay. The French and Belgian observational **PREMODA** study (Goffinet and colleagues, 2006), with strict selection criteria and experienced teams, showed vaginal breech outcomes close to those of caesarean.
+The trial was criticised (units with little experience, variable selection and monitoring), and its **two-year** follow-up (Whyte and colleagues, 2004) **found no difference** in death or neurodevelopmental delay. The French and Belgian observational **PREMODA** study (Goffinet and colleagues, 2006), with strict selection criteria and experienced teams, showed vaginal breech outcomes close to those of caesarean. More recent observational studies remain mixed and depend heavily on how women are selected. In a US cohort of planned home and birth-centre births (Schafer and colleagues, *PLoS One*, 2024), just over half of breech births were vaginal, and the authors call for more training and hospital access to planned vaginal breech birth, underlining the importance of an experienced team.
 
 ### What guidelines say
 
@@ -169,5 +169,7 @@ Babies who were breech in the last weeks have a higher risk of **developmental d
 8. Hofmeyr GJ, Kulier R, West HM. External cephalic version for breech presentation at term. *Cochrane Database Syst Rev*. 2015;(4):CD000083.
 9. Coyle ME, Smith CA, Peat B. Cephalic version by moxibustion for breech presentation. *Cochrane Database Syst Rev*. 2012;(5):CD003928.
 10. National Institute for Health and Care Excellence. [Antenatal care (NG201)](https://www.nice.org.uk/guidance/ng201). 2021.
+11. Prediction models for successful external cephalic version: an updated systematic review. *Am J Perinatol*. 2024;41(S01):e3210-40.
+12. Schafer R, Bovbjerg ML, Cheyney M, Phillippi JC. Maternal and neonatal outcomes associated with breech presentation in planned community (home and birth center) births in the United States. *PLoS One*. 2024.
 
 *Sources reviewed and updated in December 2026.*

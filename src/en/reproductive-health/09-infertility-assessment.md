@@ -40,7 +40,7 @@ These figures come from classic cohorts of couples trying to conceive, and they 
 
 - **Worldwide:** in 2023 the WHO estimated, from studies published between 1990 and 2021, a lifetime prevalence of **17.5%** (1 in 6 people), with similar figures in high- and low-income countries. The 2025 guideline highlights that in many countries assessment and treatment are paid for out of pocket.
 - **Spain:** the [2023 National Activity Registry of the Spanish Fertility Society](https://www.sefertilidad.net/) (presented with the Ministry of Health in December 2025) recorded **168,372 IVF cycles** and **30,464 insemination cycles**, resulting in **39,555 births**; around **10% of births** in Spain now come from assisted reproduction.
-- **UK:** NICE guidance (CG156) and the Human Fertilisation and Embryology Authority (HFEA) frame assessment and access to NHS-funded treatment, which varies between areas.
+- **UK:** NICE guidance (NG257, 2026, which replaced CG156) and the Human Fertilisation and Embryology Authority (HFEA) frame assessment and access to NHS-funded treatment, which varies between areas.
 - **Age:** Spain has one of the highest average ages at motherhood in Europe (INE, Eurostat), which explains why age-related decline in [ovarian reserve](../reserva-ovarica/) is an increasingly common reason for difficulty conceiving.
 
 ### Approximate distribution of causes
@@ -149,7 +149,7 @@ During assessment or treatment, seek advice promptly if you develop fever or sev
 4. Sociedad Española de Fertilidad, Ministerio de Sanidad. [Registro Nacional de Actividad 2023 – Registro SEF](https://www.sefertilidad.net/). Presented December 2025.
 5. ESHRE Guideline Group on Unexplained Infertility; Romualdi D, et al. Evidence-based guideline: unexplained infertility. *Hum Reprod*. 2023;38(10):1881-90.
 6. Practice Committee of the American Society for Reproductive Medicine. Fertility evaluation of infertile women: a committee opinion. *Fertil Steril*. 2021;116(5):1255-65.
-7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). London: NICE; 2013, updated 2017.
+7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). London: NICE; 2026.
 8. World Health Organization. WHO laboratory manual for the examination and processing of human semen. 6th ed. Geneva: WHO; 2021.
 
 *Sources reviewed and updated in December 2026.*

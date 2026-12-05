@@ -46,7 +46,7 @@ This is the main use. A typical [ovarian stimulation](../../tratamientos/estimul
 4. When the follicles reach the right size, a **trigger** with hCG or a GnRH agonist (the latter greatly reduces the risk of hyperstimulation).
 5. Egg collection about 36 hours later.
 
-The **ESHRE guideline on ovarian stimulation for IVF/ICSI**, updated in 2025 (121 recommendations on 21 key questions), reviews the evidence on protocols, dosing, triggers and prevention of hyperstimulation. Its previous edition already recommended the antagonist protocol for most patients and an agonist trigger for women with a high response. **NICE NG257** (2026) cross-refers to it for stimulation and prevention of hyperstimulation.
+The **ESHRE guideline on ovarian stimulation for IVF/ICSI**, updated in 2025 (121 recommendations on 21 key questions), reviews the evidence on protocols, dosing, triggers and prevention of hyperstimulation. Its previous edition already recommended the antagonist protocol for most patients and an agonist trigger for women with a high response. In the UK, **NICE NG257** (March 2026), which replaces CG156, sets out access to IVF and its steps.
 
 ### Ovulation induction
 

@@ -84,7 +84,7 @@ Much of shared decision-making depends on how numbers are presented. The stronge
 - **Pictograms** of 100 or 1,000 figures to visualise risk.
 - **Time frame:** a risk over what period?
 
-An obstetric example: RCOG Green-top Guideline No. 45 on birth after previous caesarean (2015) estimates that planned vaginal birth ends in a vaginal birth in about **72-75 in every 100 women** and that the risk of **uterine rupture** is around **1 in 200** (0.5%). Presenting it this way helps each woman weigh it against her plans for future pregnancies, her previous experience and her fears.
+An obstetric example: RCOG Green-top Guideline No. 45 on birth after previous caesarean (2nd edition, 2015; reviewed in 2023 with an update in development, it remains the current version) estimates that planned vaginal birth ends in a vaginal birth in about **72-75 in every 100 women** and that the risk of **uterine rupture** is around **1 in 200** (0.5%). Presenting it this way helps each woman weigh it against her plans for future pregnancies, her previous experience and her fears.
 
 ## Tools
 
@@ -134,7 +134,7 @@ An obstetric example: RCOG Green-top Guideline No. 45 on birth after previous ca
 4. Elwyn G, Durand MA, Song J, et al. A three-talk model for shared decision making: multistage consultation process. *BMJ*. 2017;359:j4891.
 5. Law 41/2002, of 14 November, on patient autonomy and rights and obligations regarding clinical information and documentation. *BOE*; 2002.
 6. Montgomery v Lanarkshire Health Board [2015] UKSC 11. UK Supreme Court; 2015.
-7. Royal College of Obstetricians and Gynaecologists. Birth after previous caesarean birth. Green-top Guideline No. 45. London: RCOG; 2015.
+7. Royal College of Obstetricians and Gynaecologists. Birth after previous caesarean birth. Green-top Guideline No. 45. 2nd ed. London: RCOG; 2015 (reviewed 2023; update in development).
 8. Shorten A, Shorten B, Keogh J, West S, Morris J. Making choices for childbirth: a randomized controlled trial of a decision-aid for informed birth after cesarean. *Birth*. 2005;32:252-61.
 9. National Institute for Health and Care Excellence. [Intrapartum care (NG235)](https://www.nice.org.uk/guidance/ng235). London: NICE; 2023, updated 2025.
 10. National Institute for Health and Care Excellence. Menopause: identification and management (NG23). London: NICE; updated November 2024.

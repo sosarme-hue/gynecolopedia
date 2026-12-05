@@ -11,7 +11,7 @@ rel: salud-reproductiva/preservacion-de-la-fertilidad, salud-reproductiva/reserv
 **In brief**
 
 - **What it is:** A technique that freezes eggs very rapidly after ovarian stimulation, so that years later they can be thawed, fertilised in the laboratory and the embryos transferred to the uterus. It is used for medical reasons (cancer, severe endometriosis) or as a personal decision to delay motherhood ("elective", "planned" or "social" egg freezing).
-- **How common it is:** Its use is growing fast. In the UK, egg freezing cycles rose from **2,567 in 2019 to 6,932 in 2023**, with an average age of **35** at freezing and **40** at thawing (HFEA, 2025). In Spain, the 2023 SEF Registry reports a 13% rise in egg vitrification for fertility preservation compared with 2022.
+- **How common it is:** Its use is growing fast. In the UK, egg freezing cycles rose from **2,567 in 2019 to 6,932 in 2023**, with an average age of **35** at freezing and **40** at thawing (HFEA, 2025). In Spain, the 2023 SEF Registry shows that egg vitrification for fertility preservation continues to rise.
 - **Symptoms or how it is found (who it is for):** Women and people with ovaries who wish to postpone pregnancy, who are about to receive treatment that damages the ovaries, or who have a condition that threatens their ovarian reserve.
 - **Treatment and follow-up:** About 10-12 days of hormone injections, egg collection under sedation and storage in liquid nitrogen. The chance of having a baby depends above all on **age at freezing and the number of eggs**; **there is no guarantee**.
 

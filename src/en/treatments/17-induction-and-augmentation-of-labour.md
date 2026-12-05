@@ -115,7 +115,7 @@ Induction is an **offer**: you should be told why, what the alternatives are, ho
 
 1. American College of Obstetricians and Gynecologists. Cervical ripening in pregnancy. Clinical Practice Guideline No. 9. *Obstet Gynecol*. 2025;146:148-60.
 2. American College of Obstetricians and Gynecologists. First and second stage labor management. Clinical Practice Guideline No. 8. *Obstet Gynecol*. 2024;143:144-62.
-3. National Institute for Health and Care Excellence. [Intrapartum care (NG235)](https://www.nice.org.uk/guidance/ng235). 2023, with later updates.
+3. National Institute for Health and Care Excellence. [Intrapartum care (NG235)](https://www.nice.org.uk/guidance/ng235). 2023; last updated June 2026.
 4. National Institute for Health and Care Excellence. [Inducing labour (NG207)](https://www.nice.org.uk/guidance/ng207). 2021.
 5. World Health Organization. [WHO recommendations on induction of labour, at or beyond term](https://www.who.int/publications/i/item/9789240052796). Geneva: WHO; 2022.
 6. Continuation versus discontinuation of intravenous oxytocin in the active phase of labour. *Cochrane Database Syst Rev*. 2026;CD015995.

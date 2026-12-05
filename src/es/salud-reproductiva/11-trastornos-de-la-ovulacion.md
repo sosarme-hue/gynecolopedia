@@ -136,6 +136,6 @@ Consulta si llevas más de 3 meses sin regla sin estar embarazada, si tienes sec
 4. Teede HJ, et al. Recommendations from the 2023 international evidence-based guideline for the assessment and management of polycystic ovary syndrome. *Fertil Steril*. 2023;120(4):767-93.
 5. Legro RS, et al. Letrozole versus clomiphene for infertility in the polycystic ovary syndrome. *N Engl J Med*. 2014;371(2):119-29.
 6. ESHRE Reproductive Endocrinology Guideline Group. [Ovarian stimulation for IVF/ICSI: guideline update 2025](https://www.eshre.eu/Guidelines-and-Legal/Guidelines). ESHRE; noviembre de 2025.
-7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). Londres: NICE; 2013, actualizada en 2017.
+7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). Londres: NICE; 2026.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

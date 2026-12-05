@@ -70,7 +70,7 @@ Según el informe *State of the World's Midwifery 2021* (UNFPA, OMS y Confederac
 1. España. Orden SAS/1350/2009, de 6 de mayo, por la que se aprueba y publica el programa formativo de la especialidad de Obstetricia y Ginecología. *BOE*, 28 de mayo de 2009.
 2. España. Orden SAS/1349/2009, de 6 de mayo, por la que se aprueba y publica el programa formativo de la especialidad de Enfermería Obstétrico-Ginecológica (Matrona). *BOE*, 28 de mayo de 2009.
 3. Ministerio de Sanidad. Convocatoria de pruebas selectivas de Formación Sanitaria Especializada 2025-2026 (examen del 24 de enero de 2026). *BOE*, 2025.
-4. Ministerio de Sanidad. Convocatoria de pruebas selectivas de Formación Sanitaria Especializada 2026-2027. *BOE*, 2026.
+4. Ministerio de Sanidad. Orden SND/854/2026, de 4 de agosto, por la que se aprueba la oferta de plazas y la convocatoria de pruebas selectivas 2026 para el acceso en 2027 a plazas de formación sanitaria especializada. *BOE*, 10 de agosto de 2026.
 5. Directiva 2005/36/CE del Parlamento Europeo y del Consejo, de 7 de septiembre de 2005, relativa al reconocimiento de cualificaciones profesionales.
 6. Nursing and Midwifery Council. [Standards for pre-registration midwifery programmes](https://www.nmc.org.uk/). Londres: NMC; 2019 (actualizados en 2023).
 7. Royal College of Obstetricians and Gynaecologists. [Training and MRCOG](https://www.rcog.org.uk/). Londres: RCOG; consultado en diciembre de 2026.

@@ -84,7 +84,7 @@ En octubre de 2025, la **OMS, la FIGO y la Confederación Internacional de Matro
 
 - **Revisión confidencial de muertes y casos graves**, como hace MBRRACE-UK desde hace décadas o la vigilancia y respuesta a las muertes maternas que promueve la OMS.
 - **Cultura justa**: distinguir el error humano, la conducta de riesgo y la imprudencia; sin miedo a notificar. En España, el Sistema de Notificación y Aprendizaje para la Seguridad del Paciente (SiNASP) y la **Estrategia de Seguridad del Paciente del SNS 2025-2035**, aprobada por el Consejo Interterritorial en 2025, ofrecen el marco general.
-- **Las investigaciones independientes** de maternidades del Reino Unido (Ockenden en 2022 y Kirkup en East Kent en 2022) describieron muertes evitables de madres y bebés, culturas que no escuchaban a las familias y fallos repetidos de aprendizaje. En diciembre de 2025, la investigación nacional dirigida por la baronesa Amos señaló que en una década se habían formulado **748 recomendaciones** sobre maternidad y neonatología sin que la atención segura fuera todavía fiable en todo el país.
+- **Las investigaciones independientes** de maternidades del Reino Unido (Ockenden en 2022 y Kirkup en East Kent en 2022) describieron muertes evitables de madres y bebés, culturas que no escuchaban a las familias y fallos repetidos de aprendizaje. En diciembre de 2025, la investigación nacional dirigida por la baronesa Amos señaló que en una década se habían formulado **748 recomendaciones** sobre maternidad y neonatología sin que la atención segura fuera todavía fiable en todo el país. Su informe final, publicado el 30 de junio de 2026 tras escuchar a más de 450 familias, concluyó que el sistema de maternidad y neonatología de Inglaterra ya no es capaz de ofrecer de forma constante una atención de calidad y pidió una reforma urgente.
 - **Equidad**: analizar los resultados por origen, idioma y situación social; contar con intérpretes profesionales; combatir los sesgos.
 
 ## El papel de la mujer, la familia y la atención primaria
@@ -124,7 +124,7 @@ En octubre de 2025, la **OMS, la FIGO y la Confederación Internacional de Matro
 8. Ministerio de Sanidad. [Estrategia de Seguridad del Paciente del Sistema Nacional de Salud 2025-2035](https://seguridaddelpaciente.sanidad.gob.es/docs/estrategia_seguridad_paciente_T25_35.pdf). Madrid; 2025.
 9. Ockenden D. Findings, conclusions and essential actions from the independent review of maternity services at the Shrewsbury and Telford Hospital NHS Trust. Londres; 2022.
 10. Kirkup B. Reading the signals: maternity and neonatal services in East Kent. Londres; 2022.
-11. National Maternity and Neonatal Investigation (Baroness Amos). Reflexiones e impresiones iniciales. Londres; diciembre de 2025.
+11. Independent National Maternity and Neonatal Investigation (Baroness Amos). Reflections and initial impressions. Londres; 9 de diciembre de 2025. Informe final y recomendaciones: 30 de junio de 2026.
 12. World Health Organization. Global Patient Safety Action Plan 2021-2030. Ginebra: OMS; 2021.
 13. Thaddeus S, Maine D. Too far to walk: maternal mortality in context. *Soc Sci Med*. 1994;38:1091-110.
 

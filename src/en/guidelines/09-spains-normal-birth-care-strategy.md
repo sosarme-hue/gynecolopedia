@@ -61,7 +61,7 @@ The Strategy promoted the **birth plan**: a document in which the woman sets out
 
 - **Episiotomy**: its use has fallen markedly in Spanish public hospitals since the Strategy was published.
 - **Facilities**: many maternity units have created single labour-birth-recovery rooms, birthing pools and midwife-led low-intervention units.
-- **Caesarean sections**: still close to **one in four** births across the SNS, with wide differences between centres and between public and private hospitals; WHO proposes the Robson classification to compare them. See [caesarean section](../../obstetricia/cesarea/).
+- **Caesarean sections**: according to Ministry of Health data for 2022, they account for about **22%** of births in public SNS hospitals (a figure stable since 2012) and **35%** in private hospitals, with wide differences between centres; WHO proposes the Robson classification to compare them. See [caesarean section](../../obstetricia/cesarea/).
 - **Rights**: Organic Law 1/2023, which amended Organic Law 2/2010 on sexual and reproductive health, strengthened respectful care in gynaecology and obstetrics.
 - **Active labour**: WHO (2018) places its onset at 5 cm and advises against intervening solely because dilatation is slower than 1 cm/hour; many Spanish protocols have adopted this approach. See [onset and stages of labour](../../obstetricia/inicio-y-fases-del-parto/).
 
@@ -98,5 +98,6 @@ The 2010 clinical guideline has not been updated as a complete document, so hosp
 8. World Health Organization. WHO recommendations: intrapartum care for a positive childbirth experience. Geneva: WHO; 2018.
 9. National Institute for Health and Care Excellence. Intrapartum care (NG235). 2023.
 10. WHO, UNICEF, UNFPA, World Bank Group, UNDESA/Population Division. Trends in maternal mortality estimates 2000 to 2023. Geneva: WHO; 2025.
+11. Spanish Ministry of Health. Specialised Care Information System (SIAE): caesarean rates in public and private hospitals, 2022 data (released August 2024).
 
 *Sources reviewed and updated in December 2026.*

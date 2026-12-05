@@ -46,7 +46,7 @@ Es el uso principal. Un ciclo de [estimulación ovárica](../../tratamientos/est
 4. Cuando los folículos alcanzan el tamaño adecuado, **desencadenante** con hCG o con un agonista de la GnRH (este último reduce mucho el riesgo de hiperestimulación).
 5. Punción ovárica unas 36 horas después.
 
-La **guía de la ESHRE sobre estimulación ovárica para FIV/ICSI**, actualizada en 2025 (121 recomendaciones sobre 21 preguntas clave), revisa la evidencia sobre protocolos, dosis, desencadenantes y prevención de la hiperestimulación. Ya desde su edición anterior recomendaba el protocolo con antagonista en la mayoría de las pacientes y el agonista como desencadenante en las mujeres con respuesta alta. La guía **NICE NG257** (2026) remite a ella en lo relativo a la estimulación y la prevención de la hiperestimulación.
+La **guía de la ESHRE sobre estimulación ovárica para FIV/ICSI**, actualizada en 2025 (121 recomendaciones sobre 21 preguntas clave), revisa la evidencia sobre protocolos, dosis, desencadenantes y prevención de la hiperestimulación. Ya desde su edición anterior recomendaba el protocolo con antagonista en la mayoría de las pacientes y el agonista como desencadenante en las mujeres con respuesta alta. En el Reino Unido, la guía **NICE NG257** (marzo de 2026), que sustituye a la CG156, ordena el acceso a la FIV y sus pasos.
 
 ### Inducción de la ovulación
 

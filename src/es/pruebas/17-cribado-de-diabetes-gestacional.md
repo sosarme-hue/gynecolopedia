@@ -125,7 +125,7 @@ Tras el parto la glucosa suele normalizarse, pero el riesgo de **diabetes tipo 2
 
 ## Fuentes
 
-1. World Health Organization. *Recommendations on the care of women with diabetes during pregnancy*. Ginebra: OMS; noviembre de 2025.
+1. World Health Organization. *Recommendations on the care of women with diabetes during pregnancy*. Ginebra: OMS; 14 de noviembre de 2025 (primera guía mundial de la OMS sobre diabetes pregestacional y gestacional en el embarazo).
 2. American Diabetes Association Professional Practice Committee. 15. Management of diabetes in pregnancy: *Standards of Care in Diabetes—2026*. *Diabetes Care*. 2026;49(Suppl 1).
 3. Grupo Español de Diabetes y Embarazo (GEDE), SED, SEGO. [Diabetes mellitus y embarazo. Guía de práctica clínica actualizada 2020](https://www.sediabetes.org/wp-content/uploads/GUIA-DIABETES-MELLITUS-Y-EMBARAZO.Nov-2020_V1.pdf).
 4. NICE. [Diabetes in pregnancy: management from preconception to the postnatal period (NG3)](https://www.nice.org.uk/guidance/ng3). 2015, actualizada en 2020.

@@ -80,7 +80,7 @@ La maniobra dura unos minutos y suele ser **incómoda o dolorosa**; se detiene s
 | Bebés que vuelven a ponerse de nalgas tras una VCE con éxito | Menos del 5 % | RCOG 2017 |
 | Parto vaginal tras VCE con éxito | Alrededor de 8 de cada 10 | RCOG 2017 |
 
-La revisión **Cochrane** de Hofmeyr y colaboradores (2015) concluyó que la VCE a término **reduce de forma importante** los partos de nalgas y las **cesáreas**, sin aumentar los malos resultados perinatales. Favorecen el éxito tener partos previos, que el bebé no esté encajado, el líquido abundante, la placenta en la cara posterior y que la cabeza se palpe con facilidad.
+La revisión **Cochrane** de Hofmeyr y colaboradores (2015) concluyó que la VCE a término **reduce de forma importante** los partos de nalgas y las **cesáreas**, sin aumentar los malos resultados perinatales. Favorecen el éxito tener partos previos, que el bebé no esté encajado, el líquido abundante, la placenta en la cara posterior y que la cabeza se palpe con facilidad. Una revisión sistemática actualizada (*Am J Perinatol*, 2024) analizó los modelos que estiman la probabilidad de éxito de la VCE a partir de estos factores; pueden ayudar a informar, pero no sustituyen la valoración en consulta.
 
 ### Riesgos
 
@@ -104,7 +104,7 @@ La revisión **Cochrane** de Hofmeyr y colaboradores (2015) concluyó que la VCE
 
 El ensayo **Term Breech Trial** (Hannah y colaboradores, *Lancet*, 2000), con más de 2.000 mujeres en 26 países, comparó la **cesárea programada** con el **parto vaginal planificado**. La mortalidad perinatal o la morbilidad neonatal grave fueron del **1,6 %** con cesárea frente al **5,0 %** con parto vaginal planificado. Tras su publicación, la cesárea se convirtió en la norma en muchos países.
 
-El ensayo recibió críticas (centros con poca experiencia, selección y vigilancia heterogéneas), y su seguimiento a los **dos años** (Whyte y colaboradores, 2004) **no encontró diferencias** en muerte ni en retraso del desarrollo neurológico. El estudio observacional francés y belga **PREMODA** (Goffinet y colaboradores, 2006), con criterios de selección estrictos y equipos experimentados, mostró resultados del parto vaginal de nalgas cercanos a los de la cesárea.
+El ensayo recibió críticas (centros con poca experiencia, selección y vigilancia heterogéneas), y su seguimiento a los **dos años** (Whyte y colaboradores, 2004) **no encontró diferencias** en muerte ni en retraso del desarrollo neurológico. El estudio observacional francés y belga **PREMODA** (Goffinet y colaboradores, 2006), con criterios de selección estrictos y equipos experimentados, mostró resultados del parto vaginal de nalgas cercanos a los de la cesárea. Los estudios observacionales más recientes siguen dando resultados dispares y dependen mucho de la selección de las mujeres. En una cohorte estadounidense de partos planificados en domicilio o casa de partos (Schafer y colaboradores, *PLoS One*, 2024), algo más de la mitad de los partos de nalgas fueron vaginales, y los autores reclaman más formación y acceso hospitalario al parto vaginal de nalgas planificado, lo que subraya la importancia de un equipo con experiencia.
 
 ### Qué dicen las guías
 
@@ -169,5 +169,7 @@ Los bebés que han estado de nalgas en las últimas semanas tienen más riesgo d
 8. Hofmeyr GJ, Kulier R, West HM. External cephalic version for breech presentation at term. *Cochrane Database Syst Rev*. 2015;(4):CD000083.
 9. Coyle ME, Smith CA, Peat B. Cephalic version by moxibustion for breech presentation. *Cochrane Database Syst Rev*. 2012;(5):CD003928.
 10. National Institute for Health and Care Excellence. [Antenatal care (NG201)](https://www.nice.org.uk/guidance/ng201). 2021.
+11. Prediction models for successful external cephalic version: an updated systematic review. *Am J Perinatol*. 2024;41(S01):e3210-40.
+12. Schafer R, Bovbjerg ML, Cheyney M, Phillippi JC. Maternal and neonatal outcomes associated with breech presentation in planned community (home and birth center) births in the United States. *PLoS One*. 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

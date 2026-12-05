@@ -55,17 +55,17 @@ El lenguaje de las recomendaciones indica su fuerza: **«offer»** (ofrecer) o *
 | NG88 | Sangrado menstrual abundante | 2018 (2021) | [Sangrado menstrual abundante](../../ginecologia/sangrado-menstrual-abundante/) |
 | NG73 | Endometriosis | 2017 (noviembre de 2024) | [Endometriosis](../../ginecologia/endometriosis/) |
 | NG23 | Menopausia | 2015 (noviembre de 2024; ajuste en abril de 2026) | [Menopausia](../../ginecologia/menopausia/) |
-| NG257 | Problemas de fertilidad | Marzo de 2026 (sustituye en parte a CG156, de 2013) | [Estudio de infertilidad](../../salud-reproductiva/estudio-de-infertilidad/) |
+| NG257 | Problemas de fertilidad | 31 de marzo de 2026 (actualiza y sustituye a CG156, de 2013) | [Estudio de infertilidad](../../salud-reproductiva/estudio-de-infertilidad/) |
 | NG210 | Disfunción del suelo pélvico | 2021 | [Disfunción del suelo pélvico](../../ginecologia/disfuncion-del-suelo-pelvico/) |
 | NG123 | Incontinencia urinaria y prolapso | 2019 | [Prolapso de órganos pélvicos](../../ginecologia/prolapso-de-organos-pelvicos/) |
 | NG241 | Riesgo familiar y genético de cáncer de ovario | 2024 | [Predisposición hereditaria](../../ginecologia/predisposicion-hereditaria-al-cancer-ginecologico/) |
 
 ## Qué ha cambiado recientemente
 
-- **Menopausia (NG23, noviembre de 2024):** amplió las recomendaciones sobre la **terapia cognitivo-conductual** para los síntomas, los síntomas genitourinarios y los efectos de la terapia hormonal sobre distintos riesgos de salud, y publicó una ayuda para la decisión compartida sobre la terapia hormonal. En **abril de 2026** se ajustaron las recomendaciones sobre el **sangrado no programado durante la terapia hormonal**, para alinearlas con la guía de sospecha de cáncer. Ver [terapia hormonal de la menopausia](../../ginecologia/terapia-hormonal-de-la-menopausia/).
+- **Menopausia (NG23, noviembre de 2024):** amplió las recomendaciones sobre la **terapia cognitivo-conductual** para los síntomas, los síntomas genitourinarios y los efectos de la terapia hormonal sobre distintos riesgos de salud, y publicó una ayuda para la decisión compartida sobre la terapia hormonal. El **15 de abril de 2026** se ajustaron las recomendaciones sobre el **sangrado no programado durante la terapia hormonal**, para alinearlas con la guía de sospecha de cáncer. Ver [terapia hormonal de la menopausia](../../ginecologia/terapia-hormonal-de-la-menopausia/).
 - **Endometriosis (NG73, noviembre de 2024):** busca reconocer antes los síntomas, con circuitos de derivación más claros y más opciones de tratamiento.
 - **Fertilidad (NG257, marzo de 2026):** en la infertilidad de causa no aclarada deja de recomendar la estimulación ovárica sola y propone valorar hasta cuatro ciclos de inseminación con gonadotropinas u ofrecer FIV; desaconseja los andrógenos para mejorar el semen y los estudios de receptividad endometrial como complemento de la FIV; e incluye un circuito específico para personas con [endometriosis y deseo de embarazo](../../salud-reproductiva/fertilidad-y-endometriosis/).
-- **Síndrome de ovario poliquístico:** la guía nueva está en elaboración, con publicación provisional prevista para diciembre de 2026. El borrador usa ya la nueva denominación propuesta en 2026, **síndrome ovárico metabólico poliendocrino (PMOS)**. Ver [síndrome de ovario poliquístico](../../ginecologia/sindrome-de-ovario-poliquistico/).
+- **Síndrome de ovario poliquístico:** la guía nueva está en elaboración y adapta la guía internacional de 2023; el borrador se sometió a consulta pública en el verano de 2026 y NICE preveía publicarla a finales de 2026 (comprueba la fecha en su web). Usa ya la nueva denominación adoptada en 2026, **síndrome ovárico metabólico poliendocrino (PMOS)**. Ver [síndrome de ovario poliquístico](../../ginecologia/sindrome-de-ovario-poliquistico/).
 
 ## Diferencias con las guías españolas
 

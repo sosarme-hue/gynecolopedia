@@ -11,7 +11,7 @@ rel: salud-reproductiva/fecundacion-in-vitro-e-icsi, salud-reproductiva/reproduc
 **En resumen**
 
 - **Qué es:** El uso de **óvulos** u **ovocitos** (ovodonación) o de **semen** de una persona donante para lograr un embarazo, mediante [inseminación](../inseminacion-intrauterina/) o [fecundación in vitro](../fecundacion-in-vitro-e-icsi/). También existe la donación de **embriones** sobrantes de otras parejas.
-- **Cuánto afecta:** España es un referente europeo: según el **Registro de la SEF de 2023** (presentado en diciembre de 2025), alrededor del **20 %** de los nacimientos por reproducción asistida se producen fuera de España, sobre todo por pacientes extranjeras que vienen a recibir óvulos donados, y la transferencia de un solo embrión alcanza el **90 %** en estos ciclos.
+- **Cuánto afecta:** España es un referente europeo: según el **Registro de la SEF de 2023** (presentado en diciembre de 2025), alrededor del **20 %** de los nacimientos por reproducción asistida se producen fuera de España, sobre todo por pacientes extranjeras que vienen a recibir óvulos donados, y la transferencia de un solo embrión es la práctica mayoritaria en estos ciclos.
 - **Síntomas o cómo se detecta (para quién):** Baja reserva ovárica o edad avanzada, insuficiencia ovárica prematura, fallos repetidos de FIV, ausencia de espermatozoides, riesgo de transmitir una enfermedad genética, mujeres sin pareja masculina.
 - **Tratamiento y seguimiento:** En España la donación es **anónima, altruista y con compensación económica resarcitoria**, y de un mismo donante pueden nacer como máximo **seis hijos**. Los embarazos con óvulos donados necesitan un seguimiento obstétrico atento por su mayor riesgo de preeclampsia.
 

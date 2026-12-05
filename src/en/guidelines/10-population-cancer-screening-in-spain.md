@@ -62,7 +62,7 @@ The percentage of people aged 50-69 who report having had a faecal occult blood 
 | Lung | Assess feasibility of low-dose CT in high-risk groups | Population Screening working group (2023) and pilot projects such as Cassandra (SEPAR) |
 | Prostate | Evaluate organised programmes with PSA and MRI up to age 70 | No population programme |
 | Stomach | *Helicobacter pylori* screen-and-treat in high-incidence areas | No population programme |
-| Breast, wider age range | 45-74 years | Some communities are considering extension; the common portfolio keeps 50-69 |
+| Breast, wider age range | 45-74 years | Draft order approved by the Interterritorial Council on 23 October 2026; it takes effect once published in the BOE, with phase-in periods for the regions |
 
 ## Comparison with the UK
 

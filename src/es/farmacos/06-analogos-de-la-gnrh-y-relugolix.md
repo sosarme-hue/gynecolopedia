@@ -43,7 +43,7 @@ Las dosis y la duración las decide siempre el especialista según la indicació
 
 ### Endometriosis
 
-Las guías de la **ESHRE (2022)** y la **NICE NG73** sitúan los agonistas y antagonistas de la GnRH como **segunda línea** del dolor por endometriosis, cuando los anticonceptivos combinados o los progestágenos no bastan o no se toleran (ver [tratamiento médico de la endometriosis](../../tratamientos/tratamiento-medico-de-la-endometriosis/)). En la Unión Europea, Ryeqo (desde 2023) y Yselty (desde diciembre de 2024) están autorizados para el tratamiento sintomático de la endometriosis en mujeres adultas con tratamiento médico o quirúrgico previo. No eliminan las lesiones de forma definitiva: el dolor suele reaparecer al suspenderlos. Tampoco mejoran la fertilidad por sí mismos (ver [fertilidad y endometriosis](../../salud-reproductiva/fertilidad-y-endometriosis/)).
+Las guías de la **ESHRE (2022)** y la **NICE NG73** sitúan los agonistas y antagonistas de la GnRH como **segunda línea** del dolor por endometriosis, cuando los anticonceptivos combinados o los progestágenos no bastan o no se toleran (ver [tratamiento médico de la endometriosis](../../tratamientos/tratamiento-medico-de-la-endometriosis/)). En la Unión Europea, Ryeqo (desde noviembre de 2023) y Yselty (desde diciembre de 2024) están autorizados para el tratamiento sintomático de la endometriosis en mujeres adultas con tratamiento médico o quirúrgico previo. No eliminan las lesiones de forma definitiva: el dolor suele reaparecer al suspenderlos. Tampoco mejoran la fertilidad por sí mismos (ver [fertilidad y endometriosis](../../salud-reproductiva/fertilidad-y-endometriosis/)).
 
 ### Miomas uterinos
 
@@ -98,7 +98,7 @@ Están **contraindicados en el embarazo** y la lactancia. Antes de empezar debe 
 
 ## Situación en España
 
-Los agonistas (leuprorelina, triptorelina, goserelina) y los antagonistas inyectables para FIV están autorizados desde hace años y se usan sobre todo en el hospital y en las unidades de reproducción. Ryeqo figura como autorizado y comercializado en España (autorización europea de julio de 2021 para los miomas, ampliada a la endometriosis en 2023). Las condiciones de financiación de los antagonistas orales pueden cambiar: consulta la ficha técnica en el CIMA de la AEMPS y pregunta en tu consulta.
+Los agonistas (leuprorelina, triptorelina, goserelina) y los antagonistas inyectables para FIV están autorizados desde hace años y se usan sobre todo en el hospital y en las unidades de reproducción. Ryeqo figura como autorizado y comercializado en España (autorización europea de julio de 2021 para los miomas, ampliada a la endometriosis en noviembre de 2023, tras el dictamen favorable del CHMP de septiembre de 2023). Las condiciones de financiación de los antagonistas orales pueden cambiar: consulta la ficha técnica en el CIMA de la AEMPS y pregunta en tu consulta.
 
 ## Fuentes
 

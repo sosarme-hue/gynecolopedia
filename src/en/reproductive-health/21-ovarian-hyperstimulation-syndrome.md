@@ -172,6 +172,6 @@ The vast majority of women recover **without lasting effects**. The syndrome set
 4. Sociedad Española de Fertilidad, Ministerio de Sanidad. [Registro Nacional de Actividad 2023 – Registro SEF](https://www.sefertilidad.net/). Published December 2025.
 5. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility](https://www.who.int/publications/i/item/B09599). Geneva: WHO; 2025.
 6. Bosch E, Broer S, Griesinger G, et al. ESHRE guideline: ovarian stimulation for IVF/ICSI. *Hum Reprod Open*. 2020;2020(2):hoaa009.
-7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). London: NICE; 2013, updated 2017.
+7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). London: NICE; 2026.
 
 *Sources reviewed in December 2026.*

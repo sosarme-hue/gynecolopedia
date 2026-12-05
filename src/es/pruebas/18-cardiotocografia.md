@@ -118,7 +118,7 @@ La CTG en sí **no tiene riesgos** para la madre ni el feto. Sus «riesgos» son
 6. INFANT Collaborative Group. Computerised interpretation of fetal heart rate during labour (INFANT): a randomised controlled trial. *Lancet*. 2017;389(10080):1719-29.
 7. Belfort MA, Saade GR, Thom E, et al. A randomized trial of intrapartum fetal ECG ST-segment analysis. *N Engl J Med*. 2015;373(7):632-41.
 8. World Health Organization. *WHO recommendations: intrapartum care for a positive childbirth experience*. Ginebra: OMS; 2018.
-9. NICE. [Intrapartum care (NG235)](https://www.nice.org.uk/guidance/ng235). 2023.
+9. NICE. [Intrapartum care (NG235)](https://www.nice.org.uk/guidance/ng235). 2023; última actualización en junio de 2026.
 10. Ministerio de Sanidad. *Guía de práctica clínica sobre la atención al parto normal*. Vitoria-Gasteiz: Servicio Central de Publicaciones del Gobierno Vasco; 2010.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

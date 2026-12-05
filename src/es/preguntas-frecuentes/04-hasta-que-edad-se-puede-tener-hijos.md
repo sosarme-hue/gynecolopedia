@@ -49,7 +49,7 @@ Una analítica de AMH o un recuento de folículos indican cuántos óvulos queda
 
 ## Cuándo consultar
 
-- Tras **12 meses** de relaciones sin protección si tienes menos de 35-36 años, y tras **6 meses** si tienes más (NICE CG156 propone valorar antes a partir de los 36; la ASRM, a partir de los 35).
+- Tras **12 meses** de relaciones sin protección si tienes menos de 35-36 años, y tras **6 meses** si tienes más (la guía NICE NG257, de 2026, propone valorar antes a partir de los 36; la ASRM, a partir de los 35).
 - Antes, si tienes reglas muy irregulares, endometriosis, cirugía ovárica previa, tratamientos oncológicos o antecedentes de [insuficiencia ovárica prematura](../../ginecologia/insuficiencia-ovarica-prematura/) en la familia.
 - Si piensas posponer la maternidad, una [consulta preconcepcional](../../obstetricia/consulta-preconcepcional/) ayuda a planificar. Mira también [¿Qué pruebas se hacen antes de buscar un embarazo?](../que-pruebas-se-hacen-antes-de-buscar-un-embarazo/) e [Infertilidad: cuándo consultar](../../salud-reproductiva/infertilidad-cuando-consultar/).
 
@@ -67,4 +67,4 @@ Una analítica de AMH o un recuento de folículos indican cuántos óvulos queda
 4. Leridon H. Can assisted reproduction technology compensate for the natural decline in fertility with age? A model assessment. *Hum Reprod*. 2004;19:1548-1553.
 5. Magnus MC, Wilcox AJ, Morken NH, et al. Role of maternal age and pregnancy history in risk of miscarriage: prospective register based study. *BMJ*. 2019;364:l869.
 6. American College of Obstetricians and Gynecologists, American Society for Reproductive Medicine. Committee Opinion No. 589: Female age-related fertility decline. *Obstet Gynecol*. 2014;123:719-721.
-7. National Institute for Health and Care Excellence. Fertility problems: assessment and treatment (CG156). Londres: NICE; 2013, actualizada en 2017.
+7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). Londres: NICE; 2026.

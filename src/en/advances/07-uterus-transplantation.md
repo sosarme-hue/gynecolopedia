@@ -11,7 +11,7 @@ rel: ginecologia/malformaciones-mullerianas, salud-reproductiva/fecundacion-in-v
 **In brief**
 
 - **What it is:** A **temporary** transplant of a uterus from a living or deceased donor, so that a woman with **absolute uterine factor infertility** (no uterus, or a uterus that cannot carry a pregnancy) can become pregnant with her own eggs through IVF. After one or two births the uterus is removed.
-- **What it has shown:** Since the first birth in Sweden (September 2014), more than **130 transplants** have been performed and more than **70 children** born worldwide (Brännström, 2025). The international registry (ISUTx) confirms that most grafts are still working at one year and that many recipients have at least one live birth.
+- **What it has shown:** Since the first birth in Sweden (September 2014), more than **130 transplants** have been performed and more than **70 children** born worldwide (Brännström, 2025). The second international registry report (ISUTx, 2026) covers 91 transplants up to 2024: **74%** of grafts were still working at one year and there were 44 births.
 - **Current status:** Still an **experimental or clinical research** procedure in almost every country. In Spain, the Hospital Clínic in Barcelona performed the first transplant in 2020 and the first baby was born in 2023; in the UK, the first baby was born in February 2025.
 - **What we still need to know:** The long-term health of donors, recipients and children, how to reduce the risks of immunosuppression and who should have access.
 
@@ -60,7 +60,7 @@ The largest single-centre study (Johannesson and colleagues, *JAMA*, 2024) inclu
 
 ### The international registry (ISUTx)
 
-The International Society of Uterus Transplantation keeps a registry. Its analyses, with data from centres on several continents and mostly living donors, show that most grafts are still working at one year and that a substantial proportion of embryo transfers end in a live birth; the exact figures vary with each registry cut-off. The registry does not capture every case: according to Brännström's review in *Acta Obstetricia et Gynecologica Scandinavica* (2025), more than 130 transplants have been performed worldwide and more than 70 children born.
+The International Society of Uterus Transplantation keeps a registry. Its second report (*Human Reproduction*, 2026) analyses the **91 transplants** recorded between April 2000 and December 2024 by 24 centres on five continents: 67 from living donors and the great majority in women with MRKH syndrome. **Graft survival at 12 months was 74%**, better with premenopausal donors; there were **44 healthy singleton births** and a live birth rate of **30% per embryo transfer**. Pre-eclampsia was the most common pregnancy complication (23% of pregnancies ending in a live birth). The first report (*Transplantation*, 2023), with 45 transplants, had reported 36% per transfer. The registry does not capture every case: according to Brännström's review in *Acta Obstetricia et Gynecologica Scandinavica* (2025), more than 130 transplants have been performed worldwide and more than 70 children born.
 
 ## Risks
 
@@ -99,7 +99,8 @@ For the historical background of assisted reproduction, see [the first test-tube
 2. Ejzenberg D, et al. Livebirth after uterus transplantation from a deceased donor in a recipient with uterine infertility. *Lancet*. 2018;392:2697-2704.
 3. Johannesson L, et al. Uterus transplantation: results of the Dallas Uterus Transplant Study (DUETS). *JAMA*. 2024.
 4. Brännström M. A decade of human uterus transplantation. *Acta Obstet Gynecol Scand*. 2025.
-5. International Society of Uterus Transplantation (ISUTx). International uterus transplant registry: outcome reports.
+5. International Society of Uterus Transplantation (ISUTx). Second report of the international uterus transplant registry (2000-2024). *Hum Reprod*. 2026;41(4):541.
 6. Hospital Clínic de Barcelona. Birth of the baby of the first woman to receive a uterus transplant in Spain. Press release, May 2023.
 7. Oxford University Hospitals NHS Foundation Trust / Womb Transplant UK. First baby born in the UK following a womb transplant. April 2025.
 8. Ley 14/2006, de 26 de mayo, sobre técnicas de reproducción humana asistida (Spain). BOE.
+9. Registry of the International Society of Uterus Transplantation: First Report. *Transplantation*. 2023.

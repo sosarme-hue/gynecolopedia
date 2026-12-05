@@ -11,7 +11,7 @@ rel: farmacos/misoprostol-y-mifepristona, tratamientos/legrado-y-aspiracion-uter
 **In brief**
 
 - **What it is:** Ending a pregnancy at the pregnant person's request or for medical reasons, using **medicines** (mifepristone and misoprostol) or a **surgical procedure** (vacuum aspiration). Aftercare includes checking it is complete, treating complications, offering contraception and support.
-- **How common it is:** **Spain** recorded **106,172** induced abortions in **2024**, a rate of **12.36 per 1,000** women aged 15-44 (Ministry of Health, 2025). **England and Wales** record more than **250,000** a year. Worldwide there are about **73 million** induced abortions a year (WHO).
+- **How common it is:** **Spain** recorded **106,172** induced abortions in **2024**, a rate of just over **12 per 1,000** women aged 15-44 (Ministry of Health, October 2025). **England and Wales** record more than **250,000** a year. Worldwide there are about **73 million** induced abortions a year (WHO).
 - **How safe it is:** With recommended methods and trained staff it is one of the safest procedures in medicine. **Unsafe** abortion (without training or by dangerous methods) remains a preventable cause of maternal death worldwide.
 - **Treatment and follow-up:** Watch for bleeding, pain and fever; confirm the outcome after a medical abortion; start contraception, if wanted, **the same day**; fertility returns within weeks.
 
@@ -27,7 +27,7 @@ It is distinct from **spontaneous pregnancy loss** (miscarriage; see [early preg
 |---|---|---|
 | World | About **73 million** induced abortions a year; 6 in 10 unintended pregnancies and 3 in 10 of all pregnancies end in induced abortion | WHO fact sheet, updated December 2025 |
 | World | **45%** of abortions were unsafe in the 2010-2014 estimates, almost all in low- and middle-income countries | WHO |
-| Spain | **106,172** abortions in 2024 (+2.98% on 2023); rate **12.36 per 1,000** women aged 15-44 | Ministry of Health, IVE 2024 report (October 2025) |
+| Spain | **106,172** abortions in 2024; rate just over **12 per 1,000** women aged 15-44 | Ministry of Health, IVE 2024 report (October 2025) |
 | Spain | Only **21%** took place in public hospitals; the rest in private clinics, largely publicly funded, with wide regional differences | Ministry of Health, 2025 |
 | England and Wales | More than **250,000** abortions a year (251,377 in 2022, more in 2023); around **9 in 10** medical and the great majority before 10 weeks | Department of Health and Social Care, 2022 and 2023 statistics |
 

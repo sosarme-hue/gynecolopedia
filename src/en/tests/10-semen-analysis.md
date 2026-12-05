@@ -119,7 +119,7 @@ Semen analysis has **no physical risks**. Its cost is emotional: an abnormal res
 
 1. World Health Organization. *WHO laboratory manual for the examination and processing of human semen*. 6th ed. Geneva: WHO; 2021.
 2. Minhas S, et al. European Association of Urology Guidelines on Male Sexual and Reproductive Health: 2025 Update on Male Infertility. *Eur Urol*. 2025;87(5):601-16. doi:10.1016/j.eururo.2025.02.026.
-3. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). 2026.
+3. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). 31 March 2026 (replaces CG156).
 4. Boitrelle F, Shah R, Saleh R, et al. The sixth edition of the WHO manual for human semen analysis: a critical review and SWOT analysis. *Life (Basel)*. 2021;11(12):1368.
 5. Campbell MJ, Lotti F, Baldi E, et al. Distribution of semen examination results 2020 – a follow up of data collated for the WHO semen analysis manual 2010. *Andrology*. 2021;9(3):817-22.
 

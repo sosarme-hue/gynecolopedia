@@ -84,7 +84,7 @@ Buena parte de la decisión compartida depende de cómo se presentan los número
 - **Pictogramas** de 100 o 1.000 figuras para visualizar riesgos.
 - **Horizonte temporal**: riesgo ¿en qué plazo?
 
-Un ejemplo de obstetricia: la guía Green-top n.º 45 del RCOG sobre parto tras cesárea (2015) estima que el intento de parto vaginal termina en parto vaginal en aproximadamente **72-75 de cada 100 mujeres** y que el riesgo de **rotura uterina** es de alrededor de **1 de cada 200** (0,5 %). Presentarlo así ayuda a que cada mujer lo pondere con sus planes de futuros embarazos, su experiencia previa y sus temores.
+Un ejemplo de obstetricia: la guía Green-top n.º 45 del RCOG sobre parto tras cesárea (2.ª edición, 2015; revisada en 2023 y con una actualización en preparación, sigue siendo la vigente) estima que el intento de parto vaginal termina en parto vaginal en aproximadamente **72-75 de cada 100 mujeres** y que el riesgo de **rotura uterina** es de alrededor de **1 de cada 200** (0,5 %). Presentarlo así ayuda a que cada mujer lo pondere con sus planes de futuros embarazos, su experiencia previa y sus temores.
 
 ## Herramientas
 
@@ -134,7 +134,7 @@ Un ejemplo de obstetricia: la guía Green-top n.º 45 del RCOG sobre parto tras 
 4. Elwyn G, Durand MA, Song J, et al. A three-talk model for shared decision making: multistage consultation process. *BMJ*. 2017;359:j4891.
 5. Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica. *BOE*; 2002.
 6. Montgomery v Lanarkshire Health Board [2015] UKSC 11. Tribunal Supremo del Reino Unido; 2015.
-7. Royal College of Obstetricians and Gynaecologists. Birth after previous caesarean birth. Green-top Guideline n.º 45. Londres: RCOG; 2015.
+7. Royal College of Obstetricians and Gynaecologists. Birth after previous caesarean birth. Green-top Guideline n.º 45. 2.ª ed. Londres: RCOG; 2015 (revisada en 2023; actualización en preparación).
 8. Shorten A, Shorten B, Keogh J, West S, Morris J. Making choices for childbirth: a randomized controlled trial of a decision-aid for informed birth after cesarean. *Birth*. 2005;32:252-61.
 9. National Institute for Health and Care Excellence. [Intrapartum care (NG235)](https://www.nice.org.uk/guidance/ng235). Londres: NICE; 2023, actualizada en 2025.
 10. National Institute for Health and Care Excellence. Menopause: identification and management (NG23). Londres: NICE; actualizada en noviembre de 2024.

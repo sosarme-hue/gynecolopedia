@@ -54,13 +54,13 @@ The report *Trends in maternal mortality 2000 to 2023* (WHO, UNICEF, UNFPA, Worl
 The **MBRRACE-UK** programme (University of Oxford) confidentially investigates every maternal death, continuing a tradition of confidential enquiries that goes back to the 1950s:
 
 - In **2022-2024** the ratio was **12.80 per 100,000 maternities** (252 deaths), not significantly different from 2021-2023 (12.82) and **20% higher than in 2009-2011**, the baseline for the government's ambition to halve maternal deaths in England.
-- The leading causes were **thrombosis and thromboembolism**, followed by **heart disease** and **mental health**-related causes (suicide and substance use).
+- The full *Saving Lives, Improving Mothers' Care* report (September 2026) states that **thrombosis and thromboembolism**, **heart disease** and **psychiatric** causes remain among the leading causes of maternal death.
 - **Black** women had a mortality rate almost **three times** that of white women, and women in the most deprived areas about **twice** that of those in the least deprived.
 
 ### In Spain
 
 - The **INE** (national statistics institute) recorded a ratio of **3.43 per 100,000 live births in 2023** and **5.03 in 2024** (2030 Agenda indicator 3.1.1). These are very low figures internationally, but with few deaths any year-to-year change looks large.
-- There is **under-recording**: a registry led by the **Spanish Obstetric Safety Group** estimated a ratio of **13.76 per 100,000 births** for 2021, against 3.26 in the official figure for that year. The registry covered about a third of births, and many COVID-19 deaths in pregnant women were not coded as maternal, so it should be read as a signal, not an official figure.
+- There is **under-recording**: a registry led by the **Spanish Obstetric Safety Group** estimated a ratio of **13.76 per 100,000 births** for 2021, against 3.26 in the official figure published at the time; in July 2024 the INE recalculated the series from 2016 (also counting multiple causes of death), so older and current figures are not directly comparable. The registry covered about a third of births, and many COVID-19 deaths in pregnant women were not coded as maternal, so it should be read as a signal, not an official figure.
 - The reason for under-recording is the same everywhere: a recent pregnancy is not always recorded on the death certificate. This is why **confidential enquiry** systems that link records, like MBRRACE-UK, are recommended.
 
 ## Causes and risk factors
@@ -156,7 +156,7 @@ See also [treatment of postpartum haemorrhage](../../tratamientos/tratamiento-de
 2. Instituto Nacional de Estadística (Spain). [2030 Agenda indicators. Indicator 3.1.1: maternal mortality ratio](https://www.ine.es/dyngs/ODS/es/indicador.htm?id=4848). Accessed December 2026.
 3. Redacción Médica. [La mortalidad materna en España cuadruplica la cifra oficial del INE](https://www.redaccionmedica.com/secciones/sanidad-hoy/la-mortalidad-materna-en-espana-cuadruplica-la-cifra-oficial-del-ine-1524) (in Spanish).
 4. MBRRACE-UK. [Maternal mortality 2022-2024: data brief](https://www.npeu.ox.ac.uk/mbrrace-uk/data-brief/maternal-mortality-2022-2024). Oxford: NPEU, University of Oxford; January 2026.
-5. MBRRACE-UK. Saving Lives, Improving Mothers' Care. Oxford: NPEU, University of Oxford; 2025 and 2026.
+5. MBRRACE-UK. [Saving Lives, Improving Mothers' Care: Confidential Enquiries into Maternal Deaths and Morbidity 2022-24](https://www.npeu.ox.ac.uk/mbrrace-uk/reports/maternal-reports/maternal-report-2022-2024). Oxford: NPEU, University of Oxford; September 2026.
 6. Say L, et al. Global causes of maternal death: a WHO systematic analysis. *Lancet Glob Health*. 2014;2:e323-33.
 7. Thaddeus S, Maine D. Too far to walk: maternal mortality in context. *Soc Sci Med*. 1994;38:1091-110.
 8. WOMAN Trial Collaborators. Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN). *Lancet*. 2017;389:2105-16.

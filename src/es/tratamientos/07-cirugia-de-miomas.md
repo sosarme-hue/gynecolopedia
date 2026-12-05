@@ -110,7 +110,7 @@ La miomectomía histeroscópica y laparoscópica se realiza en la mayoría de lo
 1. Uterine fibroids: rapid evidence review. *Am Fam Physician*. 2025;112(4):393-400.
 2. Fu, Zhang, et al. Risk factors for pregnancy-related uterine rupture following laparoscopic myomectomy: a systematic review and meta-analysis. *Medicine (Baltimore)*. 2025.
 3. The impact of laparoscopic myomectomy on pregnancy outcomes: a systematic review. *J Pers Med*. 2024;14(4):340.
-4. National Institute for Health and Care Excellence. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88). Londres: NICE; 2018, con actualizaciones posteriores.
+4. National Institute for Health and Care Excellence. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88). Londres: NICE; 2018, última actualización en julio de 2026.
 5. National Institute for Health and Care Excellence. [Laparoscopic removal of uterine fibroids with power morcellation (IPG703, ahora HTG589)](https://www.nice.org.uk/guidance/htg589). Londres: NICE; 2021.
 6. US Food and Drug Administration. Laparoscopic power morcellators: safety communications (2014 y 2020).
 7. Manyonda I, Belli AM, Lumsden MA, et al. Uterine-artery embolization or myomectomy for uterine fibroids (FEMME). *N Engl J Med*. 2020;383:440-51.

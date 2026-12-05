@@ -130,6 +130,6 @@ La **Ley 14/2006 sobre técnicas de reproducción humana asistida** regula la FI
 7. Yan J, et al. Live birth with or without preimplantation genetic testing for aneuploidy. *N Engl J Med*. 2021;385:2047-58.
 8. Palermo G, et al. Pregnancies after intracytoplasmic injection of single spermatozoon into an oocyte. *Lancet*. 1992;340:17-8.
 9. Ley 14/2006, de 26 de mayo, sobre técnicas de reproducción humana asistida. *BOE*.
-10. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). Última actualización 2017.
+10. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). Londres: NICE; 2026.
 
 *Fuentes revisadas en diciembre de 2026.*

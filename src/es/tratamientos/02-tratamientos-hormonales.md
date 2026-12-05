@@ -88,7 +88,7 @@ Los productos se autorizan por la EMA o la AEMPS y las fichas técnicas están e
 ## Fuentes
 
 1. The 2022 hormone therapy position statement of The North American Menopause Society. *Menopause*. 2022;29:767-94.
-2. NICE. [Menopause: identification and management (NG23)](https://www.nice.org.uk/guidance/ng23). Actualizada en noviembre de 2024 y en 2026.
+2. NICE. [Menopause: identification and management (NG23)](https://www.nice.org.uk/guidance/ng23). Actualizada en noviembre de 2024 y en abril de 2026.
 3. U.S. Food and Drug Administration. Anuncio de retirada del recuadro negro de la terapia hormonal de la menopausia. 10 de noviembre de 2025; cambios de prospecto aprobados en febrero de 2026.
 4. European Medicines Agency. Combined hormonal contraceptives: article 31 referral (riesgo de tromboembolismo venoso). 2014.
 5. Mørch LS, et al. Contemporary hormonal contraception and the risk of breast cancer. *N Engl J Med*. 2017;377:2228-39.

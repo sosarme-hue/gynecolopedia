@@ -108,8 +108,8 @@ Los de cualquier **extracción de sangre**: dolor, hematoma o mareo. El riesgo r
 
 1. Panay N, et al. Evidence-based guideline: premature ovarian insufficiency (ESHRE, ASRM, CRE-WHiRL, IMS). *Hum Reprod Open*. 2024; y *Climacteric*. 2024;27(6):510-520.
 2. ESHRE Ovarian Stimulation Guideline Group (Ata B, Bosch E, Broer S, et al.). ESHRE guideline: ovarian stimulation for IVF/ICSI: an update in 2025. *Hum Reprod*. 2026.
-3. National Institute for Health and Care Excellence. [Menopause: identification and management (NG23)](https://www.nice.org.uk/guidance/ng23). Actualizada en noviembre de 2024.
-4. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). 2026.
+3. National Institute for Health and Care Excellence. [Menopause: identification and management (NG23)](https://www.nice.org.uk/guidance/ng23). Actualizada en noviembre de 2024 y en abril de 2026.
+4. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). 31 de marzo de 2026 (sustituye a CG156).
 5. Teede HJ, Tay CT, Laven JJE, et al. Recommendations from the 2023 international evidence-based guideline for the assessment and management of polycystic ovary syndrome. *Hum Reprod*. 2023;38(9):1655-79.
 6. Steiner AZ, Pritchard D, Stanczyk FZ, et al. Association between biomarkers of ovarian reserve and infertility among older women of reproductive age. *JAMA*. 2017;318(14):1367-76.
 7. Practice Committee of the American Society for Reproductive Medicine. Testing and interpreting measures of ovarian reserve: a committee opinion. *Fertil Steril*. 2020;114(6):1151-7.

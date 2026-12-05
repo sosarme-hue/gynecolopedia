@@ -11,7 +11,7 @@ rel: farmacos/misoprostol-y-mifepristona, tratamientos/legrado-y-aspiracion-uter
 **En resumen**
 
 - **Qué es:** La finalización de un embarazo por decisión de la persona embarazada o por motivos médicos, mediante **medicamentos** (mifepristona y misoprostol) o un **procedimiento instrumental** (aspiración). La atención posterior incluye comprobar que se ha completado, tratar complicaciones, ofrecer anticoncepción y apoyo.
-- **Cuánto afecta:** En **España** se realizaron **106.172** interrupciones voluntarias del embarazo (IVE) en **2024**, una tasa de **12,36 por 1.000** mujeres de 15 a 44 años (Ministerio de Sanidad, 2025). En el mundo hay unos **73 millones** de abortos inducidos al año (OMS).
+- **Cuánto afecta:** En **España** se realizaron **106.172** interrupciones voluntarias del embarazo (IVE) en **2024**, con una tasa de algo más de **12 por 1.000** mujeres de 15 a 44 años (Ministerio de Sanidad, octubre de 2025). En el mundo hay unos **73 millones** de abortos inducidos al año (OMS).
 - **Seguridad:** Con métodos recomendados y personal formado es uno de los procedimientos más seguros de la medicina. El aborto **inseguro** (sin formación o con métodos peligrosos) sigue siendo una causa evitable de muerte materna en el mundo.
 - **Después:** Vigilar sangrado, dolor y fiebre; confirmar el resultado si se ha hecho con medicamentos; empezar un anticonceptivo, si se desea, **desde el mismo día**; la fertilidad vuelve en pocas semanas.
 
@@ -27,7 +27,7 @@ Se distingue de la **pérdida gestacional espontánea** («aborto espontáneo»,
 |---|---|---|
 | Mundo | Unos **73 millones** de abortos inducidos al año; 6 de cada 10 embarazos no deseados y 3 de cada 10 embarazos totales terminan en aborto inducido | OMS, nota descriptiva actualizada en diciembre de 2025 |
 | Mundo | El **45 %** de los abortos eran inseguros en las estimaciones de 2010-2014, casi todos en países de ingresos bajos y medios | OMS |
-| España | **106.172** IVE en 2024 (+2,98 % respecto a 2023); tasa de **12,36 por 1.000** mujeres de 15-44 años | Ministerio de Sanidad, informe IVE 2024 (octubre de 2025) |
+| España | **106.172** IVE en 2024; tasa de algo más de **12 por 1.000** mujeres de 15-44 años | Ministerio de Sanidad, informe IVE 2024 (octubre de 2025) |
 | España | Solo el **21 %** se realizó en centros públicos; el resto en centros privados, en buena parte con financiación pública, con grandes diferencias entre comunidades | Ministerio de Sanidad, 2025 |
 | Inglaterra y Gales | Más de **250.000** abortos al año (251.377 en 2022, más en 2023); en torno a **9 de cada 10** farmacológicos y la gran mayoría antes de las 10 semanas | Department of Health and Social Care, estadísticas de 2022 y 2023 |
 

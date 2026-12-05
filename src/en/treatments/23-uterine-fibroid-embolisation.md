@@ -109,6 +109,6 @@ In Spain, fibroid embolisation is carried out in the vascular and interventional
 5. Gupta JK, Sinha A, Lumsden MA, Hickey M. Uterine artery embolization for symptomatic uterine fibroids. *Cochrane Database Syst Rev*. 2014;(12):CD005073.
 6. de Bruijn AM, Ankum WM, Reekers JA, et al. Uterine artery embolization vs hysterectomy in the treatment of symptomatic uterine fibroids: 10-year outcomes from the randomized EMMY trial. *Am J Obstet Gynecol*. 2016.
 7. American College of Obstetricians and Gynecologists. Management of symptomatic uterine leiomyomas. Practice Bulletin No. 228. *Obstet Gynecol*. 2021;137:e100-15.
-8. National Institute for Health and Care Excellence. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88). London: NICE; 2018, updated 2021.
+8. National Institute for Health and Care Excellence. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88). London: NICE; 2018, last updated July 2026.
 
 *Sources reviewed and updated in December 2026.*

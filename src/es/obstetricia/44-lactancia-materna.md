@@ -11,7 +11,7 @@ rel: obstetricia/mastitis-durante-la-lactancia, tratamientos/apoyo-a-la-lactanci
 **En resumen**
 
 - **Qué es:** Alimentar al bebé con leche de su madre, directamente del pecho o extraída. La OMS y UNICEF recomiendan **lactancia exclusiva durante los primeros 6 meses** y mantenerla, junto con otros alimentos, **hasta los 2 años o más**, mientras madre e hijo lo deseen.
-- **Cuánto afecta:** En el mundo, **casi la mitad** de los menores de 6 meses reciben lactancia exclusiva (Global Breastfeeding Scorecard, 2025). En España, según la Encuesta de Salud de España 2023 (Ministerio de Sanidad e INE, 2025), el **47 %** de los bebés seguían con lactancia exclusiva a los 6 meses, el valor más alto de la serie.
+- **Cuánto afecta:** En el mundo, **casi la mitad** de los menores de 6 meses reciben lactancia exclusiva (Global Breastfeeding Scorecard, 2025). En España, según la Encuesta de Salud de España 2023 (Ministerio de Sanidad, agosto de 2025), el **47 %** de los bebés seguían con lactancia exclusiva a los 6 meses, el valor más alto de la serie.
 - **Síntomas o cómo se detecta:** Una lactancia que va bien se reconoce por un bebé que hace tomas frecuentes (8-12 al día al principio), moja pañales, recupera su peso de nacimiento hacia los 10-14 días y una madre sin dolor intenso.
 - **Tratamiento y seguimiento:** Contacto piel con piel e inicio en la primera hora, tomas a demanda, ayuda con la postura y el agarre, y apoyo de matronas, enfermería pediátrica, consultoras y grupos. La mayoría de los problemas (dolor, grietas, poca leche percibida) tienen solución.
 
@@ -30,7 +30,7 @@ La **prolactina** estimula la producción y la **oxitocina** la salida de la lec
 ## Cuánto afecta
 
 - **Mundo**: según el *Global Breastfeeding Scorecard 2025* (OMS y UNICEF), casi la mitad de los menores de 6 meses reciben lactancia exclusiva, con una mejora clara en la última década. La Asamblea Mundial de la Salud se ha marcado el objetivo del **60 % para 2030**.
-- **España**: la Encuesta de Salud de España 2023 mostró lactancia exclusiva en el **75 %** de los bebés a las 6 semanas, el **65,7 %** a los 3 meses y el **47 %** a los 6 meses; la lactancia de cualquier tipo a los 6 meses pasó del 38,8 % en 2006 al **66,3 %** en 2023 (Ministerio de Sanidad, agosto de 2025). Estudios en atención primaria muestran cifras más bajas en algunas poblaciones.
+- **España**: según la Encuesta de Salud de España 2023, el **47 %** de los bebés recibía lactancia exclusiva a los 6 meses, el valor más alto de la serie (Ministerio de Sanidad, agosto de 2025); la lactancia exclusiva o mixta a los 6 meses pasó del 38,8 % en 2006 al **66,3 %** en 2023, según el informe monográfico sobre alimentación de esa encuesta (Ministerio de Sanidad e INE, octubre de 2026). Estudios en atención primaria muestran cifras más bajas en algunas poblaciones.
 - **Inglaterra**: en 2024-2025, **algo más de la mitad** de los bebés recibían leche materna (total o parcial) a las 6-8 semanas (datos de la Office for Health Improvement and Disparities, OHID).
 - El análisis de la serie de *The Lancet* de 2016 (Victora y colaboradores) estimó que una lactancia casi universal podría evitar unas **823.000 muertes infantiles** y unas **20.000 muertes por cáncer de mama** al año.
 
@@ -141,13 +141,14 @@ El **Código Internacional de Comercialización de Sucedáneos de la Leche Mater
 ## Fuentes
 
 1. World Health Organization, UNICEF. [Global Breastfeeding Scorecard 2025](https://www.globalbreastfeedingcollective.org/documents/global-breastfeeding-scorecard-2025). Global Breastfeeding Collective; 2025.
-2. Ministerio de Sanidad. La lactancia materna a los seis meses aumenta más de un 70 % desde 2006 (Encuesta de Salud de España 2023). Nota de prensa, agosto de 2025.
-3. Office for Health Improvement and Disparities. [Breastfeeding at 6 to 8 weeks: data for 2024 to 2025](https://www.gov.uk/government/statistics/breastfeeding-at-6-to-8-weeks-data-for-2024-to-2025). Londres; 2025.
-4. Victora CG, et al. Breastfeeding in the 21st century: epidemiology, mechanisms, and lifelong effect. *Lancet*. 2016;387:475-90.
-5. Serie de *The Lancet* sobre lactancia materna (Breastfeeding Series). *Lancet*. 2023.
-6. World Health Organization, UNICEF. Implementation guidance: protecting, promoting and supporting breastfeeding in facilities providing maternity and newborn services: the revised Baby-friendly Hospital Initiative. Ginebra: OMS; 2018.
-7. World Health Organization. International Code of Marketing of Breast-milk Substitutes. Ginebra: OMS; 1981.
-8. Meek JY, Noble L; Section on Breastfeeding. Policy statement: breastfeeding and the use of human milk. *Pediatrics*. 2022;150:e2022057988.
-9. España. Real Decreto-ley 9/2025, de 29 de julio. *BOE*, 30 de julio de 2025.
+2. Ministerio de Sanidad. [Casi la mitad de los bebés reciben lactancia materna exclusiva a los 6 meses](https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6734) (Encuesta de Salud de España 2023). Nota de prensa, agosto de 2025.
+3. Ministerio de Sanidad. [La lactancia materna a los seis meses aumenta más de un 70 % desde 2006](https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6985) (Encuesta de Salud de España 2023, informe monográfico de alimentación). Nota de prensa, octubre de 2026.
+4. Office for Health Improvement and Disparities. [Breastfeeding at 6 to 8 weeks: data for 2024 to 2025](https://www.gov.uk/government/statistics/breastfeeding-at-6-to-8-weeks-data-for-2024-to-2025). Londres; 2025.
+5. Victora CG, et al. Breastfeeding in the 21st century: epidemiology, mechanisms, and lifelong effect. *Lancet*. 2016;387:475-90.
+6. Serie de *The Lancet* sobre lactancia materna (Breastfeeding Series). *Lancet*. 2023.
+7. World Health Organization, UNICEF. Implementation guidance: protecting, promoting and supporting breastfeeding in facilities providing maternity and newborn services: the revised Baby-friendly Hospital Initiative. Ginebra: OMS; 2018.
+8. World Health Organization. International Code of Marketing of Breast-milk Substitutes. Ginebra: OMS; 1981.
+9. Meek JY, Noble L; Section on Breastfeeding. Policy statement: breastfeeding and the use of human milk. *Pediatrics*. 2022;150:e2022057988.
+10. España. Real Decreto-ley 9/2025, de 29 de julio. *BOE*, 30 de julio de 2025.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

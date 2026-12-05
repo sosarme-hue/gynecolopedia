@@ -55,17 +55,17 @@ The wording shows the strength of each recommendation: **"offer"** or **"do not 
 | NG88 | Heavy menstrual bleeding | 2018 (2021) | [Heavy menstrual bleeding](../../ginecologia/sangrado-menstrual-abundante/) |
 | NG73 | Endometriosis | 2017 (November 2024) | [Endometriosis](../../ginecologia/endometriosis/) |
 | NG23 | Menopause | 2015 (November 2024; amended April 2026) | [Menopause](../../ginecologia/menopausia/) |
-| NG257 | Fertility problems | March 2026 (partly replaces CG156, 2013) | [Infertility investigations](../../salud-reproductiva/estudio-de-infertilidad/) |
+| NG257 | Fertility problems | 31 March 2026 (updates and replaces CG156, 2013) | [Infertility investigations](../../salud-reproductiva/estudio-de-infertilidad/) |
 | NG210 | Pelvic floor dysfunction | 2021 | [Pelvic floor dysfunction](../../ginecologia/disfuncion-del-suelo-pelvico/) |
 | NG123 | Urinary incontinence and pelvic organ prolapse | 2019 | [Pelvic organ prolapse](../../ginecologia/prolapso-de-organos-pelvicos/) |
 | NG241 | Familial and genetic risk of ovarian cancer | 2024 | [Hereditary predisposition](../../ginecologia/predisposicion-hereditaria-al-cancer-ginecologico/) |
 
 ## What has changed recently
 
-- **Menopause (NG23, November 2024):** expanded recommendations on **cognitive behavioural therapy** for symptoms, genitourinary symptoms and the effects of hormone therapy on different health risks, and published a decision aid on HRT. In **April 2026** the recommendations on **unscheduled bleeding on HRT** were amended to align with the suspected cancer guideline. See [menopausal hormone therapy](../../ginecologia/terapia-hormonal-de-la-menopausia/).
+- **Menopause (NG23, November 2024):** expanded recommendations on **cognitive behavioural therapy** for symptoms, genitourinary symptoms and the effects of hormone therapy on different health risks, and published a decision aid on HRT. On **15 April 2026** the recommendations on **unscheduled bleeding on HRT** were amended to align with the suspected cancer guideline. See [menopausal hormone therapy](../../ginecologia/terapia-hormonal-de-la-menopausia/).
 - **Endometriosis (NG73, November 2024):** aims at earlier recognition of symptoms, with clearer referral pathways and more treatment options.
 - **Fertility (NG257, March 2026):** for unexplained infertility it no longer recommends ovarian stimulation alone and suggests considering up to four cycles of intrauterine insemination with gonadotrophins or offering IVF; it advises against androgens to improve semen quality and against endometrial receptivity testing as an IVF add-on; and it includes a specific pathway for people with [endometriosis who wish to conceive](../../salud-reproductiva/fertilidad-y-endometriosis/).
-- **Polycystic ovary syndrome:** the new guideline is in development, with provisional publication expected in December 2026. The draft already uses the new name proposed in 2026, **polyendocrine metabolic ovarian syndrome (PMOS)**. See [polycystic ovary syndrome](../../ginecologia/sindrome-de-ovario-poliquistico/).
+- **Polycystic ovary syndrome:** the new guideline is in development and adapts the 2023 international guideline; the draft went out for public consultation in summer 2026 and NICE expected to publish it in late 2026 (check the date on its website). It already uses the new name adopted in 2026, **polyendocrine metabolic ovarian syndrome (PMOS)**. See [polycystic ovary syndrome](../../ginecologia/sindrome-de-ovario-poliquistico/).
 
 ## Differences from Spanish guidance
 

@@ -11,7 +11,7 @@ rel: salud-reproductiva/preservacion-de-la-fertilidad, salud-reproductiva/reserv
 **En resumen**
 
 - **Qué es:** Una técnica que congela de forma ultrarrápida los óvulos obtenidos tras una estimulación ovárica, para descongelarlos años después, fecundarlos en el laboratorio y transferir los embriones al útero. Se usa por motivos médicos (cáncer, endometriosis grave) o por decisión personal de retrasar la maternidad (vitrificación «electiva» o «social»).
-- **Cuánto afecta:** Es una práctica en rápido aumento. En el Reino Unido, los ciclos de congelación de óvulos pasaron de **2.567 en 2019 a 6.932 en 2023**, con una edad media al congelar de **35 años** y al descongelar de **40** (HFEA, 2025). En España, el Registro SEF de 2023 recoge un aumento del 13 % de la vitrificación para preservar la fertilidad respecto a 2022.
+- **Cuánto afecta:** Es una práctica en rápido aumento. En el Reino Unido, los ciclos de congelación de óvulos pasaron de **2.567 en 2019 a 6.932 en 2023**, con una edad media al congelar de **35 años** y al descongelar de **40** (HFEA, 2025). En España, el Registro SEF de 2023 refleja que la vitrificación de óvulos para preservar la fertilidad sigue aumentando.
 - **Síntomas o cómo se detecta (para quién):** Mujeres y personas con ovarios que desean posponer el embarazo, que van a recibir tratamientos que dañan los ovarios, o que tienen una enfermedad que amenaza su reserva ovárica.
 - **Tratamiento y seguimiento:** Unos 10-12 días de inyecciones hormonales, una punción de los ovarios con sedación y el almacenamiento en nitrógeno líquido. Las probabilidades de tener un hijo dependen sobre todo de **la edad al congelar y del número de óvulos**; **no hay garantía**.
 

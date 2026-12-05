@@ -84,7 +84,7 @@ In October 2025, **WHO, FIGO and the International Confederation of Midwives (IC
 
 - **Confidential review of deaths and severe cases**, as MBRRACE-UK and its predecessors have done for decades, or the maternal death surveillance and response promoted by WHO.
 - **Just culture:** distinguishing human error, at-risk behaviour and recklessness; no fear of reporting. In Spain, the patient safety incident reporting and learning system (SiNASP) and the **National Health System Patient Safety Strategy 2025-2035**, approved by the Interterritorial Council in 2025, provide the general framework. In England, the Patient Safety Incident Response Framework plays a similar role.
-- **Independent maternity reviews** in the UK (Ockenden in 2022 and Kirkup in East Kent in 2022) described avoidable deaths of mothers and babies, cultures that did not listen to families and repeated failures to learn. In December 2025, the national investigation led by Baroness Amos noted that **748 recommendations** on maternity and neonatal care had been made in a decade, yet safe care was still not reliable across England.
+- **Independent maternity reviews** in the UK (Ockenden in 2022 and Kirkup in East Kent in 2022) described avoidable deaths of mothers and babies, cultures that did not listen to families and repeated failures to learn. In December 2025, the national investigation led by Baroness Amos noted that **748 recommendations** on maternity and neonatal care had been made in a decade, yet safe care was still not reliable across England. Its final report, published on 30 June 2026 after hearing from more than 450 families, concluded that England's maternity and neonatal system is no longer able to deliver high-quality care consistently and called for urgent reform.
 - **Equity:** analysing outcomes by ethnicity, language and social circumstances; using professional interpreters; tackling bias.
 
 ## The role of women, families and primary care
@@ -124,7 +124,7 @@ In October 2025, **WHO, FIGO and the International Confederation of Midwives (IC
 8. Spanish Ministry of Health. [National Health System Patient Safety Strategy 2025-2035](https://seguridaddelpaciente.sanidad.gob.es/docs/estrategia_seguridad_paciente_T25_35.pdf). Madrid; 2025.
 9. Ockenden D. Findings, conclusions and essential actions from the independent review of maternity services at the Shrewsbury and Telford Hospital NHS Trust. London; 2022.
 10. Kirkup B. Reading the signals: maternity and neonatal services in East Kent. London; 2022.
-11. National Maternity and Neonatal Investigation (Baroness Amos). Reflections and initial impressions. London; December 2025.
+11. Independent National Maternity and Neonatal Investigation (Baroness Amos). Reflections and initial impressions. London; 9 December 2025. Final report and recommendations: 30 June 2026.
 12. World Health Organization. Global Patient Safety Action Plan 2021-2030. Geneva: WHO; 2021.
 13. Thaddeus S, Maine D. Too far to walk: maternal mortality in context. *Soc Sci Med*. 1994;38:1091-110.
 

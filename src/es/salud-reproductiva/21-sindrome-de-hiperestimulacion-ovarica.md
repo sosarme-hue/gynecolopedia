@@ -172,6 +172,6 @@ La inmensa mayoría de las mujeres se recupera **sin secuelas**. El síndrome me
 4. Sociedad Española de Fertilidad, Ministerio de Sanidad. [Registro Nacional de Actividad 2023 – Registro SEF](https://www.sefertilidad.net/). Presentado en diciembre de 2025.
 5. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility](https://www.who.int/publications/i/item/B09599). Ginebra: OMS; 2025.
 6. Bosch E, Broer S, Griesinger G, et al. ESHRE guideline: ovarian stimulation for IVF/ICSI. *Hum Reprod Open*. 2020;2020(2):hoaa009.
-7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). Londres: NICE; 2013, actualizada en 2017.
+7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). Londres: NICE; 2026.
 
 *Fuentes revisadas en diciembre de 2026.*

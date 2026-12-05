@@ -61,7 +61,7 @@ La Estrategia impulsó el **plan de parto y nacimiento**: un documento en el que
 
 - **Episiotomía**: su uso ha bajado de forma muy marcada en los hospitales públicos desde la publicación de la Estrategia.
 - **Espacios**: muchas maternidades han creado salas de dilatación-parto-recuperación individuales, bañeras de dilatación y unidades de parto de baja intervención dirigidas por matronas.
-- **Cesáreas**: siguen cerca de **una de cada cuatro** en el conjunto del SNS, con diferencias amplias entre centros y entre hospitales públicos y privados; la OMS propone la clasificación de Robson para compararlas. Ver [cesárea](../../obstetricia/cesarea/).
+- **Cesáreas**: según los datos del Ministerio de Sanidad de 2022, rondan el **22 %** de los partos en los hospitales públicos del SNS (una cifra estable desde 2012) y el **35 %** en los privados, con diferencias amplias entre centros; la OMS propone la clasificación de Robson para compararlas. Ver [cesárea](../../obstetricia/cesarea/).
 - **Derechos**: la Ley Orgánica 1/2023, que modificó la Ley Orgánica 2/2010 de salud sexual y reproductiva, reforzó la atención respetuosa en el ámbito ginecológico y obstétrico.
 - **Fase activa**: la OMS (2018) sitúa su inicio en los 5 cm y desaconseja intervenir solo por una dilatación más lenta de 1 cm/h; muchos protocolos españoles han incorporado este enfoque. Ver [inicio y fases del parto](../../obstetricia/inicio-y-fases-del-parto/).
 
@@ -98,5 +98,6 @@ La guía de práctica clínica de 2010 no se ha actualizado como documento compl
 8. World Health Organization. WHO recommendations: intrapartum care for a positive childbirth experience. Geneva: WHO; 2018.
 9. National Institute for Health and Care Excellence. Intrapartum care (NG235). 2023.
 10. WHO, UNICEF, UNFPA, World Bank Group, UNDESA/Population Division. Trends in maternal mortality estimates 2000 to 2023. Geneva: WHO; 2025.
+11. Ministerio de Sanidad. Sistema de Información de Atención Especializada (SIAE): tasas de cesárea en hospitales públicos y privados, datos de 2022 (difundidos en agosto de 2024).
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

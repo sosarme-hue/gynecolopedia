@@ -103,7 +103,7 @@ Treatment depends on severity and on the woman's preferences, through [shared de
 - Many **antidepressants** (especially selective serotonin reuptake inhibitors, SSRIs) are used in pregnancy and breastfeeding with a well-studied safety profile; the absolute risk of effects on the baby is low. The choice and regimen are individual. See [medicines and exposures in pregnancy](../medicamentos-y-exposiciones-en-el-embarazo/).
 - **Do not stop treatment on your own** on finding out you are pregnant: discuss it first, ideally at a [preconception consultation](../consulta-preconcepcional/).
 - **Valproate** is contraindicated in women who could become pregnant except under very strict conditions, because of its risk of malformations and neurodevelopmental problems (see [thalidomide and medicines in pregnancy](../../historia/la-talidomida-y-los-farmacos-en-el-embarazo/)).
-- **New medicines for postnatal depression**: intravenous **brexanolone** (approved in the US in 2019) and oral **zuranolone**, a GABA-A receptor modulator taken for 14 days. In the SKYLARK trial (Deligiannidis and colleagues, 2023) it reduced depressive symptoms faster than placebo. Zuranolone (Zurzuvae) is **authorised in the European Union** for postpartum depression in adults, according to the EMA; availability in each country, including the UK, should be checked locally. It causes drowsiness, and driving must be avoided during and shortly after treatment.
+- **New medicines for postnatal depression**: intravenous **brexanolone** (approved in the US in 2019) and oral **zuranolone**, a GABA-A receptor modulator taken for 14 days. In the SKYLARK trial (Deligiannidis and colleagues, 2023) it reduced depressive symptoms faster than placebo. Zuranolone (Zurzuvae) received **EU marketing authorisation in September 2025** for postpartum depression in adults (EMA), and in the UK the **MHRA** approved it in August 2025 for moderate or severe postnatal depression, to be started under the supervision of a specialist team; in its August 2025 draft guidance, NICE did not recommend it for use on the NHS in England. Availability in Spain should be checked in CIMA (AEMPS). It is contraindicated in pregnancy, so effective contraception is needed during treatment and for one week afterwards. It causes drowsiness, and driving must be avoided during and shortly after treatment.
 - **Electroconvulsive therapy** remains an effective option for severe depression or psychosis that does not respond.
 
 ### Prevention
@@ -158,7 +158,8 @@ Most women **recover fully** with treatment. Perinatal depression can **recur** 
 7. Woody CA, Ferrari AJ, Siskind DJ, Whiteford HA, Harris MG. A systematic review and meta-regression of the prevalence and incidence of perinatal depression. *J Affect Disord*. 2017;219:86-92.
 8. Deligiannidis KM, et al. Zuranolone for the treatment of postpartum depression. *Am J Psychiatry*. 2023;180:668-75.
 9. US Preventive Services Task Force. Interventions to prevent perinatal depression: recommendation statement. *JAMA*. 2019;321:580-7.
-10. European Medicines Agency. [Zurzuvae (zuranolone): EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/zurzuvae). 2025 update.
-11. Spanish Ministry of Health. *Estrategia de Salud Mental del Sistema Nacional de Salud 2022-2026*. Madrid; 2022.
+10. European Medicines Agency. [Zurzuvae (zuranolone): EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/zurzuvae). EU authorisation: 17 September 2025.
+11. Medicines and Healthcare products Regulatory Agency. [MHRA approves zuranolone to treat postnatal depression in adults following childbirth](https://www.gov.uk/government/news/mhra-approves-zuranolone-to-treat-postnatal-depression-in-adults-following-childbirth). London; August 2025.
+12. Spanish Ministry of Health. *Estrategia de Salud Mental del Sistema Nacional de Salud 2022-2026*. Madrid; 2022.
 
 *Sources reviewed in December 2026.*

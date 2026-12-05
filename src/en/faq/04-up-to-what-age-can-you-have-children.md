@@ -49,7 +49,7 @@ An AMH blood test or antral follicle count shows how many eggs remain, but **doe
 
 ## When to seek advice
 
-- After **12 months** of unprotected sex if you are under 35-36, and after **6 months** if older (NICE CG156 suggests earlier assessment from 36; ASRM from 35).
+- After **12 months** of unprotected sex if you are under 35-36, and after **6 months** if older (NICE NG257, from 2026, suggests earlier assessment from 36; ASRM from 35).
 - Sooner if you have very irregular periods, endometriosis, previous ovarian surgery, cancer treatment or a family history of [premature ovarian insufficiency](../../ginecologia/insuficiencia-ovarica-prematura/).
 - If you are thinking of delaying parenthood, [preconception care](../../obstetricia/consulta-preconcepcional/) helps you plan. See also [What tests should you have before trying for a baby?](../que-pruebas-se-hacen-antes-de-buscar-un-embarazo/) and [Infertility: when to seek help](../../salud-reproductiva/infertilidad-cuando-consultar/).
 
@@ -67,4 +67,4 @@ An AMH blood test or antral follicle count shows how many eggs remain, but **doe
 4. Leridon H. Can assisted reproduction technology compensate for the natural decline in fertility with age? A model assessment. *Hum Reprod*. 2004;19:1548-1553.
 5. Magnus MC, Wilcox AJ, Morken NH, et al. Role of maternal age and pregnancy history in risk of miscarriage: prospective register based study. *BMJ*. 2019;364:l869.
 6. American College of Obstetricians and Gynecologists, American Society for Reproductive Medicine. Committee Opinion No. 589: Female age-related fertility decline. *Obstet Gynecol*. 2014;123:719-721.
-7. National Institute for Health and Care Excellence. Fertility problems: assessment and treatment (CG156). London: NICE; 2013, updated 2017.
+7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). London: NICE; 2026.

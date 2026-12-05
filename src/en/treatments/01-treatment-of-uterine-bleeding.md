@@ -98,7 +98,7 @@ In Spain, the levonorgestrel IUD, tranexamic acid, NSAIDs and iron are available
 
 ## Sources
 
-1. NICE. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88). Published 2018, with later updates.
+1. NICE. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88). Published 2018; last updated July 2026.
 2. Munro MG, et al. The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes of abnormal uterine bleeding in the reproductive years: 2018 revisions. *Int J Gynaecol Obstet*. 2018;143:393-408.
 3. Gupta J, et al. Levonorgestrel intrauterine system versus medical therapy for menorrhagia (ECLIPSE). *N Engl J Med*. 2013;368:128-37.
 4. Women who experience heavy menstrual bleeding: prevalence and characteristics. *Med J Aust*. 2025;222(4).

@@ -12,7 +12,7 @@ rel: obstetricia/preeclampsia-y-eclampsia, farmacos/aspirina-para-prevenir-la-pr
 
 - **Qué es:** Un cálculo de riesgo entre las **semanas 11 y 14** que combina los antecedentes con la **tensión arterial media**, el **Doppler de las arterias uterinas** y un marcador en sangre (**PlGF** o PAPP-A) para identificar el riesgo de **preeclampsia prematura** (antes de la semana 37).
 - **Qué ha demostrado:** El algoritmo de la Fetal Medicine Foundation (FMF) detecta en torno al **75-80 % de las preeclampsias prematuras**, frente a un 40 % con los factores de riesgo clásicos (SPREE, 2018); en el alto riesgo, la **aspirina** nocturna las redujo un **62 %** (ASPRE, *NEJM*, 2017).
-- **Estado actual:** En 2026, el Ministerio de Sanidad lo incorporó por orden ministerial a la **cartera común del Sistema Nacional de Salud**. NICE y el ACOG siguen usando factores de riesgo.
+- **Estado actual:** En abril de 2026, el Ministerio de Sanidad lo incorporó por orden ministerial (Orden SND/356/2026) a la **cartera común del Sistema Nacional de Salud**. NICE y el ACOG siguen usando factores de riesgo.
 - **Qué falta por saber:** La mejor dosis de aspirina, cuándo retirarla y si el cribado reduce la mortalidad a gran escala.
 
 ## Qué es y por qué importa
@@ -54,7 +54,7 @@ Más detalles sobre el fármaco en [aspirina para prevenir la preeclampsia](../.
 
 ## Estado actual
 
-- **España**: una orden ministerial de 2026 incluyó el cribado prenatal de preeclampsia en la cartera común del SNS. Según el Ministerio de Sanidad, se ofrecerá a todas las gestantes en su primer control con un test combinado (PlGF o PAPP-A, Doppler uterino y TAM), con un protocolo común pendiente de consensuar en el Consejo Interterritorial. Antes ya lo aplicaban muchos hospitales, y Osakidetza lo implantó como programa universal en **mayo de 2024**. Los protocolos de la [SEGO](../../guias/sego-y-sus-protocolos/) recogen el cribado combinado.
+- **España**: la **Orden SND/356/2026, de 13 de abril** (BOE del 20 de abril de 2026), que modifica la cartera común del Real Decreto 1030/2006, incluyó el cribado prenatal de preeclampsia en la cartera común del SNS. Según el Ministerio de Sanidad, se ofrecerá a todas las gestantes en su primer control con un test combinado (PlGF o PAPP-A, Doppler uterino y TAM), con un protocolo común pendiente de consensuar en el Consejo Interterritorial. Antes ya lo aplicaban muchos hospitales, y Osakidetza lo implantó como programa universal en **mayo de 2024**. Los protocolos de la [SEGO](../../guias/sego-y-sus-protocolos/) recogen el cribado combinado.
 - **FIGO** (Poon y colaboradores, 2019) e **ISSHP** (Magee y colaboradores, 2022) recomiendan el cribado combinado del primer trimestre donde haya recursos, con aspirina 150 mg nocturna para el alto riesgo (ver [FIGO](../../guias/figo/)).
 - **Reino Unido**: la guía **NICE NG133** (2019, actualizada en 2023) mantiene una lista de factores de riesgo altos y moderados y aspirina 75-150 mg desde la semana 12 (ver [guías NICE de salud de la mujer](../../guias/guias-nice-de-salud-de-la-mujer/)). Un análisis británico de coste-efectividad presentado en 2025 favoreció el método FMF, pero NICE no ha cambiado su recomendación.
 - **Estados Unidos**: ACOG y la USPSTF (2021) recomiendan aspirina 81 mg desde la semana 12 basándose en factores de riesgo.
@@ -90,7 +90,7 @@ Si el riesgo es alto, se propone aspirina en dosis bajas (pauta que fija el prof
 4. Mendoza M, Bonacina E, Garcia-Manau P, et al. Aspirin discontinuation at 24 to 28 weeks' gestation in pregnancies at high risk of preterm preeclampsia (StopAsp). *JAMA*. 2023;329:542-550.
 5. Poon LC, Shennan A, Hyett JA, et al. The International Federation of Gynecology and Obstetrics (FIGO) initiative on pre-eclampsia: a pragmatic guide for first-trimester screening and prevention. *Int J Gynaecol Obstet*. 2019;145(Suppl 1):1-33.
 6. Magee LA, Brown MA, Hall DR, et al. The 2021 International Society for the Study of Hypertension in Pregnancy classification, diagnosis & management recommendations for international practice. *Pregnancy Hypertens*. 2022;27:148-169.
-7. Ministerio de Sanidad. Actualización de la cartera común de servicios del SNS (cribados prenatales) y Programa de cribado prenatal de preeclampsia. 2026.
+7. Orden SND/356/2026, de 13 de abril, por la que se modifican los anexos I, II y III del Real Decreto 1030/2006 (vigilancia en salud pública y cribados prenatales, neonatales y de cáncer colorrectal). *BOE*, 20 de abril de 2026; y Ministerio de Sanidad. [Programa de cribado prenatal de preeclampsia](https://www.sanidad.gob.es/areas/promocionPrevencion/cribado/cribadoPrenatal/preeclampsia/home.htm). 2026.
 8. Osakidetza-Servicio Vasco de Salud. Programa de cribado de preeclampsia en el primer trimestre (inicio en mayo de 2024). 2024.
 9. National Institute for Health and Care Excellence. *Hypertension in pregnancy: diagnosis and management* (NG133). 2019, actualizada en 2023.
 10. US Preventive Services Task Force. Aspirin use to prevent preeclampsia and related morbidity and mortality. *JAMA*. 2021;326:1186-1191.

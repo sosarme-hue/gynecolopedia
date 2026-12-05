@@ -71,4 +71,4 @@ En España, el cribado de cuello de útero sigue la **Orden SND/454/2025**: cito
 4. ACOG Committee Opinion No. 762. Prepregnancy counseling. *Obstet Gynecol*. 2019;133(1):e78-e89.
 5. US Preventive Services Task Force. Folic acid supplementation to prevent neural tube defects: US Preventive Services Task Force reaffirmation recommendation statement. *JAMA*. 2023;330(5):454-459.
 6. Steiner AZ, Pritchard D, Stanczyk FZ, et al. Association between biomarkers of ovarian reserve and infertility among older women of reproductive age. *JAMA*. 2017;318(14):1367-1376.
-7. NICE. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). 2013, actualizada en 2017.
+7. NICE. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). Londres: NICE; 2026.

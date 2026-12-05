@@ -11,7 +11,7 @@ rel: obstetricia/mastitis-durante-la-lactancia, tratamientos/apoyo-a-la-lactanci
 **In brief**
 
 - **What it is:** Feeding a baby with its mother's milk, directly from the breast or expressed. The WHO and UNICEF recommend **exclusive breastfeeding for the first 6 months** and continuing, alongside other foods, **up to 2 years or beyond**, for as long as mother and child wish.
-- **How common it is:** Worldwide, **nearly half** of infants under 6 months are exclusively breastfed (Global Breastfeeding Scorecard, 2025). In Spain, according to the 2023 Spanish Health Survey (Ministry of Health and INE, 2025), **47%** of babies were still exclusively breastfed at 6 months, the highest figure on record. In England, just over half of babies were receiving breast milk at 6-8 weeks in 2024-25.
+- **How common it is:** Worldwide, **nearly half** of infants under 6 months are exclusively breastfed (Global Breastfeeding Scorecard, 2025). In Spain, according to the 2023 Spanish Health Survey (Ministry of Health, August 2025), **47%** of babies were still exclusively breastfed at 6 months, the highest figure on record. In England, just over half of babies were receiving breast milk at 6-8 weeks in 2024-25.
 - **Symptoms or how it is found:** Breastfeeding that is going well shows in a baby who feeds often (8-12 times a day at first), has wet nappies and regains birth weight by about 10-14 days, and a mother without severe pain.
 - **Treatment and follow-up:** Skin-to-skin contact and starting within the first hour, responsive feeding, help with positioning and attachment, and support from midwives, health visitors or paediatric nurses, lactation consultants and peer groups. Most problems (pain, cracked nipples, perceived low supply) can be solved.
 
@@ -30,7 +30,7 @@ rel: obstetricia/mastitis-durante-la-lactancia, tratamientos/apoyo-a-la-lactanci
 ## How common it is
 
 - **Worldwide**: according to the *Global Breastfeeding Scorecard 2025* (WHO and UNICEF), nearly half of infants under 6 months are exclusively breastfed, a clear improvement over the past decade. The World Health Assembly has set a target of **60% by 2030**.
-- **Spain**: the 2023 Spanish Health Survey showed exclusive breastfeeding in **75%** of babies at 6 weeks, **65.7%** at 3 months and **47%** at 6 months; any breastfeeding at 6 months rose from 38.8% in 2006 to **66.3%** in 2023 (Ministry of Health, August 2025). Primary care studies show lower figures in some populations.
+- **Spain**: according to the 2023 Spanish Health Survey, **47%** of babies were exclusively breastfed at 6 months, the highest figure on record (Ministry of Health, August 2025); exclusive or mixed breastfeeding at 6 months rose from 38.8% in 2006 to **66.3%** in 2023, according to the survey's monographic report on diet (Ministry of Health and INE, October 2026). Primary care studies show lower figures in some populations.
 - **England**: in 2024-25, **just over half** of babies were receiving breast milk (totally or partially) at 6-8 weeks (Office for Health Improvement and Disparities, OHID).
 - The 2016 *Lancet* series analysis (Victora and colleagues) estimated that near-universal breastfeeding could prevent about **823,000 child deaths** and about **20,000 breast cancer deaths** each year.
 
@@ -141,13 +141,14 @@ The **International Code of Marketing of Breast-milk Substitutes** (WHO, 1981) p
 ## Sources
 
 1. World Health Organization, UNICEF. [Global Breastfeeding Scorecard 2025](https://www.globalbreastfeedingcollective.org/documents/global-breastfeeding-scorecard-2025). Global Breastfeeding Collective; 2025.
-2. Ministerio de Sanidad. Breastfeeding at six months has risen by more than 70% since 2006 (Spanish Health Survey 2023). Press release, August 2025.
-3. Office for Health Improvement and Disparities. [Breastfeeding at 6 to 8 weeks: data for 2024 to 2025](https://www.gov.uk/government/statistics/breastfeeding-at-6-to-8-weeks-data-for-2024-to-2025). London; 2025.
-4. Victora CG, et al. Breastfeeding in the 21st century: epidemiology, mechanisms, and lifelong effect. *Lancet*. 2016;387:475-90.
-5. *The Lancet* Breastfeeding Series. *Lancet*. 2023.
-6. World Health Organization, UNICEF. Implementation guidance: protecting, promoting and supporting breastfeeding in facilities providing maternity and newborn services: the revised Baby-friendly Hospital Initiative. Geneva: WHO; 2018.
-7. World Health Organization. International Code of Marketing of Breast-milk Substitutes. Geneva: WHO; 1981.
-8. Meek JY, Noble L; Section on Breastfeeding. Policy statement: breastfeeding and the use of human milk. *Pediatrics*. 2022;150:e2022057988.
-9. Spain. Royal Decree-Law 9/2025 of 29 July. *BOE*, 30 July 2025.
+2. Ministerio de Sanidad. [Almost half of babies are exclusively breastfed at 6 months](https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6734) (Spanish Health Survey 2023). Press release, August 2025.
+3. Ministerio de Sanidad. [Breastfeeding at six months has risen by more than 70% since 2006](https://www.sanidad.gob.es/gabinete/notasPrensa.do?id=6985) (Spanish Health Survey 2023, monographic report on diet). Press release, October 2026.
+4. Office for Health Improvement and Disparities. [Breastfeeding at 6 to 8 weeks: data for 2024 to 2025](https://www.gov.uk/government/statistics/breastfeeding-at-6-to-8-weeks-data-for-2024-to-2025). London; 2025.
+5. Victora CG, et al. Breastfeeding in the 21st century: epidemiology, mechanisms, and lifelong effect. *Lancet*. 2016;387:475-90.
+6. *The Lancet* Breastfeeding Series. *Lancet*. 2023.
+7. World Health Organization, UNICEF. Implementation guidance: protecting, promoting and supporting breastfeeding in facilities providing maternity and newborn services: the revised Baby-friendly Hospital Initiative. Geneva: WHO; 2018.
+8. World Health Organization. International Code of Marketing of Breast-milk Substitutes. Geneva: WHO; 1981.
+9. Meek JY, Noble L; Section on Breastfeeding. Policy statement: breastfeeding and the use of human milk. *Pediatrics*. 2022;150:e2022057988.
+10. Spain. Royal Decree-Law 9/2025 of 29 July. *BOE*, 30 July 2025.
 
 *Sources reviewed and updated in December 2026.*

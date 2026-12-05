@@ -45,7 +45,7 @@ En las extensiones de LIBERTY y SPIRIT, con hasta **dos años** de tratamiento, 
 
 | Fármaco | Unión Europea | EE. UU. |
 |---|---|---|
-| **Relugolix + estradiol + acetato de noretisterona (Ryeqo)** | Miomas (julio de 2021); endometriosis en mujeres con tratamiento médico o quirúrgico previo (2023) | Miomas (2021) y endometriosis (2022), como Myfembree |
+| **Relugolix + estradiol + acetato de noretisterona (Ryeqo)** | Miomas (julio de 2021); endometriosis en mujeres con tratamiento médico o quirúrgico previo (noviembre de 2023) | Miomas (2021) y endometriosis (2022), como Myfembree |
 | **Linzagolix (Yselty)** | Miomas (junio de 2022); endometriosis en mujeres con tratamiento previo, siempre con reposición hormonal | No aprobado |
 | **Elagolix** | No autorizado | Endometriosis (2018) y miomas con reposición (2020) |
 

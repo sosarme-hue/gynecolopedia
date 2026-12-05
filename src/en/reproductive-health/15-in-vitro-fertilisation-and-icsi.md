@@ -101,7 +101,7 @@ Many clinics offer extras: endometrial scratching, embryo glue, time-lapse cultu
 
 ## Access in Spain and the UK
 
-Spain's **Law 14/2006 on assisted human reproduction techniques** regulates IVF, anonymous gamete donation, embryo vitrification and the maximum number of embryos transferred. The **common services portfolio of the National Health System** covers IVF with age and cycle limits. Spain is an international destination for egg donation. Details are in [assisted reproduction in Spain: law and access](../reproduccion-asistida-en-espana-ley-y-acceso/) and [assisted reproduction](../../tratamientos/reproduccion-asistida/). In the **UK**, treatment is regulated by the HFEA, and NICE CG156 recommends offering three full IVF cycles to women under 40 who meet its criteria, although NHS funding varies by area.
+Spain's **Law 14/2006 on assisted human reproduction techniques** regulates IVF, anonymous gamete donation, embryo vitrification and the maximum number of embryos transferred. The **common services portfolio of the National Health System** covers IVF with age and cycle limits. Spain is an international destination for egg donation. Details are in [assisted reproduction in Spain: law and access](../reproduccion-asistida-en-espana-ley-y-acceso/) and [assisted reproduction](../../tratamientos/reproduccion-asistida/). In the **UK**, treatment is regulated by the HFEA, and NICE NG257 (2026) recommends offering an initial three full IVF cycles to women under 40 who meet its criteria, although NHS funding varies by area.
 
 ## Myths and facts
 
@@ -131,6 +131,6 @@ Spain's **Law 14/2006 on assisted human reproduction techniques** regulates IVF,
 7. Yan J, et al. Live birth with or without preimplantation genetic testing for aneuploidy. *N Engl J Med*. 2021;385:2047-58.
 8. Palermo G, et al. Pregnancies after intracytoplasmic injection of single spermatozoon into an oocyte. *Lancet*. 1992;340:17-8.
 9. Ley 14/2006, de 26 de mayo, sobre técnicas de reproducción humana asistida. *BOE*.
-10. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). Last updated 2017.
+10. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). London: NICE; 2026.
 
 *Sources reviewed in December 2026.*

@@ -70,7 +70,7 @@ According to *The State of the World's Midwifery 2021* (UNFPA, WHO and the Inter
 1. Spain. Orden SAS/1350/2009, de 6 de mayo: training programme for the specialty of Obstetrics and Gynaecology. *BOE*, 28 May 2009.
 2. Spain. Orden SAS/1349/2009, de 6 de mayo: training programme for the specialty of Obstetric-Gynaecological Nursing (Midwife). *BOE*, 28 May 2009.
 3. Spanish Ministry of Health. Call for Specialised Health Training selection exams 2025-2026 (exam of 24 January 2026). *BOE*, 2025.
-4. Spanish Ministry of Health. Call for Specialised Health Training selection exams 2026-2027. *BOE*, 2026.
+4. Spanish Ministry of Health. Order SND/854/2026 of 4 August approving the places and the 2026 selection exams for access in 2027 to specialised health training. *BOE*, 10 August 2026.
 5. Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications.
 6. Nursing and Midwifery Council. [Standards for pre-registration midwifery programmes](https://www.nmc.org.uk/). London: NMC; 2019 (updated 2023).
 7. Royal College of Obstetricians and Gynaecologists. [Training and MRCOG](https://www.rcog.org.uk/). London: RCOG; accessed December 2026.

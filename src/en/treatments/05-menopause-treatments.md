@@ -45,8 +45,8 @@ Oestrogen (oral oestradiol, patch, gel or spray) and, if a uterus is present, a 
 
 | Medicine | Mechanism | Effectiveness data | Precautions |
 |---|---|---|---|
-| **Fezolinetant** | NK3 receptor antagonist | SKYLIGHT 1 and 2 trials (2023): fewer hot flushes than placebo at 12 weeks | Liver tests before and during the first months (EMA communication on liver injury) |
-| **Elinzanetant** | Dual NK1 and NK3 antagonist | **OASIS 1 and 2** (Pinkerton, *JAMA*, 2024): about 3 fewer hot flushes a day than placebo at 12 weeks, with better sleep | Sleepiness, headache; licensed in the EU in November 2025, also for hot flushes caused by breast cancer endocrine therapy |
+| **Fezolinetant** | NK3 receptor antagonist | SKYLIGHT 1 and 2 trials (2023): fewer hot flushes than placebo at 12 weeks | Liver tests before starting and monthly for the first 3 months (EMA communication, January 2025, on the risk of liver injury; the FDA added a boxed warning in December 2024) |
+| **Elinzanetant** | Dual NK1 and NK3 antagonist | **OASIS 1 and 2** (Pinkerton, *JAMA*, 2024): about 3 fewer hot flushes a day than placebo at 12 weeks, with better sleep | Sleepiness, headache; licensed in the EU on 17 November 2025, also for hot flushes caused by breast cancer endocrine therapy |
 | **SSRIs and SNRIs** (paroxetine, escitalopram, venlafaxine) | Modulate serotonin and noradrenaline | Moderate reduction | Paroxetine and fluoxetine interact with tamoxifen |
 | **Gabapentin** | Neuromodulator | Useful especially for night-time flushes | Dizziness, sleepiness |
 | **Oxybutynin** | Antimuscarinic | Effective in trials | Anticholinergic effects; caution in older people because of cognitive risk |

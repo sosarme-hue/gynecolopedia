@@ -125,6 +125,6 @@ If you have a history of tubal damage, tubal surgery or IVF and a positive pregn
 4. Melo P, et al. Surgical treatment for tubal disease in women due to undergo in vitro fertilisation. *Cochrane Database Syst Rev*. 2020;10:CD002125.
 5. Practice Committee of the American Society for Reproductive Medicine. Role of tubal surgery in the era of assisted reproductive technology: a committee opinion. *Fertil Steril*. 2021;115(5):1143-50.
 6. Sociedad Española de Fertilidad, Ministerio de Sanidad. [Registro Nacional de Actividad 2023 – Registro SEF](https://www.sefertilidad.net/). Presented December 2025.
-7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). London: NICE; 2013, updated 2017.
+7. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). London: NICE; 2026.
 
 *Sources reviewed and updated in December 2026.*

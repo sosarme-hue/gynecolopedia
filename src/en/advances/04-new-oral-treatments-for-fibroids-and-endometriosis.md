@@ -45,7 +45,7 @@ In the LIBERTY and SPIRIT extensions, with up to **two years** of treatment, the
 
 | Drug | European Union | United States |
 |---|---|---|
-| **Relugolix + oestradiol + norethisterone acetate (Ryeqo)** | Fibroids (July 2021); endometriosis in women with previous medical or surgical treatment (2023) | Fibroids (2021) and endometriosis (2022), as Myfembree |
+| **Relugolix + oestradiol + norethisterone acetate (Ryeqo)** | Fibroids (July 2021); endometriosis in women with previous medical or surgical treatment (November 2023) | Fibroids (2021) and endometriosis (2022), as Myfembree |
 | **Linzagolix (Yselty)** | Fibroids (June 2022); endometriosis in previously treated women, always with add-back therapy | Not approved |
 | **Elagolix** | Not authorised | Endometriosis (2018) and fibroids with add-back (2020) |
 

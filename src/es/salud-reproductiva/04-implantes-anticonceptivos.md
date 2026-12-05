@@ -36,7 +36,7 @@ Como no depende de recordar nada, la eficacia real coincide con la teórica. En 
 
 ### ¿Tres o cinco años?
 
-La ficha técnica europea autoriza el implante durante **3 años**. En **2026** la FDA estadounidense aprobó su uso durante **5 años**, a partir de un estudio de extensión del fabricante en mujeres que ya lo llevaban 3 años, con muy pocos embarazos en los años cuarto y quinto. Estudios previos ya apuntaban a que mantiene una eficacia alta más allá de los 3 años, pero los datos completos deben leerse cuando se publiquen. En España hay que seguir la ficha vigente (consúltala en CIMA, de la AEMPS) y comentar en consulta si conviene cambiarlo a los 3 años.
+La ficha técnica europea autoriza el implante durante **3 años**. En **enero de 2026** la FDA estadounidense aprobó su uso durante **5 años**, a partir de un estudio de extensión de un solo grupo (399 mujeres que ya lo llevaban 3 años, con un rango amplio de índice de masa corporal) en el que no se registraron embarazos en los años cuarto y quinto; la aprobación incluye un programa obligatorio de formación para su colocación y retirada (REMS). Estudios previos ya apuntaban a que mantiene una eficacia alta más allá de los 3 años, pero los datos completos deben leerse cuando se publiquen. En España hay que seguir la ficha vigente (consúltala en CIMA, de la AEMPS) y comentar en consulta si conviene cambiarlo a los 3 años.
 
 Reducen su eficacia los **inductores enzimáticos** (carbamazepina, fenitoína, rifampicina, algunos antirretrovirales, hierba de San Juan): quienes los toman deberían usar otro método, como el DIU. La obesidad **no** reduce de forma relevante su eficacia.
 
@@ -111,7 +111,7 @@ En España, el implante se obtiene con receta y su financiación varía según l
 
 ## Fuentes
 
-1. U.S. Food and Drug Administration. Nexplanon (etonogestrel implant): aprobación del uso hasta 5 años. 2026.
+1. U.S. Food and Drug Administration. Nexplanon (etonogestrel implant): aprobación del uso hasta 5 años y programa REMS. 16 de enero de 2026.
 2. Faculty of Sexual and Reproductive Healthcare. FSRH Guideline: Progestogen-only implant. Febrero de 2021 (con modificaciones posteriores).
 3. World Health Organization. Medical eligibility criteria for contraceptive use. 6.ª ed. Ginebra: OMS; 2025.
 4. College of Sexual and Reproductive Healthcare. UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). Londres: CoSRH; 2025.

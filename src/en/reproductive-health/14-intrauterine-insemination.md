@@ -39,7 +39,7 @@ Before insemination the laboratory **prepares** ("washes") the semen: it separat
 | Women without a male partner or female couples | Usual first option with donor sperm, if there are no other factors |
 | Mild male factor | Possible if enough motile sperm remain after preparation (many clinics ask for at least several million) |
 | Difficulty with intercourse (vaginismus, erectile dysfunction, spinal cord injury) | Clear indication |
-| Unexplained infertility | ESHRE (2023 guideline) recommends IUI **with ovarian stimulation** as an option; NICE (CG156) does not recommend it routinely and favours trying to conceive naturally, then IVF |
+| Unexplained infertility | ESHRE (2023 guideline) recommends IUI **with ovarian stimulation** as an option; the previous NICE guideline (CG156) did not recommend it routinely and favoured trying to conceive naturally, then IVF |
 | HIV in the male partner with detectable viral load | Sperm washing in specialist centres (now less often needed with effective treatment) |
 | Minimal or mild endometriosis | An option in young women with healthy tubes (see [fertility and endometriosis](../fertilidad-y-endometriosis/)) |
 
@@ -97,7 +97,7 @@ Most guidelines and clinics suggest considering [IVF](../fecundacion-in-vitro-e-
 
 ## Access in Spain and the UK
 
-The **common services portfolio of the Spanish National Health System** includes artificial insemination with age and cycle limits and, since 2021, guarantees access for women without a partner, female couples and trans people able to carry a pregnancy. Details are in [assisted reproduction in Spain: law and access](../reproduccion-asistida-en-espana-ley-y-acceso/). In private clinics, donor insemination is one of the most requested treatments. In the **UK**, NHS funding for IUI varies between local commissioning bodies, in line with NICE CG156.
+The **common services portfolio of the Spanish National Health System** includes artificial insemination with age and cycle limits and, since 2021, guarantees access for women without a partner, female couples and trans people able to carry a pregnancy. Details are in [assisted reproduction in Spain: law and access](../reproduccion-asistida-en-espana-ley-y-acceso/). In private clinics, donor insemination is one of the most requested treatments. In the **UK**, NHS funding for IUI varies between local commissioning bodies, and NICE replaced its fertility guideline (CG156) with NG257 in 2026.
 
 ## Myths and facts
 
@@ -121,7 +121,7 @@ The **common services portfolio of the Spanish National Health System** includes
 3. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026.
 4. ESHRE Guideline Group on Unexplained Infertility. Evidence-based guideline: unexplained infertility. *Hum Reprod*. 2023.
 5. ESHRE. [Ovarian stimulation for IVF/ICSI: guideline update](https://www.eshre.eu/Guidelines-and-Legal/Guidelines). November 2025.
-6. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). Last updated 2017.
+6. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). London: NICE; 2026.
 7. Brannigan RE, et al. Updates to Male Infertility: AUA/ASRM Guideline (2024). *J Urol*. 2024;212(6):789-99.
 8. Ministerio de Sanidad. Cartera común de servicios del Sistema Nacional de Salud: técnicas de reproducción humana asistida.
 
