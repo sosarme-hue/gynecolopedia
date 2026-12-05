@@ -146,7 +146,9 @@ HOME = {
         author_p="Alejandro Rosàs is a family physician with over 38 years in primary care. Every article cites its sources (SEGO, ACOG, RCOG, FIGO, NICE, WHO, scientific journals) and shows when it was last updated.",
         author_a="About →", ed_a="Editorial approach →", n="articles"),
 }
-PPL = [5, 8, 9, 10, 13, 15]   # Semmelweis, Papanicolaou, Apgar, Donald, Steptoe y Edwards, Hamlin
+PPL = [5, 8, 9, 10, 13, 15]
+FACES = ["person-trotula-de-salerno", "person-ambroise-pare", "person-ignaz-semmelweis", "person-margaret-sanger", "person-harald-zur-hausen", "person-catherine-hamlin"]
+HP_BIG = ["histor-las-parteras-y-la-historia-", "histor-el-forceps-un-secreto-de-fa"]   # Semmelweis, Papanicolaou, Apgar, Donald, Steptoe y Edwards, Hamlin
 AREA_CLS = {"ginecologia": "g", "obstetricia": "o", "salud-reproductiva": "f", "atencion-integral": "a"}
 
 
@@ -248,10 +250,25 @@ def home(lang, g, allsec):
                 ci = g["card_img"](it.get("img"), r) if ses == "personajes" else ""
                 out.append(f'<a class="card{" person" if ses == "personajes" else ""}" href="{sec}/{it["slug"]}/">{ci}<span class="tag">{esc_(sub)}</span><h3>{esc_(it["title"])}</h3><p>{esc_(it["desc"])}</p></a>')
         return "".join(out)
-    nov = mini("novedades", [1, 2, 3, 4])
+    nov = mini("novedades", [1, 2, 3, 4, 5, 6])
     nov = f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(h["nov_e"])}</span><h2>{esc_(h["nov_h"])}</h2></div><div class="grid">{nov}</div><p><a href="{sec_of("novedades")}/">{esc_(h["nov_a"])}</a></p></section>' if nov else ""
-    ppl = mini("personajes", PPL)
-    ppl = f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(h["ppl_e"])}</span><h2>{esc_(h["ppl_h"])}</h2></div><div class="grid">{ppl}</div><p><a href="{sec_of("personajes")}/">{esc_(h["ppl_a"])}</a></p></section>' if ppl else ""
+    HP = {"es": ("Historia y personajes", "La historia de la ginecología y la obstetricia",
+                 "De Sorano de Éfeso y las parteras a la cesárea segura, la citología, la píldora y la FIV, en 15 temas.",
+                 "Ver la historia →", "Las personas detrás de la especialidad",
+                 "Quienes cambiaron la salud de las mujeres: Trotula, Paré, Semmelweis, Papanicolaou, Apgar, Sanger, Hamlin…",
+                 "Conocer a los personajes →"),
+          "en": ("History and people", "The history of obstetrics and gynaecology",
+                 "From Soranus of Ephesus and the midwives to safe caesarean birth, the smear test, the pill and IVF, in 15 topics.",
+                 "Read the history →", "The people behind the specialty",
+                 "Those who changed women's health: Trotula, Paré, Semmelweis, Papanicolaou, Apgar, Sanger, Hamlin…",
+                 "Meet the people →")}[lang]
+    faces = "".join(f'<img src="{g["isrc"](k, r)}" alt="" loading="lazy">' for k in FACES if g["has_img"](k))
+    big = next((k for k in HP_BIG if g["has_img"](k)), None)
+    bigimg = f'<img class="hpbig" src="{g["isrc"](big, r)}" alt="" loading="lazy">' if big else ""
+    ppl = (f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(HP[0])}</span></div><div class="hpgrid">'
+           f'<a class="hpcard" href="{sec_of("historia")}/">{bigimg}<h3>{esc_(HP[1])}</h3><p>{esc_(HP[2])}</p><span class="more">{esc_(HP[3])}</span></a>'
+           f'<a class="hpcard" href="{sec_of("personajes")}/"><span class="faces">{faces}</span><h3>{esc_(HP[4])}</h3><p>{esc_(HP[5])}</p><span class="more">{esc_(HP[6])}</span></a>'
+           f'</div></section>')
     posts = blog_posts(lang, g)[:3]
     bl = "".join(f'<a class="card post" href="blog/{p["slug"]}/"><span class="tag">{g["fdate"](p["date"], lang)}</span><h3>{esc_(p["title"])}</h3><p>{esc_(p["desc"])}</p></a>' for p in posts)
     bl = f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(h["blog_e"])}</span><h2>{esc_(h["blog_h"])}</h2></div><div class="grid">{bl}</div><p><a href="blog/">{esc_(h["blog_a"])}</a></p></section>' if bl else ""

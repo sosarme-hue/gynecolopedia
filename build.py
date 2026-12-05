@@ -14,7 +14,7 @@ OUT = os.path.join(ROOT, "dist")
 SITE = "https://gynecolopedia.com/"
 TODAY = "2026-12-05"
 MAIL = "partenopides@gmail.com"
-V = "1"
+V = "2"
 NAME = "Gynecolopedia"
 
 # ----- secciones: (slug, menú, título, descripción, imagen de la tarjeta) -----
