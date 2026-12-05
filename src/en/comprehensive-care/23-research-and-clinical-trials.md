@@ -46,7 +46,7 @@ Trials of medical devices, surgical techniques or organisational interventions f
 
 | Trial | Year and journal | Question | Main result |
 |---|---|---|---|
-| **Magpie** | 2002, *Lancet* | Does magnesium sulphate prevent eclampsia in [pre-eclampsia](../../obstetricia/preeclampsia-y-eclampsia/)? | Reduced the risk of eclampsia by about 58% |
+| **Magpie** | 2002, *Lancet* | Does magnesium sulphate prevent eclampsia in [pre-eclampsia](../../obstetricia/preeclampsia-y-eclampsia/)? | Reduced the relative risk of eclampsia by 58% (RR 0.42) |
 | **Term Breech Trial** | 2000, *Lancet* | Planned caesarean or vaginal birth for breech presentation at term? | Less perinatal death or serious morbidity with caesarean (1.6% vs 5.0%) |
 | **WHI** | 2002, *JAMA* | Does hormone therapy prevent cardiovascular disease? | No; it changed the use of [hormone therapy](../../ginecologia/terapia-hormonal-de-la-menopausia/) for two decades |
 | **ASPRE** | 2017, *N Engl J Med* | Does aspirin prevent preterm pre-eclampsia in high-risk women? | 1.6% vs 4.3% |

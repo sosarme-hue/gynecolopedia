@@ -109,7 +109,7 @@ a) Cáncer de ovario · b) Enfermedad cardiovascular e hipertensión · c) Osteo
 ### Soluciones comentadas
 
 1. **b)** La ecografía transvaginal mide el grosor endometrial; el CA-125 no sirve para estudiar el sangrado posmenopáusico.
-2. **c)** El ensayo Magpie (2002) redujo el riesgo de eclampsia en torno a un 58 %. Los antihipertensivos controlan la tensión, pero no previenen las convulsiones por sí solos.
+2. **c)** El ensayo Magpie (2002) redujo un 58 % el riesgo relativo de eclampsia (RR 0,42). Los antihipertensivos controlan la tensión, pero no previenen las convulsiones por sí solos.
 3. **a)** El beneficio se concentra en las primeras 3 horas; más tarde no mostró ventaja.
 4. **b)** Descartar o confirmar el embarazo orienta hacia el embarazo ectópico o hacia otras causas.
 5. **c)** El ensayo LACC (2018) cambió la práctica de la cirugía del cáncer de cuello uterino.

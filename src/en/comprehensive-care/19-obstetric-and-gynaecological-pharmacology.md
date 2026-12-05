@@ -69,7 +69,7 @@ Since 2015 the **FDA** has replaced the old letter categories, which gave a fals
 | Ovulation induction agents | PCOS, infertility | [Letrozole and clomifene](../../farmacos/letrozol-y-citrato-de-clomifeno/) |
 | Cancer drugs | Ovarian, breast and endometrial cancer | [PARP inhibitors](../../farmacos/inhibidores-de-parp/) |
 
-Some trials have changed practice worldwide: **Magpie** (*Lancet*, 2002) showed that magnesium sulphate more than halves the risk of eclampsia; **WOMAN** (*Lancet*, 2017) that tranexamic acid reduces death from postpartum haemorrhage when given early; **ASPRE** (*N Engl J Med*, 2017) that aspirin reduces preterm pre-eclampsia in high-risk women screened in the first trimester; and **CHAMPION** (*N Engl J Med*, 2018) that heat-stable carbetocin is non-inferior to oxytocin, an advantage where the cold chain fails.
+Some trials have changed practice worldwide: **Magpie** (*Lancet*, 2002) showed that magnesium sulphate reduces the relative risk of eclampsia by 58% (RR 0.42); **WOMAN** (*Lancet*, 2017) that tranexamic acid reduces death from postpartum haemorrhage when given early; **ASPRE** (*N Engl J Med*, 2017) that aspirin reduces preterm pre-eclampsia in high-risk women screened in the first trimester; and **CHAMPION** (*N Engl J Med*, 2018) that heat-stable carbetocin is non-inferior to oxytocin, an advantage where the cold chain fails.
 
 ## Teratogens to know
 

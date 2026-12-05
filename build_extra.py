@@ -26,11 +26,11 @@ def build(lang, g, allsec, search):
     congresos(lang, g, search)
     blog(lang, g, search)
     es_ = lang == "es"
-    sp = "buscar/index.html" if es_ else "en/search/index.html"
+    sp = "buscar/" if es_ else "en/search/"
     body = ('<header class="phead wrap"><span class="eyebrow">' + ("Buscador" if es_ else "Search") + '</span><h1>' + ("Buscar en Gynecolopedia" if es_ else "Search Gynecolopedia") + '</h1>'
             '<p class="lead">' + ("Escribe una enfermedad, una prueba, un tratamiento o una sigla (SOP, VPH, FIV, DIU, THM…). Busca en títulos, apartados y texto de todas las fichas, y tolera faltas de ortografía." if es_ else "Type a condition, a test, a treatment or an acronym (PCOS, HPV, IVF, IUD, HRT…). It searches titles, headings and text of every article and tolerates typos.") + '</p></header>'
             '<section class="wrap section srch-page"><div id="srch-page"><noscript>' + ("El buscador necesita JavaScript." if es_ else "The search needs JavaScript.") + '</noscript></div></section>')
-    g["write"](sp, g["page"](lang, sp, "Buscar" if es_ else "Search", "Buscador de Gynecolopedia" if es_ else "Search Gynecolopedia", body, alt=("en/search/index.html" if es_ else "buscar/index.html")))
+    g["write"](sp, g["page"](lang, sp, "Buscar" if es_ else "Search", "Buscador de Gynecolopedia" if es_ else "Search Gynecolopedia", body, alt=("en/search/" if es_ else "buscar/")))
     home(lang, g, allsec)
     if lang == "es":
         t = g["T"]["es"]
@@ -61,8 +61,8 @@ HOME = {
         title="Gynecolopedia · Ginecología y obstetricia",
         desc="Ginecología y obstetricia con el mismo protagonismo: salud ginecológica, fertilidad, anticoncepción, embarazo, parto y puerperio, menopausia, pruebas, tratamientos y guías, con fuentes científicas actuales. Español e inglés.",
         top="Una mirada completa a la especialidad", topr="Medpedia · Ginecología y obstetricia",
-        eyebrow="Ginecología y obstetricia · Salud reproductiva",
-        h1="Conocimiento para<br>cada etapa de la vida.",
+        eyebrow="Conocimiento para cada etapa de la vida",
+        h1="Ginecología, obstetricia<br>y salud reproductiva",
         lead="Ginecología y obstetricia, con el mismo protagonismo. Un portal que conecta salud ginecológica, fertilidad, embarazo, parto y puerperio con pruebas, tratamientos y fuentes científicas.",
         ph="Buscar una enfermedad, una prueba o un tratamiento…", go="Buscar",
         edition="Profesionales, estudiantes y pacientes<br>Español · English",
@@ -105,8 +105,8 @@ HOME = {
         title="Gynecolopedia · Obstetrics and gynaecology",
         desc="Obstetrics and gynaecology with equal prominence: gynaecological health, fertility, contraception, pregnancy, birth and the postnatal period, menopause, tests, treatments and guidelines, with up-to-date scientific sources. Spanish and English.",
         top="A comprehensive view of the specialty", topr="Medpedia · Obstetrics & Gynaecology",
-        eyebrow="Gynaecology & Obstetrics · Reproductive health",
-        h1="Knowledge for<br>every stage of life.",
+        eyebrow="Knowledge for every stage of life",
+        h1="Obstetrics, gynaecology<br>and reproductive health",
         lead="Gynaecology and obstetrics, with equal prominence. A portal connecting gynaecological health, fertility, pregnancy, birth and postpartum care with investigations, treatments and scientific sources.",
         ph="Search for a condition, test or treatment…", go="Search",
         edition="Professionals, students and patients<br>English · Español",
@@ -189,10 +189,10 @@ def home(lang, g, allsec):
 
     nall = sum(len(v) for v in allsec.values())
     meta = h["meta"].replace("@N@", str(nall)).replace("@A@", "3")
-    HK = "portada-cesarea-medieval"
-    HCAP = {"es": "El nacimiento de Julio César por cesárea, en una miniatura medieval de los «Hechos de los romanos». La cesárea, durante siglos casi siempre mortal para la madre, es hoy una de las operaciones más seguras y frecuentes del mundo.",
-            "en": "The birth of Julius Caesar by caesarean section, in a medieval miniature from the 'Deeds of the Romans'. For centuries almost always fatal for the mother, the caesarean is now one of the safest and most common operations in the world."}[lang]
-    HALT = {"es": "Miniatura medieval del nacimiento de Julio César por cesárea", "en": "Medieval miniature of the birth of Julius Caesar by caesarean section"}[lang]
+    HK = "portada-nacimiento-de-cesar"
+    HCAP = {"es": "Miniatura medieval que representa el nacimiento legendario de Julio César por cesárea («Les Faits des Romains», Biblioteca Nacional de Francia).",
+            "en": "Medieval miniature depicting the legendary birth of Julius Caesar by caesarean section ('Les Faits des Romains', National Library of France)."}[lang]
+    HALT = {"es": "Miniatura medieval: varias mujeres sacan a un niño del vientre de su madre tendida", "en": "Medieval miniature: women lift a child from the womb of his mother, lying down"}[lang]
     hfig = (f'<figure class="gh-hfig"><img src="{g["isrc"](HK, r)}" alt="{esc_(HALT)}" width="{g["IMG"][HK]["w"]}" height="{g["IMG"][HK]["h"]}" decoding="async">'
             f'<figcaption>{esc_(HCAP)} {g["credit"](HK, lang)}</figcaption></figure>') if g["has_img"](HK) else ""
     hero = (f'<div class="gh-top"><div class="wrap"><span>{esc_(h["top"])}</span><span>{esc_(h["topr"])}</span></div></div>'
@@ -225,14 +225,14 @@ def home(lang, g, allsec):
 
     ex_href = "examenes/" if es else "exams/"
     MP = {"es": ("Aprende haciendo exámenes · Medpedia", "Estudia ginecología y obstetricia con 1.000 preguntas tipo test",
-                 "Prueba gratis 5 preguntas aquí. En Medpedia tienes los 5 exámenes completos de ginecología y obstetricia, de 200 preguntas cada uno, con la explicación de cada respuesta, las fichas para repasar y el resultado en PDF. La suscripción anual de 45 € incluye todas las especialidades de la red de enciclopedias médicas.",
-                 "Suscribirse en Medpedia ↗", "Examen gratuito", "Sin promesas de acreditación oficial. Las preguntas no sustituyen el temario de MIR, EIR ni de otros exámenes."),
+                 "Prueba 5 preguntas gratis aquí, sin registrarte. En Medpedia tienes los 5 exámenes completos de ginecología y obstetricia, de 200 preguntas cada uno, con la explicación de cada respuesta, las fichas para repasar y el resultado en PDF. La suscripción anual de 45 € incluye todas las especialidades de la red de enciclopedias médicas.",
+                 "Ver los exámenes completos en Medpedia ↗", "Probar 5 preguntas gratis", "Sin promesas de acreditación oficial. Las preguntas no sustituyen el temario de MIR, EIR ni de otros exámenes."),
           "en": ("Learn by doing exams · Medpedia", "Study obstetrics and gynaecology with 1,000 multiple-choice questions",
-                 "Try 5 free questions here. Medpedia has the 5 full obstetrics and gynaecology exams, 200 questions each, with an explanation for every answer, the articles to revise and a PDF result. The €45 annual subscription covers every specialty in the medical encyclopedia network.",
-                 "Subscribe on Medpedia ↗", "Free sample exam", "No claim of official accreditation. Questions do not replace the syllabus of MIR, EIR or other examinations.")}[lang]
-    free = f' <a class="btn mpfree" href="{ex_href}">{esc_(MP[4])}</a>' if os.path.isdir(os.path.join(g["OUT"], lp + ex_href)) else ""
+                 "Try 5 free questions here, no sign-up needed. Medpedia has the 5 full obstetrics and gynaecology exams, 200 questions each, with an explanation for every answer, the articles to revise and a PDF result. The €45 annual subscription covers every specialty in the medical encyclopedia network.",
+                 "See the full exams on Medpedia ↗", "Try 5 free questions", "No claim of official accreditation. Questions do not replace the syllabus of MIR, EIR or other examinations.")}[lang]
+    free = f'<a class="btn primary mpfree" href="{ex_href}">{esc_(MP[4])}</a> '
     mp = (f'<section class="wrap section"><div class="mpband"><div><span class="eyebrow">{esc_(MP[0])}</span><h2>{esc_(MP[1])}</h2><p>{esc_(MP[2])}</p>'
-          f'<p class="mpbtns"><a class="btn mpgo" href="https://medpedia.net/cuenta/?banco=ginecologia" target="_blank" rel="noopener">{esc_(MP[3])}</a>{free}</p>'
+          f'<p class="mpbtns">{free}<a class="btn mpgo" href="https://medpedia.net/cuenta/?banco=ginecologia" target="_blank" rel="noopener">{esc_(MP[3])}</a></p>'
           f'<p class="mini">{esc_(MP[5])}</p></div></div></section>')
 
     gsec = sec_of("guias")

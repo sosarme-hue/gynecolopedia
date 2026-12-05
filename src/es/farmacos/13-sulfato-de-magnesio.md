@@ -12,7 +12,7 @@ rel: obstetricia/preeclampsia-y-eclampsia, tratamientos/prevencion-y-tratamiento
 
 - **Qué es:** Una sal de magnesio que se administra por vía intravenosa (o intramuscular) en el hospital. Estabiliza las neuronas y reduce la excitabilidad del cerebro.
 - **Para qué se usa:** Para **prevenir y tratar las convulsiones** en la [preeclampsia grave y la eclampsia](../../obstetricia/preeclampsia-y-eclampsia/), y como **neuroprotector fetal** cuando se prevé un parto muy prematuro, porque reduce el riesgo de parálisis cerebral.
-- **Beneficios y riesgos:** Reduce a menos de la mitad el riesgo de eclampsia (ensayo Magpie, 2002) y en torno a un 30 % la parálisis cerebral en los prematuros (Cochrane, 2024). Produce calor, enrojecimiento y náuseas; a niveles altos puede deprimir la respiración, por eso se vigila de cerca y existe un antídoto (gluconato cálcico).
+- **Beneficios y riesgos:** Reduce un 58 % el riesgo relativo de eclampsia (RR 0,42; ensayo Magpie, 2002) y en torno a un 30 % la parálisis cerebral en los prematuros (Cochrane, 2024). Produce calor, enrojecimiento y náuseas; a niveles altos puede deprimir la respiración, por eso se vigila de cerca y existe un antídoto (gluconato cálcico).
 - **Alternativas:** Para las convulsiones, las benzodiacepinas o la fenitoína son claramente inferiores. Para la neuroprotección no hay alternativa con eficacia demostrada. No es útil para frenar el parto prematuro.
 
 ## Qué es y cómo actúa

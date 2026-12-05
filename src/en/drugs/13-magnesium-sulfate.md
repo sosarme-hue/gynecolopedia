@@ -12,7 +12,7 @@ rel: obstetricia/preeclampsia-y-eclampsia, tratamientos/prevencion-y-tratamiento
 
 - **What it is:** A magnesium salt given intravenously (or intramuscularly) in hospital. It stabilises nerve cells and reduces brain excitability.
 - **What it is used for:** To **prevent and treat seizures** in [severe pre-eclampsia and eclampsia](../../obstetricia/preeclampsia-y-eclampsia/), and as **fetal neuroprotection** when a very preterm birth is expected, because it lowers the risk of cerebral palsy.
-- **Benefits and risks:** It more than halves the risk of eclampsia (Magpie trial, 2002) and reduces cerebral palsy in preterm babies by about 30% (Cochrane, 2024). It causes warmth, flushing and nausea; at high levels it can depress breathing, so it is closely monitored and there is an antidote (calcium gluconate).
+- **Benefits and risks:** It reduces the relative risk of eclampsia by 58% (RR 0.42; Magpie trial, 2002) and reduces cerebral palsy in preterm babies by about 30% (Cochrane, 2024). It causes warmth, flushing and nausea; at high levels it can depress breathing, so it is closely monitored and there is an antidote (calcium gluconate).
 - **Alternatives:** For seizures, benzodiazepines and phenytoin are clearly inferior. For neuroprotection there is no alternative of proven benefit. It does not work to stop preterm labour.
 
 ## What it is and how it works

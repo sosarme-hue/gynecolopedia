@@ -1195,16 +1195,16 @@
   "via": "search-srv",
   "w": 1200
  },
- "portada-cesarea-medieval": {
-  "artist": "Autor anónimo (miniatura medieval)",
-  "desc": "",
-  "file": "Caesarean section. Miniature. Faits de Romains (Acts of Romans) Chronicles the life of Julius Caesar. Medival Work. 1213-1214..png",
-  "h": 1520,
+ "portada-nacimiento-de-cesar": {
+  "artist": "Anónimo, «Les Faits des Romains», BnF NAF 3576, fol. 197",
+  "desc": "Miniature. Les Faits des Romains, BnF, NAF 3576, fol. 197.",
+  "file": "Naissance de Jules César - Les Faits des Romains.jpg",
+  "h": 884,
   "license": "Public domain",
   "license_url": "",
-  "page": "https://commons.wikimedia.org/wiki/File:Caesarean_section._Miniature._Faits_de_Romains_(Acts_of_Romans)_Chronicles_the_life_of_Julius_Caesar._Medival_Work._1213-1214..png",
+  "page": "https://commons.wikimedia.org/wiki/File:Naissance_de_Jules_C%C3%A9sar_-_Les_Faits_des_Romains.jpg",
   "remoto": true,
-  "via": "search-srv",
+  "via": "manual",
   "w": 1200
  },
  "prueba-amniocentesis": {

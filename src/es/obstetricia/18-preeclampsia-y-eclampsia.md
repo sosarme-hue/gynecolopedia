@@ -94,7 +94,7 @@ El único tratamiento curativo es **el parto y la expulsión de la placenta**. H
 
 ### Sulfato de magnesio
 
-El **[sulfato de magnesio](../../farmacos/sulfato-de-magnesio/)** intravenoso es el fármaco de elección para **prevenir y tratar la eclampsia**. El ensayo **Magpie** (*Lancet*, 2002), con más de 10.000 mujeres en 33 países, mostró que **reduce a menos de la mitad (58 %) el riesgo de convulsiones** en la preeclampsia. Es superior al diazepam y a la fenitoína para tratarlas, y se usa con vigilancia de reflejos, respiración y diuresis. Antes de la semana 32 tiene además un efecto **neuroprotector fetal** (reduce la parálisis cerebral).
+El **[sulfato de magnesio](../../farmacos/sulfato-de-magnesio/)** intravenoso es el fármaco de elección para **prevenir y tratar la eclampsia**. El ensayo **Magpie** (*Lancet*, 2002), con más de 10.000 mujeres en 33 países, mostró que **reduce un 58 % el riesgo relativo de eclampsia** (RR 0,42) en la preeclampsia. Es superior al diazepam y a la fenitoína para tratarlas, y se usa con vigilancia de reflejos, respiración y diuresis. Antes de la semana 32 tiene además un efecto **neuroprotector fetal** (reduce la parálisis cerebral).
 
 ### Momento del parto
 

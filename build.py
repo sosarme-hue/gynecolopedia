@@ -14,7 +14,7 @@ OUT = os.path.join(ROOT, "dist")
 SITE = "https://gynecolopedia.com/"
 TODAY = "2026-12-05"
 MAIL = "partenopides@gmail.com"
-V = "3"
+V = "4"
 NAME = "Gynecolopedia"
 
 # ----- secciones: (slug, menú, título, descripción, imagen de la tarjeta) -----
@@ -205,8 +205,8 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
     proj_links = "".join(f'<a href="{base}{u}/">{esc(n)}</a>' for u, n in PROJECT[lang])
     net_links = "".join(f'<a href="{u}" rel="noopener">{n}</a>' for n, u in NETWORK)
     rss = f'<link rel="alternate" type="application/rss+xml" title="{NAME}" href="{base}blog/feed.xml">' if "blog" in avail(lang) else ""
-    noindex = '<meta name="robots" content="noindex">' if path.endswith("404.html") else ""
-    canon = "" if noindex else f'<link rel="canonical" href="{url}">'
+    noindex = '<meta name="robots" content="noindex">' if path.endswith("404.html") or path in ("buscar/", "en/search/") else ""
+    canon = "" if path.endswith("404.html") else f'<link rel="canonical" href="{url}">'
     ogi = SITE + "assets/img/" + og_img + ".jpg" if og_img else SITE + "assets/og-gynecolopedia.jpg"
     return f"""<!doctype html>
 <html lang="{lang}">
@@ -781,7 +781,9 @@ def main():
     for dp, dn, fn in os.walk(OUT):
         for f in fn:
             if f == "index.html":
-                urls.append(os.path.relpath(os.path.join(dp, f), OUT).replace("\\", "/")[:-10])
+                u_ = os.path.relpath(os.path.join(dp, f), OUT).replace("\\", "/")[:-10]
+                if u_ not in ("buscar/", "en/search/"):
+                    urls.append(u_)
     urls.sort(key=lambda u: (u.startswith("en/"), u.count("/"), u))
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n"

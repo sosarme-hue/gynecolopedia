@@ -46,7 +46,7 @@ Los ensayos con productos sanitarios, técnicas quirúrgicas o intervenciones or
 
 | Ensayo | Año y revista | Pregunta | Resultado principal |
 |---|---|---|---|
-| **Magpie** | 2002, *Lancet* | ¿Previene el sulfato de magnesio la eclampsia en la [preeclampsia](../../obstetricia/preeclampsia-y-eclampsia/)? | Redujo el riesgo de eclampsia en torno a un 58 % |
+| **Magpie** | 2002, *Lancet* | ¿Previene el sulfato de magnesio la eclampsia en la [preeclampsia](../../obstetricia/preeclampsia-y-eclampsia/)? | Redujo un 58 % el riesgo relativo de eclampsia (RR 0,42) |
 | **Term Breech Trial** | 2000, *Lancet* | ¿Cesárea programada o parto vaginal en la presentación de nalgas a término? | Menos muerte o morbilidad perinatal grave con cesárea (1,6 % frente a 5,0 %) |
 | **WHI** | 2002, *JAMA* | ¿Previene la terapia hormonal la enfermedad cardiovascular? | No; cambió el uso de la [terapia hormonal](../../ginecologia/terapia-hormonal-de-la-menopausia/) durante dos décadas |
 | **ASPRE** | 2017, *N Engl J Med* | ¿Previene la aspirina la preeclampsia pretérmino en mujeres de alto riesgo? | 1,6 % frente a 4,3 % |

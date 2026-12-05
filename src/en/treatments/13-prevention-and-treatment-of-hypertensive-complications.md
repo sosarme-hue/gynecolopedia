@@ -12,7 +12,7 @@ rel: obstetricia/preeclampsia-y-eclampsia, obstetricia/hipertension-gestacional,
 
 - **What it is:** The measures used to **prevent** pre-eclampsia (low-dose aspirin, calcium when dietary intake is low) and to **treat** hypertension in pregnancy and its complications (antihypertensives, magnesium sulphate, timing of birth and postnatal monitoring).
 - **What it is used for:** Chronic hypertension, [gestational hypertension](../../obstetricia/hipertension-gestacional/), [pre-eclampsia and eclampsia](../../obstetricia/preeclampsia-y-eclampsia/), and women at high risk of them. Hypertensive disorders cause around **16% of maternal deaths** worldwide (WHO analysis, 2025).
-- **Benefits and risks:** In high-risk women aspirin reduced **preterm pre-eclampsia by 62%** (ASPRE trial, 2017); treating mild hypertension from **140/90 mmHg** reduced serious complications without harming fetal growth (CHAP trial, 2022); magnesium sulphate more than halves the risk of seizures. The drugs used are safe for the fetus; ACE inhibitors and ARBs are avoided during pregnancy.
+- **Benefits and risks:** In high-risk women aspirin reduced **preterm pre-eclampsia by 62%** (ASPRE trial, 2017); treating mild hypertension from **140/90 mmHg** reduced serious complications without harming fetal growth (CHAP trial, 2022); magnesium sulphate reduces the relative risk of eclampsia by 58%. The drugs used are safe for the fetus; ACE inhibitors and ARBs are avoided during pregnancy.
 - **Alternatives:** There is no alternative to birth as the definitive treatment of pre-eclampsia; monitoring without medication is only reasonable with readings below 140/90.
 
 ## What it is
@@ -70,7 +70,7 @@ Blood pressure **≥ 160/110 mmHg** sustained for 15 minutes is an **emergency**
 
 ## Pre-eclampsia and eclampsia
 
-- **Magnesium sulphate**: intravenous **[magnesium sulphate](../../farmacos/sulfato-de-magnesio/)** prevents and treats eclampsia. In the **Magpie** trial (*Lancet*, 2002) it reduced seizures by **58%**. It is used in severe pre-eclampsia and during labour and the following 24 hours, monitoring reflexes, breathing and urine output. Before 32 weeks it also protects the fetal brain.
+- **Magnesium sulphate**: intravenous **[magnesium sulphate](../../farmacos/sulfato-de-magnesio/)** prevents and treats eclampsia. In the **Magpie** trial (*Lancet*, 2002) it reduced the **relative risk** of eclampsia by **58%** (RR 0.42). It is used in severe pre-eclampsia and during labour and the following 24 hours, monitoring reflexes, breathing and urine output. Before 32 weeks it also protects the fetal brain.
 - **Angiogenic markers**: the **sFlt-1/PlGF** ratio or PlGF help rule out pre-eclampsia in women with suspected disease (NICE).
 - **[Antenatal corticosteroids](../corticoides-antenatales/)** if birth is expected before 34 weeks.
 - **Timing of birth**: in pre-eclampsia from **37 weeks**, birth is recommended (HYPITAT, *Lancet*, 2009). Between 34 and 37 weeks, the **PHOENIX** trial (*Lancet*, 2019) showed that planned early delivery reduces maternal complications, at the cost of more neonatal unit admissions for prematurity, without increasing serious problems for the baby; the decision is individualised. Before 34 weeks, the aim is to gain time with close monitoring if mother and fetus are stable. Birth is expedited at any stage for uncontrollable blood pressure, eclampsia, HELLP syndrome, pulmonary oedema, [placental abruption](../../obstetricia/desprendimiento-de-placenta/) or fetal compromise.

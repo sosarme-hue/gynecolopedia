@@ -94,7 +94,7 @@ The only curative treatment is **birth and delivery of the placenta**. Until the
 
 ### Magnesium sulphate
 
-Intravenous **[magnesium sulphate](../../farmacos/sulfato-de-magnesio/)** is the drug of choice to **prevent and treat eclampsia**. The **Magpie** trial (*Lancet*, 2002), with more than 10,000 women in 33 countries, showed that it **more than halves (58%) the risk of seizures** in pre-eclampsia. It is superior to diazepam and phenytoin for treating them and is used with monitoring of reflexes, breathing and urine output. Before 32 weeks it also has a **fetal neuroprotective** effect (it reduces cerebral palsy).
+Intravenous **[magnesium sulphate](../../farmacos/sulfato-de-magnesio/)** is the drug of choice to **prevent and treat eclampsia**. The **Magpie** trial (*Lancet*, 2002), with more than 10,000 women in 33 countries, showed that it **reduces the relative risk of eclampsia by 58%** (RR 0.42) in pre-eclampsia. It is superior to diazepam and phenytoin for treating them and is used with monitoring of reflexes, breathing and urine output. Before 32 weeks it also has a **fetal neuroprotective** effect (it reduces cerebral palsy).
 
 ### Timing of birth
 

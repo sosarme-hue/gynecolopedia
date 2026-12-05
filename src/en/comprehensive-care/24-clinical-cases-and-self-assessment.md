@@ -109,7 +109,7 @@ a) Ovarian cancer · b) Cardiovascular disease and hypertension · c) Early oste
 ### Answers explained
 
 1. **b)** Transvaginal ultrasound measures endometrial thickness; CA-125 has no role in investigating postmenopausal bleeding.
-2. **c)** The Magpie trial (2002) reduced the risk of eclampsia by about 58%. Antihypertensives control blood pressure but do not prevent seizures on their own.
+2. **c)** The Magpie trial (2002) reduced the relative risk of eclampsia by 58% (RR 0.42). Antihypertensives control blood pressure but do not prevent seizures on their own.
 3. **a)** The benefit is concentrated in the first 3 hours; later administration showed no advantage.
 4. **b)** Confirming or excluding pregnancy points towards ectopic pregnancy or towards other causes.
 5. **c)** The LACC trial (2018) changed surgical practice for cervical cancer.

@@ -69,7 +69,7 @@ Desde 2015 la **FDA** sustituyó las antiguas categorías por letras, que daban 
 | Inductores de la ovulación | SOP, infertilidad | [Letrozol y clomifeno](../../farmacos/letrozol-y-citrato-de-clomifeno/) |
 | Oncológicos | Cáncer de ovario, mama, endometrio | [Inhibidores de PARP](../../farmacos/inhibidores-de-parp/) |
 
-Algunos ensayos han cambiado la práctica mundial: **Magpie** (*Lancet*, 2002) mostró que el sulfato de magnesio reduce a menos de la mitad el riesgo de eclampsia; **WOMAN** (*Lancet*, 2017), que el ácido tranexámico reduce la muerte por hemorragia posparto si se da precozmente; **ASPRE** (*N Engl J Med*, 2017), que la aspirina reduce la preeclampsia pretérmino en mujeres de alto riesgo cribadas en el primer trimestre; y **CHAMPION** (*N Engl J Med*, 2018), que la carbetocina termoestable no es inferior a la oxitocina, una ventaja donde falla la cadena de frío.
+Algunos ensayos han cambiado la práctica mundial: **Magpie** (*Lancet*, 2002) mostró que el sulfato de magnesio reduce un 58 % el riesgo relativo de eclampsia (RR 0,42); **WOMAN** (*Lancet*, 2017), que el ácido tranexámico reduce la muerte por hemorragia posparto si se da precozmente; **ASPRE** (*N Engl J Med*, 2017), que la aspirina reduce la preeclampsia pretérmino en mujeres de alto riesgo cribadas en el primer trimestre; y **CHAMPION** (*N Engl J Med*, 2018), que la carbetocina termoestable no es inferior a la oxitocina, una ventaja donde falla la cadena de frío.
 
 ## Teratógenos que hay que conocer
 

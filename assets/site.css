@@ -755,7 +755,7 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 .faces img{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:3px solid var(--card,#fff);margin-left:-14px;background:var(--soft);box-shadow:0 1px 4px rgba(0,0,0,.12)}
 .faces img:first-child{margin-left:0}
 @media (max-width:760px){.hpgrid{grid-template-columns:1fr}.faces img{width:68px;height:68px}.faces,.hpbig{height:110px}}
-.gh-hgrid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start}
-.gh-hfig{margin:8px 0 0}.gh-hfig img{width:100%;height:auto;max-height:460px;object-fit:cover;object-position:50% 30%;border-radius:12px;border:1px solid var(--line);background:#fff;box-shadow:0 6px 24px rgba(0,0,0,.12)}
+.gh-hgrid{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:40px;align-items:start}
+.gh-hfig{margin:8px 0 0}.gh-hfig img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff;box-shadow:0 6px 24px rgba(0,0,0,.12)}
 .gh-hfig figcaption{font-size:13px;color:var(--mute);margin-top:8px;line-height:1.5}
-@media (max-width:900px){.gh-hgrid{grid-template-columns:1fr;gap:16px}.gh-hfig img{max-height:360px}}
+@media (max-width:900px){.gh-hgrid{grid-template-columns:1fr;gap:16px}.gh-hfig img{max-height:360px;object-fit:cover}}
