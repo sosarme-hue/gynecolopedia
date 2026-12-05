@@ -11,7 +11,7 @@ rel: obstetricia/consulta-preconcepcional, obstetricia/adaptaciones-fisiologicas
 **En resumen**
 
 - **Qué es:** Cualquier enfermedad del corazón o de los grandes vasos presente antes del embarazo (cardiopatías congénitas, valvulopatías, miocardiopatías, arritmias, enfermedades de la aorta) o que aparece durante él, como la **miocardiopatía periparto**.
-- **Cuánto afecta:** Entre el **1 % y el 4 %** de los embarazos en países de ingresos altos (Sociedad Europea de Cardiología, ESC). En el Reino Unido e Irlanda, la cardiopatía es desde hace años la primera causa **indirecta** de muerte materna (MBRRACE-UK, 2024).
+- **Cuánto afecta:** Entre el **1 % y el 4 %** de los embarazos en países de ingresos altos (Sociedad Europea de Cardiología, ESC). En el Reino Unido e Irlanda, la cardiopatía es desde hace años la primera causa **indirecta** de muerte materna y, en el informe de 2025, la segunda causa en conjunto tras la trombosis (MBRRACE-UK, 2025).
 - **Síntomas o cómo se detecta:** Falta de aire desproporcionada, falta de aire al tumbarse, palpitaciones, dolor en el pecho, desmayos o hinchazón. Muchos síntomas se confunden con los del embarazo normal; el **electrocardiograma** y el **ecocardiograma** ayudan a distinguirlos.
 - **Tratamiento y seguimiento:** **Consejo antes del embarazo**, clasificación del riesgo (OMS modificada), seguimiento por un **equipo cardio-obstétrico**, ajuste de fármacos, plan de parto individual y vigilancia estrecha en las semanas posteriores al parto.
 
@@ -42,12 +42,12 @@ Un corazón sano se adapta sin problemas. Un corazón con una enfermedad previa 
 
 - **Frecuencia**: la ESC estima que la enfermedad cardiovascular complica entre el **1 % y el 4 %** de los embarazos en países de ingresos altos, una cifra que crece por la mayor supervivencia de las cardiopatías congénitas y la edad materna más alta.
 - **Registro ROPAC** de la ESC (Roos-Hesselink y colaboradores, *European Heart Journal*, 2019), con **5.739 embarazos** de mujeres con cardiopatía entre 2007 y 2018: la mortalidad materna fue del **0,6 %** y un **11 %** desarrolló insuficiencia cardiaca, con grandes diferencias según el tipo de enfermedad. La mortalidad fue mucho mayor en la hipertensión pulmonar.
-- **Mortalidad materna**: en el Reino Unido e Irlanda, la cardiopatía es desde hace más de una década la primera causa **indirecta** de muerte materna y una de las primeras en conjunto (MBRRACE-UK, 2024). Ver [mortalidad materna](../mortalidad-materna/).
+- **Mortalidad materna**: en el Reino Unido e Irlanda, la cardiopatía es desde hace más de una década la primera causa **indirecta** de muerte materna; en el informe de 2025 (muertes de 2021-2023) fue la segunda causa en conjunto, solo por detrás de la trombosis (MBRRACE-UK, 2025). Ver [mortalidad materna](../mortalidad-materna/).
 - **España**: no hay un registro específico; las unidades de cardiopatías congénitas del adulto y de cardio-obstetricia de los hospitales de referencia concentran estos embarazos.
 
 ## Factores de riesgo y clasificación
 
-El riesgo depende del tipo de cardiopatía, de cómo funciona el corazón y de la situación de la mujer. La herramienta de referencia es la **clasificación de la OMS modificada (mWHO)**, que la ESC mantiene en sus guías de 2018 y 2025:
+El riesgo depende del tipo de cardiopatía, de cómo funciona el corazón y de la situación de la mujer. La herramienta de referencia es la **clasificación de la OMS modificada (mWHO)**, adoptada por la ESC en 2018 y revisada como **mWHO 2.0** en la guía de 2025, que matiza la valoración del riesgo con datos nuevos. Las tasas de la tabla proceden de la guía de 2018:
 
 | Clase mWHO | Ejemplos | Tasa aproximada de eventos cardiacos maternos | Seguimiento orientativo |
 |---|---|---|---|
@@ -92,7 +92,7 @@ La [consulta preconcepcional](../consulta-preconcepcional/) es la herramienta m�
 
 ### Durante el embarazo
 
-- **Equipo cardio-obstétrico** («Pregnancy Heart Team»): cardiología, obstetricia, anestesia y neonatología, con un plan escrito. Las clases mWHO III y IV se siguen en centros expertos.
+- **Equipo cardio-obstétrico** («Pregnancy Heart Team»): cardiología, obstetricia, anestesia y neonatología, con un plan escrito. La guía ESC de 2025 lo considera imprescindible a partir de la clase mWHO II-III; las clases III y IV se siguen en centros expertos. La misma guía recomienda consejo y estudio genético antes del embarazo en las cardiopatías hereditarias y esperar al menos un año tras un trasplante cardiaco.
 - **Fármacos compatibles** cuando hacen falta: algunos betabloqueantes, diuréticos, digoxina, heparina, determinados antiarrítmicos.
 - **Prótesis mecánicas**: son una situación de alto riesgo por la trombosis de la válvula. La elección entre heparina de bajo peso molecular con controles estrechos y antagonistas de la vitamina K en distintas fases se individualiza con la mujer; ningún esquema elimina por completo los riesgos para la madre o el feto.
 - **Miocardiopatía periparto**: tratamiento de la insuficiencia cardiaca con fármacos compatibles con el embarazo, anticoagulación cuando la función está muy deprimida y, en algunos casos y centros, **bromocriptina**. En el registro europeo EORP (Sliwa y colaboradores, *European Heart Journal*, 2020), con 739 mujeres de 49 países, la mortalidad a los seis meses fue del **6 %**.
@@ -147,5 +147,6 @@ Las complicaciones del embarazo dejan además pistas para el futuro: la preeclam
 6. Sliwa K, Petrie MC, van der Meer P, et al. Clinical presentation, management, and 6-month outcomes in women with peripartum cardiomyopathy: an ESC EORP registry. *Eur Heart J*. 2020;41:3787-97.
 7. American College of Obstetricians and Gynecologists. Pregnancy and heart disease. Practice Bulletin No. 212. *Obstet Gynecol*. 2019;133:e320-56.
 8. Mehta LS, Warnes CA, Bradley E, et al. Cardiovascular considerations in caring for pregnant patients: a scientific statement from the American Heart Association. *Circulation*. 2020;141:e884-903.
+9. MBRRACE-UK. Saving Lives, Improving Mothers' Care: UK and Ireland Confidential Enquiries into Maternal Deaths and Morbidity 2021-23. Oxford: National Perinatal Epidemiology Unit, University of Oxford; 2025.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

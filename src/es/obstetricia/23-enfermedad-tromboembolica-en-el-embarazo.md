@@ -11,7 +11,7 @@ rel: salud-reproductiva/anticoncepcion-y-riesgo-de-trombosis, obstetricia/cesare
 **En resumen**
 
 - **Qué es:** La formación de un coágulo en una vena profunda, casi siempre de la pierna o la pelvis (**trombosis venosa profunda**, TVP), que puede desprenderse y llegar al pulmón (**embolia** o **tromboembolismo pulmonar**, TEP). Juntas forman la **enfermedad tromboembólica venosa** (ETV).
-- **Cuánto afecta:** Aparece en **1-2 de cada 1.000 embarazos**, un riesgo 4-5 veces mayor que fuera de la gestación, y es máximo en las semanas siguientes al parto. En el Reino Unido e Irlanda la trombosis sigue siendo una de las primeras causas **directas** de muerte materna (MBRRACE-UK, 2024).
+- **Cuánto afecta:** Aparece en **1-2 de cada 1.000 embarazos**, un riesgo 4-5 veces mayor que fuera de la gestación, y es máximo en las semanas siguientes al parto. En el Reino Unido e Irlanda la trombosis sigue siendo la primera causa de muerte materna durante el embarazo y las seis semanas siguientes (MBRRACE-UK, 2025).
 - **Síntomas o cómo se detecta:** **Dolor e hinchazón de una pierna**, casi siempre la izquierda; o **falta de aire súbita**, dolor en el pecho al respirar, tos con sangre o desmayo. Se confirma con **ecografía de las venas**, y si se sospecha embolia, con **angio-TC** o **gammagrafía pulmonar**, seguras en el embarazo.
 - **Tratamiento y seguimiento:** **Heparina de bajo peso molecular** durante el resto del embarazo y al menos seis semanas después del parto (con un mínimo de tres meses en total). La prevención se basa en valorar el riesgo de cada mujer al inicio del embarazo, al ingreso y tras el parto.
 
@@ -32,7 +32,7 @@ Estos cambios empiezan en el primer trimestre y tardan **hasta 12 semanas** en d
 ## Cuánto afecta
 
 - **Frecuencia**: alrededor de **1-2 casos por cada 1.000 embarazos**. El riesgo es **4-5 veces mayor** que en mujeres no embarazadas de la misma edad y se reparte entre la gestación (más TVP) y el puerperio (más TEP). Por día, el periodo de más riesgo son las **primeras seis semanas tras el parto**.
-- **Mortalidad**: en el informe MBRRACE-UK de 2024 (muertes de 2020-2022 en Reino Unido e Irlanda), la **trombosis y el tromboembolismo** fueron la primera causa **directa** de muerte materna, como en ediciones anteriores. Ver [mortalidad materna](../mortalidad-materna/).
+- **Mortalidad**: en el informe MBRRACE-UK de 2025 (muertes de 2021-2023 en Reino Unido e Irlanda), la **trombosis y el tromboembolismo** siguieron siendo la primera causa de muerte materna durante el embarazo o hasta seis semanas después, por delante de la cardiopatía y la COVID-19, como en el informe de 2024. La tasa de mortalidad materna en el Reino Unido fue de unas 12,8 por 100.000 mujeres que dieron a luz. Ver [mortalidad materna](../mortalidad-materna/).
 - **España**: la mortalidad materna es de las más bajas del mundo, pero la ETV figura entre sus causas directas principales en las series publicadas; no hay un registro nacional específico.
 
 ## Causas y factores de riesgo
@@ -116,7 +116,7 @@ La guía del RCOG recomienda **valorar el riesgo** de cada mujer al inicio del e
 - **Riesgo intermedio** (varios factores): heparina preventiva antenatal desde el tercer trimestre o desde el primero, según la puntuación, y al menos **10 días** tras el parto; más tiempo si persisten los factores.
 - **Riesgo bajo**: movilización precoz, buena hidratación y evitar la inmovilidad.
 
-El ensayo **Highlow** (Bistervels y colaboradores, *Lancet*, 2022), con 1.110 embarazadas con trombosis previa, comparó una dosis preventiva fija con una dosis intermedia ajustada al peso: la tasa de nuevas trombosis fue baja en ambos grupos (2 % y 3 %) y la dosis mayor no fue superior. Respalda la dosis preventiva estándar en estas mujeres.
+El ensayo **Highlow** (Bistervels y colaboradores, *Lancet*, 2022), con 1.110 embarazadas con trombosis previa, comparó una dosis preventiva fija con una dosis intermedia ajustada al peso: la tasa de nuevas trombosis sintomáticas hasta seis semanas tras el parto fue baja en ambos grupos (3 % con la dosis fija y 2 % con la intermedia, sin diferencia significativa) y el sangrado mayor fue similar. Respalda la dosis preventiva estándar en estas mujeres.
 
 Otras medidas:
 
@@ -160,5 +160,6 @@ Con diagnóstico y tratamiento a tiempo, la gran mayoría de las mujeres se recu
 8. Righini M, Robert-Ebadi H, Elias A, et al. Diagnosis of pulmonary embolism during pregnancy: a multicenter prospective management outcome study. *Ann Intern Med*. 2018;169:766-73.
 9. Bistervels IM, Buchmüller A, Wiegers HMG, et al. Intermediate-dose versus low-dose low-molecular-weight heparin in pregnant and post-partum women with a history of venous thromboembolism (Highlow study): an open-label, multicentre, randomised, controlled trial. *Lancet*. 2022;400:1777-87.
 10. Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. *Eur Heart J*. 2020;41:543-603.
+11. MBRRACE-UK. Saving Lives, Improving Mothers' Care: UK and Ireland Confidential Enquiries into Maternal Deaths and Morbidity 2021-23. Oxford: National Perinatal Epidemiology Unit, University of Oxford; 2025.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

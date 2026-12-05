@@ -69,7 +69,7 @@ Los malestares del primer trimestre (náuseas, ascos) se alivian con comidas peq
 
 ### Ácido fólico
 
-Es el suplemento con pruebas más sólidas. Como el tubo neural se cierra hacia el día 28 tras la concepción, **empezar al saber el embarazo suele ser tarde** para esa protección, aunque sigue mereciendo la pena. Por eso se aconseja a toda mujer que pueda quedarse embarazada y no use anticoncepción eficaz. La USPSTF estadounidense reafirmó esta recomendación en 2023. Varios países fortifican las harinas con ácido fólico; el Reino Unido aprobó en 2024 la **fortificación obligatoria de la harina de trigo no integral**, con aplicación prevista hasta finales de 2026. En España no hay fortificación obligatoria.
+Es el suplemento con pruebas más sólidas. Como el tubo neural se cierra hacia el día 28 tras la concepción, **empezar al saber el embarazo suele ser tarde** para esa protección, aunque sigue mereciendo la pena. Por eso se aconseja a toda mujer que pueda quedarse embarazada y no use anticoncepción eficaz. La USPSTF estadounidense reafirmó esta recomendación en 2023. Varios países fortifican las harinas con ácido fólico; el Reino Unido aprobó en 2024 la **fortificación obligatoria de la harina de trigo no integral**, obligatoria a partir de diciembre de 2026 (Food Standards Agency). En España no hay fortificación obligatoria.
 
 ### Yodo
 

@@ -11,7 +11,7 @@ rel: pruebas/ecografia-morfologica-fetal, obstetricia/anomalias-congenitas, obst
 **En resumen**
 
 - **Qué es:** La ecografía del segundo trimestre (habitualmente entre las semanas **18 y 22**, en España en torno a la **20**) que revisa con un protocolo la anatomía del feto, su crecimiento, la placenta y el líquido amniótico. Es una prueba de **cribado de malformaciones**, no un diagnóstico de normalidad.
-- **Cuánto detecta:** Identifica la mayoría de las malformaciones graves, con grandes diferencias entre ellas: más del 95 % de las anencefalias y en torno al 90 % de las espinas bífidas abiertas, pero alrededor de la mitad de las cardiopatías graves en los programas poblacionales (programa de cribado de anomalías fetales del NHS, FASP).
+- **Cuánto detecta:** Identifica la mayoría de las malformaciones graves, con grandes diferencias entre ellas: más del 95 % de las anencefalias y en torno al 90 % de las espinas bífidas abiertas, pero bastante menos de las cardiopatías graves, que siguen siendo el mayor reto (programa de cribado de anomalías fetales del NHS, FASP).
 - **Cómo se hace:** Por vía abdominal, dura unos 30-45 minutos y no tiene riesgos conocidos para el feto.
 - **Y después:** Si aparece un hallazgo, se deriva a una unidad de medicina fetal para confirmarlo y valorar estudios genéticos, ecocardiografía, [resonancia fetal](../../pruebas/resonancia-magnetica-pelvica-y-fetal/) y el plan de seguimiento.
 
@@ -62,7 +62,7 @@ Si la gestante lo desea, puede conocerse el **sexo fetal**, aunque no es un obje
 
 ## Cuánto detecta: sensibilidad y limitaciones
 
-El programa de cribado de anomalías fetales del NHS en Inglaterra (FASP) publica la detección esperada para 11 condiciones que se buscan en la ecografía de 18+0 a 20+6 semanas:
+El programa de cribado de anomalías fetales del NHS en Inglaterra (FASP) fijó en 2010 una detección mínima esperada para las 11 condiciones que se buscan en la ecografía de 18+0 a 20+6 semanas:
 
 | Condición | Detección esperada (NHS FASP) |
 |---|---|
@@ -78,7 +78,7 @@ El programa de cribado de anomalías fetales del NHS en Inglaterra (FASP) public
 | Trisomía 18 (síndrome de Edwards) | 95 % |
 | Trisomía 13 (síndrome de Patau) | 95 % |
 
-Las cifras de detección reales dependen mucho de la **formación del ecografista**, del tiempo disponible, del equipo y del tipo de anomalía. La detección de **cardiopatías** ha mejorado al incorporar los cortes de salida de grandes vasos y de tres vasos y tráquea, pero sigue siendo el principal reto.
+Las cifras de detección reales dependen mucho de la **formación del ecografista**, del tiempo disponible, del equipo y del tipo de anomalía. La detección de **cardiopatías** ha mejorado al incorporar los cortes de salida de grandes vasos y de tres vasos y tráquea, pero sigue siendo el principal reto. Un estudio de cohorte nacional inglés (*BJOG*, 2023) comprobó que la detección real supera ya esas expectativas en la mayoría de las condiciones (por ejemplo, en torno al 96 % de las anencefalias y más del 90 % del síndrome de corazón izquierdo hipoplásico, aunque solo alrededor del 70-75 % del canal auriculoventricular o la tetralogía de Fallot).
 
 Algunas anomalías **no se pueden ver** o aparecen más tarde: la mayoría de las alteraciones genéticas sin malformación, muchas discapacidades intelectuales, el autismo, algunas cardiopatías pequeñas (comunicación interventricular), la atresia de esófago, la microcefalia o las alteraciones del desarrollo cortical cerebral, que pueden evidenciarse solo en el tercer trimestre.
 
@@ -137,5 +137,8 @@ Más detalles sobre los tipos y causas en [anomalías congénitas](../anomalias-
 5. Petrovski S, Aggarwal V, Giordano JL, et al. Whole-exome sequencing in the evaluation of fetal structural anomalies: a prospective cohort study. *Lancet*. 2019;393:758-767.
 6. Society for Maternal-Fetal Medicine. Consult Series #57: Evaluation and management of isolated soft ultrasound markers for aneuploidy in the second trimester. *Am J Obstet Gynecol*. 2021;225:B2-B15.
 7. National Institute for Health and Care Excellence. Antenatal care. NICE guideline NG201 (versión vigente consultada en 2026). https://www.nice.org.uk/guidance/ng201
-8. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 27.ª ed. McGraw Hill; 2025.
-9. EUROCAT (European Platform on Rare Disease Registration). Prenatal detection rates and prevalence tables (consultado en 2026). https://eu-rd-platform.jrc.ec.europa.eu/eurocat
+8. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 26.ª ed. McGraw Hill; 2022.
+9. Detection rates of a national fetal anomaly screening programme: a national cohort study. *BJOG*. 2023.
+10. UK Health Security Agency / NHS England. Fetal anomaly screening standards valid for data collected from 1 April 2026. 2026. https://www.gov.uk/government/publications/fetal-anomaly-screening-programme-standards
+11. NHS England. Fetal anomaly screening: 20-week scan (información para gestantes, actualizada en 2026). https://www.gov.uk/government/publications/fetal-anomaly-screening-20-week-scan
+12. EUROCAT (European Platform on Rare Disease Registration). Prenatal detection rates and prevalence tables (consultado en 2026). https://eu-rd-platform.jrc.ec.europa.eu/eurocat

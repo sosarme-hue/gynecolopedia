@@ -25,7 +25,7 @@ Esta ficha se centra en la salud ginecológica y sexual. La terapia hormonal en 
 
 ## Cuánto afecta
 
-- **Reino Unido:** en el **censo de 2021** de Inglaterra y Gales (publicado por la Oficina Nacional de Estadística en 2023), el **0,5 %** de las personas de 16 años o más declaró una identidad de género distinta del sexo registrado al nacer; de ellas, unas 48.000 se identificaron como hombres trans, otras 48.000 como mujeres trans y unas 30.000 como no binarias.
+- **Reino Unido:** en el **censo de 2021** de Inglaterra y Gales (publicado por la Oficina Nacional de Estadística en 2023), el **0,5 %** de las personas de 16 años o más declaró una identidad de género distinta del sexo registrado al nacer; de ellas, unas 48.000 se identificaron como hombres trans, otras 48.000 como mujeres trans y unas 30.000 como no binarias. La propia Oficina Nacional de Estadística ha advertido de posibles problemas de comprensión de esta pregunta, por lo que estas cifras deben tomarse como aproximadas.
 - **España:** no hay estadísticas oficiales de población trans. Desde la **Ley 4/2023**, las personas pueden cambiar la mención registral del sexo sin informes médicos, y los registros administrativos irán aportando datos.
 - **Desigualdades:** las encuestas europeas, como la de la Agencia de los Derechos Fundamentales de la UE (FRA) sobre personas LGBTIQ publicada en 2024, muestran que muchas personas trans han evitado acudir a servicios sanitarios por miedo a la discriminación y que tienen **menos participación en los cribados** que la población general.
 

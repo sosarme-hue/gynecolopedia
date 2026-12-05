@@ -11,7 +11,7 @@ rel: ginecologia/clamidia, ginecologia/enfermedad-inflamatoria-pelvica, atencion
 **In brief**
 
 - **What it is:** A sexually transmitted infection caused by the bacterium *Neisseria gonorrhoeae* (gonococcus), which infects the cervix, urethra, rectum, throat and, during birth, the newborn's eyes. It is curable with antibiotics, but **antimicrobial resistance** is a global concern.
-- **How common it is:** WHO estimated **82 million new infections** in 2020 among people aged 15 to 49. Spain reported **37,257 cases in 2024** (76.6 per 100,000), mostly in under-25s (National Centre for Epidemiology, 2025); England diagnosed 63,943 in 2025 (UKHSA, 2026).
+- **How common it is:** WHO estimated **82 million new infections** in 2020 among people aged 15 to 49. Spain reported **37,467 cases in 2025**, almost the same as in 2024, mostly in under-25s (National Centre for Epidemiology, 2026); England diagnosed 63,943 in 2025 (UKHSA, 2026).
 - **Symptoms or how it is found:** At least half of infected women have no symptoms; others notice discharge, burning on passing urine or bleeding between periods. It is diagnosed with a **nucleic acid amplification test (NAAT/PCR)** on a vaginal, urine, rectal or throat sample, and with **culture** to test for resistance.
 - **Treatment and follow-up:** A **single injection of ceftriaxone** is the treatment of choice in current guidelines (WHO 2024, CDC, BASHH), with testing and treatment of partners, no sex until treatment is complete and, depending on the guideline, a **test of cure**.
 
@@ -26,8 +26,8 @@ From the cervix the gonococcus can **ascend** and cause [pelvic inflammatory dis
 ## How common it is
 
 - **Worldwide:** WHO estimated **82 million new infections** in 2020 among people aged 15 to 49 and regards resistant gonococcus as a **priority pathogen**.
-- **Europe:** ECDC reported **almost 97,000 cases** in the EU/EEA in **2023**, about 31% more than in 2022 and more than three times the figure of a decade earlier. The rise also affects young women.
-- **Spain:** in **2024**, **37,257 gonococcal infections** were reported (76.6 per 100,000), mostly in **under-25s** and men who have sex with men, with a sustained upward trend over the past decade (National Centre for Epidemiology, report published in October 2025).
+- **Europe:** ECDC reported **106,331 cases** in the EU/EEA in **2024** (26.9 per 100,000), the highest rate since it took over surveillance in 2009. Between 2023 and 2024 the rate rose in men and fell by about 9% in women.
+- **Spain:** in **2025**, **37,467 gonococcal infections** were reported, almost the same as in 2024, mostly in **under-25s** and men who have sex with men; after a decade of increases the figure has levelled off (National Centre for Epidemiology, report published in October 2026).
 - **United Kingdom:** England reached its highest figure on record in 2023 and diagnosed **63,943 cases of gonorrhoea in 2025**, slightly fewer than in 2024 (UKHSA, 2026). UKHSA has also documented a rise in **ceftriaxone-resistant** cases, many acquired abroad.
 
 ## Causes and risk factors
@@ -98,14 +98,14 @@ Details in [treatment of gynaecological infections](../../tratamientos/tratamien
 
 - **No sex** until 7 days after treatment and until partners have completed theirs.
 - **Sexual partners**: from the previous **60 days** (CDC) or, in UK guidance, the previous 2 weeks if symptomatic and the previous 3 months if not; they should be tested and treated.
-- **Test of cure**: UK guidance recommends it for everyone (PCR at 2 weeks, or culture earlier); CDC mainly for **throat** infection, at 7-14 days. Always if symptoms persist.
+- **Test of cure**: the 2025 BASHH guideline no longer considers it routinely necessary for anogenital infection treated with ceftriaxone when the strain is susceptible, but keeps it in other situations; CDC recommends it mainly for **throat** infection, at 7-14 days. Always if symptoms persist or an alternative regimen was used.
 - **Retest at 3 months** because of the risk of reinfection.
 
 ### Resistance and new drugs
 
 WHO monitors resistance through its global programmes (EGASP and GASP), and ECDC through Euro-GASP. Ceftriaxone-resistant cases remain uncommon in Europe but **are increasing**, and some are **extensively drug-resistant**. That is why **culture before treatment**, a **test of cure** and partner notification matter so much.
 
-New oral antibiotics are being developed: **zoliflodacin** and **gepotidacin** showed non-inferior efficacy to standard treatment for uncomplicated urogenital gonorrhoea in phase 3 trials, and the US FDA approved them for this indication at the end of 2025. Their status in Europe and the UK should be checked with the EMA and MHRA.
+New oral antibiotics are being developed: **zoliflodacin** and **gepotidacin** showed non-inferior efficacy to standard treatment for uncomplicated urogenital gonorrhoea in phase 3 trials, and the US FDA approved them in December 2025, for urogenital infection only (not throat or rectal infection). Their status in Europe and the UK should be checked with the EMA and MHRA.
 
 ## Pregnancy, fertility and breastfeeding
 
@@ -148,13 +148,13 @@ Properly treated, gonorrhoea **is cured without after-effects** in most cases. R
 ## Sources
 
 1. World Health Organization. Updated recommendations for the treatment of *Neisseria gonorrhoeae*, *Chlamydia trachomatis* and *Treponema pallidum* (syphilis), and new recommendations on syphilis testing and partner services. Geneva: WHO; 2024.
-2. Centro Nacional de Epidemiología (ISCIII). Vigilancia epidemiológica de las infecciones de transmisión sexual en España, 2024. Madrid: Instituto de Salud Carlos III; 2025.
+2. Centro Nacional de Epidemiología (ISCIII). [Vigilancia epidemiológica de las infecciones de transmisión sexual en España, 2025](https://cne.isciii.es/documents/d/cne/vigilancia_its_2025). Madrid: Instituto de Salud Carlos III; October 2026.
 3. UK Health Security Agency. [Sexually transmitted infections and screening for chlamydia in England: 2025 report](https://www.gov.uk/government/statistics/sexually-transmitted-infections-stis-annual-data-tables/sexually-transmitted-infections-and-screening-for-chlamydia-in-england-2025-report). London: UKHSA; 2026.
-4. European Centre for Disease Prevention and Control. [Gonorrhoea: annual epidemiological report for 2023](https://www.ecdc.europa.eu/en/publications-data/gonorrhoea-annual-epidemiological-report-2023). Stockholm: ECDC.
+4. European Centre for Disease Prevention and Control. [Gonorrhoea: annual epidemiological report for 2024](https://www.ecdc.europa.eu/en/publications-data/gonorrhoea-annual-epidemiological-report-2024). Stockholm: ECDC; 2026.
 5. Ministerio de Sanidad. [Hoja de ruta para la prevención y el control de las ITS 2026-2030](https://www.sanidad.gob.es/areas/DCVIHT/ITS/docs/Hoja_de_Ruta_ITS_2026-2030_DCVIHT_vOK.pdf). Madrid; 2026.
 6. St Cyr S, et al. Update to CDC's treatment guidelines for gonococcal infection, 2020. *MMWR Morb Mortal Wkly Rep*. 2020;69:1911-6.
 7. Workowski KA, et al. Sexually transmitted infections treatment guidelines, 2021. *MMWR Recomm Rep*. 2021;70(4):1-187. [CDC: gonococcal infections](https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm).
-8. Fifer H, et al. British Association for Sexual Health and HIV national guideline for the management of infection with *Neisseria gonorrhoeae* (2019). *Int J STD AIDS*. 2020;31:4-15.
+8. Fifer H, et al. British Association of Sexual Health and HIV UK national guideline for the management of infection with *Neisseria gonorrhoeae* (2025). *Int J STD AIDS*. 2025;36(11-12).
 9. Bachmann LH, et al. CDC clinical guidelines on the use of doxycycline postexposure prophylaxis for bacterial sexually transmitted infection prevention, United States, 2024. *MMWR Recomm Rep*. 2024;73(2):1-8.
 10. World Health Organization. [Gonorrhoea (*Neisseria gonorrhoeae* infection): fact sheet](https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection)).
 11. US Preventive Services Task Force. Screening for chlamydia and gonorrhea: recommendation statement. *JAMA*. 2021;326(10):949-56.

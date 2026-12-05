@@ -37,7 +37,7 @@ El **ACOG** y la **SMFM** usan una definición más sencilla (PFE o perímetro a
 ## Cuánto afecta
 
 - Por definición estadística, en torno al **10 %** de los fetos queda por debajo del percentil 10 y el **3 %** por debajo del percentil 3. La proporción de verdaderas restricciones depende de la curva que se use (poblacional, personalizada o estándar internacional como INTERGROWTH-21st o la OMS).
-- En el **mundo**, la serie de *The Lancet* sobre el recién nacido pequeño y vulnerable (Lawn y colaboradores, 2023) estimó que alrededor de **uno de cada cuatro nacimientos** de 2020 fue pequeño para la edad gestacional, con la mayor carga en Asia meridional y África subsahariana.
+- En el **mundo**, la serie de *The Lancet* sobre el recién nacido pequeño y vulnerable (Lawn y colaboradores, 2023) estimó que unos **23 millones de nacidos vivos** de 2020 (en torno a **uno de cada seis**) fueron pequeños para la edad gestacional, y que uno de cada cuatro nació «pequeño y vulnerable» si se suman los prematuros, con la mayor carga en Asia meridional y África subsahariana.
 - En países de ingresos altos, la RCF no detectada se asocia a una parte importante de las **muertes fetales anteparto**: en el Reino Unido, el riesgo de muerte fetal de un feto pequeño no identificado es varias veces mayor que si se detecta antes del parto, idea en la que se basa el programa del NHS *Saving Babies' Lives* (versión 3, 2023) y la guía del RCOG de 2024.
 - En **España**, el INE registra cada año más de 300.000 nacimientos; no hay un registro nacional específico de RCF, y las cifras proceden de series hospitalarias.
 
@@ -153,8 +153,8 @@ Depende sobre todo de la **edad gestacional al nacer**, del peso y de la causa. 
 
 ## Fuentes
 
-1. Morris RK, Johnstone E, Lees C, Morton V, Smith G; Royal College of Obstetricians and Gynaecologists. Investigation and care of a small-for-gestational-age fetus and a growth restricted fetus (Green-top Guideline No. 31). *BJOG*. 2024.
-2. Khalil A, et al. ISUOG Practice Guidelines (updated): performance of third-trimester obstetric ultrasound scan. *Ultrasound Obstet Gynecol*. 2024.
+1. Morris RK, Johnstone E, Lees C, Morton V, Smith G; Royal College of Obstetricians and Gynaecologists. Investigation and care of a small-for-gestational-age fetus and a growth restricted fetus (Green-top Guideline No. 31). *BJOG*. 2024. doi:10.1111/1471-0528.17814.
+2. Khalil A, Sotiriadis A, et al. ISUOG Practice Guidelines: performance of third-trimester obstetric ultrasound scan. *Ultrasound Obstet Gynecol*. 2024;63:131-147.
 3. Lees CC, et al. ISUOG Practice Guidelines: diagnosis and management of small-for-gestational-age fetus and fetal growth restriction. *Ultrasound Obstet Gynecol*. 2020;56:298-312.
 4. Melamed N, et al. FIGO (International Federation of Gynecology and Obstetrics) initiative on fetal growth: best practice advice for screening, diagnosis, and management of fetal growth restriction. *Int J Gynaecol Obstet*. 2021;152 Suppl 1:3-57.
 5. American College of Obstetricians and Gynecologists. Practice Bulletin No. 227: Fetal growth restriction. *Obstet Gynecol*. 2021;137:e16-e28.
@@ -162,7 +162,7 @@ Depende sobre todo de la **edad gestacional al nacer**, del peso y de la causa. 
 7. Figueras F, Gratacós E. Update on the diagnosis and classification of fetal growth restriction and proposal of a stage-based management protocol. *Fetal Diagn Ther*. 2014;36:86-98.
 8. Lees CC, et al. 2 year neurodevelopmental and intermediate perinatal outcomes in infants with very preterm fetal growth restriction (TRUFFLE). *Lancet*. 2015;385:2162-72.
 9. Rolnik DL, et al. Aspirin versus placebo in pregnancies at high risk for preterm preeclampsia. *N Engl J Med*. 2017;377:613-22.
-10. Lawn JE, et al. Small babies, big risks: global estimates of prevalence and mortality for vulnerable newborns. *Lancet*. 2023;401:1707-19.
+10. Lawn JE, et al. Small babies, big risks: global estimates of prevalence and mortality for vulnerable newborns to accelerate change and improve counting. *Lancet*. 2023;401:1707-19.
 11. NHS England. [Saving Babies' Lives Care Bundle, version 3](https://www.england.nhs.uk/). 2023.
 12. Instituto Nacional de Estadística. [Movimiento Natural de la Población: nacimientos](https://www.ine.es/).
 

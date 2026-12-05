@@ -17,7 +17,7 @@ rel: preguntas-frecuentes/se-puede-hacer-ejercicio-en-el-embarazo, obstetricia/n
 
 ## Qué es y por qué importa
 
-Durante décadas se aconsejó reposo a las embarazadas «por si acaso». Hoy sabemos que el **sedentarismo** es el verdadero riesgo: se asocia a más ganancia de peso, [diabetes gestacional](../diabetes-gestacional/), trastornos hipertensivos, dolor lumbar y síntomas depresivos. Las guías de la Organización Mundial de la Salud (OMS, 2020), del American College of Obstetricians and Gynecologists (ACOG, 2020) y la guía canadiense de 2019 coinciden: **todas las embarazadas sin contraindicaciones deberían ser físicamente activas** durante todo el embarazo y el posparto.
+Durante décadas se aconsejó reposo a las embarazadas «por si acaso». Hoy sabemos que el **sedentarismo** es el verdadero riesgo: se asocia a más ganancia de peso, [diabetes gestacional](../diabetes-gestacional/), trastornos hipertensivos, dolor lumbar y síntomas depresivos. Las guías de la Organización Mundial de la Salud (OMS, 2020), del American College of Obstetricians and Gynecologists (ACOG, 2020) y la guía canadiense de 2019 coinciden: **todas las embarazadas sin contraindicaciones deberían ser físicamente activas** durante todo el embarazo y el posparto. Una metarrevisión de 2024 (*Life*, 18 revisiones sistemáticas) confirmó que la actividad física en el embarazo se asocia a menos diabetes gestacional; el efecto sobre la preeclampsia es menos consistente entre estudios.
 
 El cuerpo cambia (ver [adaptaciones fisiológicas del embarazo](../adaptaciones-fisiologicas-del-embarazo/)): aumentan el gasto cardiaco y la frecuencia cardiaca en reposo, la relaxina hace más laxas las articulaciones, el centro de gravedad se desplaza hacia delante y crece la lordosis lumbar. Por eso el ejercicio se **adapta**, no se suprime. El feto tolera bien el esfuerzo moderado de la madre.
 
@@ -133,8 +133,9 @@ Más respuestas breves en [¿se puede hacer ejercicio en el embarazo?](../../pre
 5. Mottola MF, et al. 2019 Canadian guideline for physical activity throughout pregnancy. *Br J Sports Med*. 2018;52:1339-46.
 6. Davenport MH, et al. Prenatal exercise for the prevention of gestational diabetes mellitus and hypertensive disorders of pregnancy: a systematic review and meta-analysis. *Br J Sports Med*. 2018;52:1367-75.
 7. Woodley SJ, et al. Pelvic floor muscle training for preventing and treating urinary and faecal incontinence in antenatal and postnatal women. *Cochrane Database Syst Rev*. 2020;5:CD007471.
-8. Palmer KT, et al. Pregnancy: occupational aspects of management. Concise guidance. *Clin Med*. 2013;13:75-9.
-9. Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, art. 26 (protección de la maternidad).
-10. Health and Safety Executive. New and expectant mothers who work: a brief guide to your health and safety. HSE.
+8. Physical activity during pregnancy and risk of gestational diabetes mellitus: a meta-review. *Life (Basel)*. 2024;14(6):755.
+9. Palmer KT, et al. Pregnancy: occupational aspects of management. Concise guidance. *Clin Med*. 2013;13:75-9.
+10. Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, art. 26 (protección de la maternidad).
+11. Health and Safety Executive. New and expectant mothers who work: a brief guide to your health and safety. HSE.
 
 *Fuentes revisadas en diciembre de 2026.*

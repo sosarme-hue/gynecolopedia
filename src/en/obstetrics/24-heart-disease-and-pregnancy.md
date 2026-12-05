@@ -11,7 +11,7 @@ rel: obstetricia/consulta-preconcepcional, obstetricia/adaptaciones-fisiologicas
 **In brief**
 
 - **What it is:** Any disease of the heart or great vessels present before pregnancy (congenital heart disease, valve disease, cardiomyopathies, arrhythmias, aortic disease) or arising during it, such as **peripartum cardiomyopathy**.
-- **How common it is:** Between **1% and 4%** of pregnancies in high-income countries (European Society of Cardiology, ESC). In the UK and Ireland, heart disease has for years been the leading **indirect** cause of maternal death (MBRRACE-UK, 2024).
+- **How common it is:** Between **1% and 4%** of pregnancies in high-income countries (European Society of Cardiology, ESC). In the UK and Ireland, heart disease has for years been the leading **indirect** cause of maternal death and, in the 2025 report, the second cause overall after thrombosis (MBRRACE-UK, 2025).
 - **Symptoms or how it is found:** Disproportionate breathlessness, breathlessness on lying flat, palpitations, chest pain, fainting or swelling. Many symptoms overlap with normal pregnancy; an **ECG** and an **echocardiogram** help tell them apart.
 - **Treatment and follow-up:** **Advice before pregnancy**, risk classification (modified WHO), care from a **pregnancy heart team**, medication review, an individual birth plan and close monitoring in the weeks after birth.
 
@@ -42,12 +42,12 @@ A healthy heart adapts without difficulty. A heart with pre-existing disease may
 
 - **Frequency**: the ESC estimates that cardiovascular disease complicates **1% to 4%** of pregnancies in high-income countries, a figure that is rising with better survival in congenital heart disease and older maternal age.
 - **ESC ROPAC registry** (Roos-Hesselink and colleagues, *European Heart Journal*, 2019), with **5,739 pregnancies** in women with heart disease between 2007 and 2018: maternal mortality was **0.6%** and **11%** developed heart failure, with large differences by type of disease. Mortality was much higher in pulmonary hypertension.
-- **Maternal mortality**: in the UK and Ireland, heart disease has for more than a decade been the leading **indirect** cause of maternal death and one of the leading causes overall (MBRRACE-UK, 2024). See [maternal mortality](../mortalidad-materna/).
+- **Maternal mortality**: in the UK and Ireland, heart disease has for more than a decade been the leading **indirect** cause of maternal death; in the 2025 report (deaths in 2021-2023) it was the second cause overall, behind only thrombosis (MBRRACE-UK, 2025). See [maternal mortality](../mortalidad-materna/).
 - **Spain**: there is no specific registry; adult congenital heart disease and cardio-obstetric units in referral hospitals manage most of these pregnancies.
 
 ## Risk factors and classification
 
-Risk depends on the type of heart disease, how well the heart works and the woman's situation. The reference tool is the **modified WHO classification (mWHO)**, retained by the ESC in its 2018 and 2025 guidelines:
+Risk depends on the type of heart disease, how well the heart works and the woman's situation. The reference tool is the **modified WHO classification (mWHO)**, adopted by the ESC in 2018 and revised as **mWHO 2.0** in the 2025 guideline, which refines risk assessment with new data. The rates in the table come from the 2018 guideline:
 
 | mWHO class | Examples | Approximate maternal cardiac event rate | Indicative follow-up |
 |---|---|---|---|
@@ -92,7 +92,7 @@ The [preconception consultation](../consulta-preconcepcional/) is the most effec
 
 ### During pregnancy
 
-- **Pregnancy heart team**: cardiology, obstetrics, anaesthesia and neonatology, with a written plan. mWHO class III and IV pregnancies are managed in expert centres.
+- **Pregnancy heart team**: cardiology, obstetrics, anaesthesia and neonatology, with a written plan. The 2025 ESC guideline makes it essential from mWHO class II-III upwards; classes III and IV are managed in expert centres. The same guideline recommends pre-pregnancy genetic counselling and testing in heritable heart disease and waiting at least one year after a heart transplant.
 - **Compatible medicines** when needed: some beta-blockers, diuretics, digoxin, heparin, certain antiarrhythmics.
 - **Mechanical valves**: a high-risk situation because of valve thrombosis. The choice between low-molecular-weight heparin with close monitoring and vitamin K antagonists at different stages is individualised with the woman; no regimen removes all risk to mother or fetus.
 - **Peripartum cardiomyopathy**: heart failure treatment with pregnancy-compatible drugs, anticoagulation when function is severely reduced and, in some cases and centres, **bromocriptine**. In the European EORP registry (Sliwa and colleagues, *European Heart Journal*, 2020), with 739 women from 49 countries, six-month mortality was **6%**.
@@ -147,5 +147,6 @@ Pregnancy complications also offer clues to the future: pre-eclampsia, gestation
 6. Sliwa K, Petrie MC, van der Meer P, et al. Clinical presentation, management, and 6-month outcomes in women with peripartum cardiomyopathy: an ESC EORP registry. *Eur Heart J*. 2020;41:3787-97.
 7. American College of Obstetricians and Gynecologists. Pregnancy and heart disease. Practice Bulletin No. 212. *Obstet Gynecol*. 2019;133:e320-56.
 8. Mehta LS, Warnes CA, Bradley E, et al. Cardiovascular considerations in caring for pregnant patients: a scientific statement from the American Heart Association. *Circulation*. 2020;141:e884-903.
+9. MBRRACE-UK. Saving Lives, Improving Mothers' Care: UK and Ireland Confidential Enquiries into Maternal Deaths and Morbidity 2021-23. Oxford: National Perinatal Epidemiology Unit, University of Oxford; 2025.
 
 *Sources reviewed and updated in December 2026.*

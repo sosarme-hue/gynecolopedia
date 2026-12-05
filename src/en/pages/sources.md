@@ -41,6 +41,6 @@ These are the sources Gynecolopedia relies on. Always check each document's date
 
 ## Textbooks
 
-- *Williams Obstetrics*, 27th edition.
+- *Williams Obstetrics* (current edition).
 - *Berek & Novak's Gynecology*.
 - *Speroff's Clinical Gynecologic Endocrinology and Infertility*.

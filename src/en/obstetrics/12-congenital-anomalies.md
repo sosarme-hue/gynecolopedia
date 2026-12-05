@@ -149,4 +149,4 @@ After a pregnancy with a congenital anomaly, the recurrence risk depends on the 
 8. Salomon LJ, Alfirevic Z, Berghella V, et al. ISUOG Practice Guidelines (updated): performance of the routine mid-trimester fetal ultrasound scan. *Ultrasound Obstet Gynecol*. 2022;59:840-856.
 9. Estudio Colaborativo Español de Malformaciones Congénitas (ECEMC). Periodic reports and ECEMC Bulletin (accessed 2026). Instituto de Salud Carlos III.
 10. Spain. Organic Law 1/2023, of 28 February, amending Organic Law 2/2010 on sexual and reproductive health and voluntary termination of pregnancy. *BOE*. 2023.
-11. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 27th ed. McGraw Hill; 2025.
+11. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 26th ed. McGraw Hill; 2022.

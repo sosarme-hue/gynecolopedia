@@ -39,7 +39,7 @@ La diabetes gestacional bien controlada tiene, en general, **un buen pronóstico
 
 ## Cuánto afecta
 
-- **Mundo:** según el *Atlas de la Diabetes* de la IDF (estimación para 2021, Wang y colaboradores, 2022), la prevalencia estandarizada de diabetes gestacional con criterios IADPSG fue del **14,0 %**, con grandes diferencias entre regiones (más alta en Oriente Medio y el Sudeste Asiático). La IDF estima que alrededor de **uno de cada seis nacidos vivos** se ve afectado por algún tipo de hiperglucemia en el embarazo; la 11.ª edición del *Atlas* (2025) confirma la tendencia al alza.
+- **Mundo:** según el *Atlas de la Diabetes* de la IDF (estimación para 2021, Wang y colaboradores, 2022), la prevalencia estandarizada de diabetes gestacional con criterios IADPSG fue del **14,0 %**, con grandes diferencias entre regiones (más alta en Oriente Medio y el Sudeste Asiático). La IDF estima que alrededor de **uno de cada seis nacidos vivos** se ve afectado por algún tipo de hiperglucemia en el embarazo (10.ª edición del *Atlas*, 2021); la 11.ª edición (2025) actualiza estas estimaciones.
 - **Europa:** en torno al **8 %** con criterios IADPSG, según la misma estimación; varía mucho con el método de cribado.
 - **España:** con la estrategia en dos pasos del Grupo Español de Diabetes y Embarazo (GEDE), las series hospitalarias sitúan la prevalencia entre el **8 y el 12 %**. En el Hospital Clínico San Carlos de Madrid, aplicar los criterios IADPSG elevó la prevalencia del **10,6 % al 35,5 %** (Duran y colaboradores, *Diabetes Care*, 2014), con mejores resultados perinatales y menor coste por caso.
 
@@ -104,7 +104,7 @@ Se mide la glucemia capilar en ayunas y después de las comidas. Objetivos orien
 ## Parto
 
 - La diabetes gestacional **no es por sí sola una indicación de [cesárea](../cesarea/)**. Se plantea cesárea si el peso fetal estimado es muy alto (por ejemplo, más de 4.500 g, según las guías) por el riesgo de distocia de hombros.
-- **Momento**: con buen control solo con dieta, se puede esperar al inicio espontáneo del parto hasta las 40-41 semanas; con fármacos, las guías suelen recomendar finalizar entre las **39 y 40+6 semanas** (más pronto si hay complicaciones), mediante [inducción del parto](../induccion-del-parto/) si no se inicia antes.
+- **Momento**: con buen control solo con dieta, se puede esperar al inicio espontáneo del parto, en general no más allá de las **40+6 semanas** (NICE, ACOG); con fármacos, el ACOG propone finalizar entre las **39+0 y 39+6 semanas**, y antes si hay mal control o complicaciones, mediante [inducción del parto](../induccion-del-parto/) si no se inicia antes.
 - Durante el parto se controla la glucosa materna, y tras el nacimiento se vigila la **glucosa del recién nacido** y se favorece el contacto piel con piel y la alimentación precoz.
 
 ## Lactancia y posparto

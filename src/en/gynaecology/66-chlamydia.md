@@ -11,7 +11,7 @@ rel: ginecologia/enfermedad-inflamatoria-pelvica, ginecologia/gonorrea, atencion
 **In brief**
 
 - **What it is:** A sexually transmitted infection caused by the bacterium *Chlamydia trachomatis*, which infects the cervix, urethra, rectum and, less often, the throat and eyes. It is cured with antibiotics.
-- **How common it is:** WHO estimated **129 million new infections** in 2020 among people aged 15 to 49. Spain reported **41,918 cases in 2024** (86.3 per 100,000), the commonest notifiable STI, mostly in under-25s (National Centre for Epidemiology, 2025); England diagnosed 151,163 in 2025 (UKHSA, 2026).
+- **How common it is:** WHO estimated **129 million new infections** in 2020 among people aged 15 to 49. Spain reported **44,511 cases in 2025** (90.6 per 100,000), the commonest notifiable STI, mostly in under-25s (National Centre for Epidemiology, 2026); England diagnosed 151,163 in 2025 (UKHSA, 2026).
 - **Symptoms or how it is found:** About **7 in 10 infected women** have no symptoms. When they occur: abnormal discharge, bleeding after sex or between periods, burning on passing urine or pelvic pain. It is diagnosed with a **nucleic acid amplification test (NAAT/PCR)** on a vaginal swab, which can be self-taken, or on urine.
 - **Treatment and follow-up:** **Doxycycline for 7 days** (azithromycin or other options in pregnancy), treatment of partners, no sex until treatment is complete and a **repeat test at 3 months** because reinfection is common.
 
@@ -30,8 +30,8 @@ In women the bacterium mainly infects the **cervix** (the area of columnar cells
 ## How common it is
 
 - **Worldwide:** WHO estimated **129 million new infections** in 2020 among people aged 15 to 49, the commonest bacterial STI.
-- **Europe:** it is the most frequently reported bacterial STI in the European Union, with **more than 200,000 cases a year** in ECDC reports, although figures depend heavily on how much testing each country does.
-- **Spain:** in **2024**, **41,918 chlamydia infections** were reported (86.3 per 100,000), around 10% more than in 2023, most often in **under-25s**, with sustained growth since it became notifiable in 2016 (National Centre for Epidemiology, report published in October 2025). Notifiable STIs as a whole totalled 93,101 cases that year.
+- **Europe:** it is the most frequently reported bacterial STI in the European Union, with **more than 213,000 cases in 2024** according to ECDC, although figures depend heavily on how much testing each country does.
+- **Spain:** in **2025**, **44,511 chlamydia infections** were reported (90.6 per 100,000), most often in **under-25s**. It is the only one of the major bacterial STIs still rising, although more slowly than in previous years (National Centre for Epidemiology, report published in October 2026).
 - **United Kingdom:** England diagnosed **151,163 chlamydia infections in 2025** (UKHSA, 2026); since 2021 the national screening programme has focused on young women.
 - Official figures **underestimate** the true burden: most infections cause no symptoms and go undiagnosed.
 
@@ -156,7 +156,7 @@ Treated in time, chlamydia **is cured without after-effects** in the vast majori
 ## Sources
 
 1. World Health Organization. Updated recommendations for the treatment of *Neisseria gonorrhoeae*, *Chlamydia trachomatis* and *Treponema pallidum* (syphilis), and new recommendations on syphilis testing and partner services. Geneva: WHO; 2024.
-2. Centro Nacional de Epidemiología (ISCIII). Vigilancia epidemiológica de las infecciones de transmisión sexual en España, 2024. Madrid: Instituto de Salud Carlos III; 2025.
+2. Centro Nacional de Epidemiología (ISCIII). [Vigilancia epidemiológica de las infecciones de transmisión sexual en España, 2025](https://cne.isciii.es/documents/d/cne/vigilancia_its_2025). Madrid: Instituto de Salud Carlos III; October 2026.
 3. UK Health Security Agency. [Sexually transmitted infections and screening for chlamydia in England: 2025 report](https://www.gov.uk/government/statistics/sexually-transmitted-infections-stis-annual-data-tables/sexually-transmitted-infections-and-screening-for-chlamydia-in-england-2025-report). London: UKHSA; 2026.
 4. Ministerio de Sanidad. [Hoja de ruta para la prevención y el control de las ITS 2026-2030](https://www.sanidad.gob.es/areas/DCVIHT/ITS/docs/Hoja_de_Ruta_ITS_2026-2030_DCVIHT_vOK.pdf). Madrid; 2026.
 5. Bachmann LH, et al. CDC clinical guidelines on the use of doxycycline postexposure prophylaxis for bacterial sexually transmitted infection prevention, United States, 2024. *MMWR Recomm Rep*. 2024;73(2):1-8.

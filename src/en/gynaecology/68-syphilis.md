@@ -11,7 +11,7 @@ rel: obstetricia/infecciones-congenitas, obstetricia/primera-visita-prenatal, at
 **In brief**
 
 - **What it is:** An infection caused by the bacterium *Treponema pallidum*, transmitted mainly through sexual contact and, during pregnancy, from mother to fetus. Untreated, it progresses through **stages** (primary, secondary, latent and late) and can damage the skin, nervous system, eyes, heart and bones.
-- **How common it is:** WHO estimated **7.1 million new infections** in 2020 among people aged 15 to 49, and its 2024 report points to a rise to about **8 million in 2022**. In Spain syphilis has been rising for two decades: in 2024 syphilis (including congenital syphilis) and lymphogranuloma venereum accounted for nearly **14,000 of the 93,101 notifiable STIs** (National Centre for Epidemiology, 2025).
+- **How common it is:** WHO estimated **7.1 million new infections** in 2020 among people aged 15 to 49, and its 2024 report points to a rise to about **8 million in 2022**. Spain reported **11,879 syphilis cases in 2025** (24.2 per 100,000), after two decades of increases (National Centre for Epidemiology, 2026).
 - **Symptoms or how it is found:** A **painless ulcer** (chancre) at the site of contact, a **rash** on the trunk, palms and soles weeks later, or no symptoms at all. It is diagnosed with **blood tests** that combine treponemal and non-treponemal tests, and with PCR of lesions.
 - **Treatment and follow-up:** Intramuscular **benzathine penicillin G** remains the treatment of choice and the **only** one recommended in pregnancy. Partners are treated and response is monitored with repeat blood tests over 1-2 years.
 
@@ -28,9 +28,9 @@ It is transmitted:
 ## How common it is
 
 - **Worldwide:** WHO estimated **7.1 million new infections** in 2020 among people aged 15 to 49; its 2024 global progress report puts the figure at around **8 million in 2022**. **Congenital syphilis** causes hundreds of thousands of stillbirths, neonatal deaths and children with lasting harm each year, mainly in Africa and low-income countries.
-- **Europe:** ECDC reported **more than 41,000** confirmed cases in the EU/EEA in **2023**, double the figure of a decade earlier, mostly among men who have sex with men but also rising among young women and, in some countries, in congenital syphilis.
-- **Spain:** syphilis has been increasing since the early 2000s. In **2024**, **93,101** notifiable STIs were reported; excluding chlamydia (41,918) and gonorrhoea (37,257), syphilis, congenital syphilis and lymphogranuloma venereum totalled **nearly 14,000** (National Centre for Epidemiology, October 2025 report). Congenital syphilis is uncommon but is still notified every year.
-- **United Kingdom:** England passed **9,500 syphilis diagnoses** in 2023, the highest figure since the late 1940s (UKHSA).
+- **Europe:** ECDC reported **45,577 cases** in the EU/EEA in **2024**, more than double the 2015 figure, mostly among men who have sex with men but also rising among women of reproductive age. **Congenital syphilis** cases rose from 78 in 2023 to **140 in 2024**, the highest number since 2009.
+- **Spain:** syphilis has been increasing since the early 2000s. In **2025**, **11,879 cases** were reported (24.2 per 100,000), slightly fewer than in 2024, suggesting it has levelled off at a high level (National Centre for Epidemiology, October 2026 report). Congenital syphilis is uncommon but is still notified every year.
+- **United Kingdom:** England passed **9,500 infectious syphilis diagnoses** in 2023, the highest figure since the late 1940s; in 2025 they fell to **8,262**, but continued to rise among heterosexual women (UKHSA, 2026).
 
 ## Causes and risk factors
 
@@ -150,14 +150,15 @@ Treated in its early stages, syphilis **is cured without after-effects**. Damage
 
 1. World Health Organization. Updated recommendations for the treatment of *Neisseria gonorrhoeae*, *Chlamydia trachomatis* and *Treponema pallidum* (syphilis), and new recommendations on syphilis testing and partner services. Geneva: WHO; 2024.
 2. World Health Organization. Implementing the global health sector strategies on HIV, viral hepatitis and sexually transmitted infections, 2022-2030: report on progress and gaps 2024. Geneva: WHO; 2024.
-3. Centro Nacional de Epidemiología (ISCIII). Vigilancia epidemiológica de las infecciones de transmisión sexual en España, 2024. Madrid: Instituto de Salud Carlos III; 2025.
+3. Centro Nacional de Epidemiología (ISCIII). [Vigilancia epidemiológica de las infecciones de transmisión sexual en España, 2025](https://cne.isciii.es/documents/d/cne/vigilancia_its_2025). Madrid: Instituto de Salud Carlos III; October 2026.
 4. Ministerio de Sanidad. [Hoja de ruta para la prevención y el control de las ITS 2026-2030](https://www.sanidad.gob.es/areas/DCVIHT/ITS/docs/Hoja_de_Ruta_ITS_2026-2030_DCVIHT_vOK.pdf). Madrid; 2026.
-5. European Centre for Disease Prevention and Control. [Syphilis: annual epidemiological report](https://www.ecdc.europa.eu/en/publications-data/syphilis-annual-epidemiological-report-2024). Stockholm: ECDC.
+5. European Centre for Disease Prevention and Control. [Congenital syphilis: annual epidemiological report for 2024](https://www.ecdc.europa.eu/en/publications-data/congenital-syphilis-annual-epidemiological-report-2024) and [Bacterial STIs reach record highs in Europe, as congenital syphilis cases nearly double](https://www.ecdc.europa.eu/en/news-events/bacterial-stis-reach-record-highs-europe-congenital-syphilis-cases-nearly-double). Stockholm: ECDC; 2026.
 6. Workowski KA, et al. Sexually transmitted infections treatment guidelines, 2021. *MMWR Recomm Rep*. 2021;70(4):1-187. [CDC: syphilis](https://www.cdc.gov/std/treatment-guidelines/syphilis.htm).
 7. Janier M, et al. 2020 European guideline on the management of syphilis. *J Eur Acad Dermatol Venereol*. 2021;35:574-88.
 8. Bachmann LH, et al. CDC clinical guidelines on the use of doxycycline postexposure prophylaxis for bacterial sexually transmitted infection prevention, United States, 2024. *MMWR Recomm Rep*. 2024;73(2):1-8.
 9. American College of Obstetricians and Gynecologists. Screening for syphilis in pregnancy. Practice Advisory. ACOG; 2024.
 10. World Health Organization. [Syphilis: fact sheet](https://www.who.int/news-room/fact-sheets/detail/syphilis).
 11. Peeling RW, et al. Syphilis. *Nat Rev Dis Primers*. 2017;3:17073.
+12. UK Health Security Agency. [Sexually transmitted infections and screening for chlamydia in England: 2025 report](https://www.gov.uk/government/statistics/sexually-transmitted-infections-stis-annual-data-tables/sexually-transmitted-infections-and-screening-for-chlamydia-in-england-2025-report). London: UKHSA; 2026.
 
 *Sources reviewed and updated in December 2026.*

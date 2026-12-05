@@ -11,7 +11,7 @@ rel: pruebas/ecografia-obstetrica-del-primer-trimestre, obstetricia/amenaza-de-p
 **En resumen**
 
 - **Qué es:** Un embarazo con dos o más fetos. Lo más importante para el pronóstico es la **corionicidad**: si cada feto tiene su placenta (bicorial) o la comparten (monocorial).
-- **Cuánto afecta:** En el mundo nacen cada año alrededor de 1,6 millones de parejas de gemelos, unos 12 por cada 1.000 partos (Monden y colaboradores, *Hum Reprod*, 2021). En España, los partos múltiples rondan el 2 % de los partos (INE).
+- **Cuánto afecta:** En el mundo nacen cada año alrededor de 1,6 millones de parejas de gemelos, unos 12 por cada 1.000 partos (Monden y colaboradores, *Hum Reprod*, 2021). En España, los partos de gemelos se duplicaron con creces entre mediados de los noventa y finales de los 2000 (INE).
 - **Síntomas o cómo se detecta:** Puede haber más náuseas y cansancio, pero el diagnóstico es ecográfico, idealmente antes de las 14 semanas, cuando también se determina la corionicidad.
 - **Tratamiento y seguimiento:** Controles y ecografías más frecuentes (cada dos semanas desde la semana 16 si es monocorial), detección precoz de complicaciones como el síndrome de transfusión feto-fetal y parto planificado según el tipo de gemelos.
 
@@ -38,7 +38,7 @@ Los gemelos **monocoriales** comparten la circulación placentaria a través de 
 ## Cuánto afecta
 
 - **Mundo:** un análisis de 165 países (Monden, Pison y Smits, *Hum Reprod*, 2021) estimó una tasa de gemelos de unos **12 por cada 1.000 partos** y alrededor de **1,6 millones de partos gemelares al año**. La tasa aumentó en las últimas décadas en los países de ingresos altos por la reproducción asistida y la mayor edad materna, y empieza a estabilizarse o bajar donde se generaliza la transferencia de un solo embrión. Las tasas más altas se dan en África central y occidental.
-- **España:** según el Instituto Nacional de Estadística (INE), alrededor del **2 % de los partos** son múltiples, una cifra alta en comparación histórica, ligada a la maternidad más tardía y a la reproducción asistida.
+- **España:** según el Instituto Nacional de Estadística (INE), los partos de gemelos **pasaron de unos 4.400 en 1996 a casi 10.000 en 2009**, un aumento ligado a la maternidad más tardía y a la reproducción asistida; hoy los partos múltiples siguen siendo una proporción pequeña, pero mayor que hace tres décadas.
 - **Reproducción asistida:** la política de **transferir un solo embrión**, que defienden la ESHRE y la Sociedad Española de Fertilidad, ha reducido de forma clara la proporción de embarazos múltiples tras [fecundación in vitro](../../salud-reproductiva/fecundacion-in-vitro-e-icsi/). La estimulación ovárica sin control ecográfico estrecho sigue siendo una causa de trillizos y gestaciones de orden superior (ver estimulación ovárica).
 
 ## Causas y factores de riesgo
@@ -154,9 +154,9 @@ La **lactancia** de gemelos es posible y se beneficia de apoyo experto: ver [lac
 
 ## Fuentes
 
-1. Khalil A, et al. ISUOG Practice Guidelines (updated): role of ultrasound in twin pregnancy. *Ultrasound Obstet Gynecol*. 2025.
+1. Khalil A, et al. ISUOG Practice Guidelines (updated): role of ultrasound in twin pregnancy. *Ultrasound Obstet Gynecol*. 2025;65:253-276.
 2. National Institute for Health and Care Excellence. [Twin and triplet pregnancy (NG137)](https://www.nice.org.uk/guidance/ng137). 2019.
-3. Instituto Nacional de Estadística. [Movimiento Natural de la Población: partos según multiplicidad. Datos de 2024](https://www.ine.es/). 2025.
+3. Instituto Nacional de Estadística. [Movimiento Natural de la Población: partos según multiplicidad](https://www.ine.es/) (series históricas, consultadas en 2026).
 4. FIGO Working Group on Good Clinical Practice in Maternal-Fetal Medicine. Good clinical practice advice: management of twin pregnancy. *Int J Gynaecol Obstet*. 2019;144:330-7.
 5. Monden C, Pison G, Smits J. Twin Peaks: more twinning in humans than ever before. *Hum Reprod*. 2021;36:1666-73.
 6. Senat MV, et al. Endoscopic laser surgery versus serial amnioreduction for severe twin-to-twin transfusion syndrome. *N Engl J Med*. 2004;351:136-44.
@@ -164,6 +164,7 @@ La **lactancia** de gemelos es posible y se beneficia de apoyo experto: ver [lac
 8. Barrett JF, et al. A randomized trial of planned cesarean or vaginal delivery for twin pregnancy. *N Engl J Med*. 2013;369:1295-305.
 9. Quintero RA, et al. Staging of twin-twin transfusion syndrome. *J Perinatol*. 1999;19:550-5.
 10. Hillman SC, Morris RK, Kilby MD. Co-twin prognosis after single fetal death: a systematic review and meta-analysis. *Obstet Gynecol*. 2011;118:928-40.
-11. ESHRE. [Guías y recomendaciones de buena práctica en reproducción asistida](https://www.eshre.eu/).
+11. Update on management and outcomes of monochorionic twin pregnancies. *Obstet Gynecol*. 2025;145(5):486-502.
+12. ESHRE. [Guías y recomendaciones de buena práctica en reproducción asistida](https://www.eshre.eu/).
 
 *Fuentes revisadas en diciembre de 2026.*

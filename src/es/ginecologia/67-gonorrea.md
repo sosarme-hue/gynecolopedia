@@ -11,7 +11,7 @@ rel: ginecologia/clamidia, ginecologia/enfermedad-inflamatoria-pelvica, atencion
 **En resumen**
 
 - **Qué es:** Una infección de transmisión sexual causada por la bacteria *Neisseria gonorrhoeae* (gonococo), que infecta el cuello del útero, la uretra, el recto, la garganta y, en el parto, los ojos del recién nacido. Se cura con antibióticos, pero sus **resistencias** son una preocupación mundial.
-- **Cuánto afecta:** La OMS estimó **82 millones de nuevas infecciones** en 2020 en personas de 15 a 49 años. En España se notificaron **37.257 casos en 2024** (76,6 por 100.000 habitantes), con mayor afectación en menores de 25 años (Centro Nacional de Epidemiología, 2025).
+- **Cuánto afecta:** La OMS estimó **82 millones de nuevas infecciones** en 2020 en personas de 15 a 49 años. En España se notificaron **37.467 casos en 2025**, prácticamente los mismos que en 2024, con mayor afectación en menores de 25 años (Centro Nacional de Epidemiología, 2026).
 - **Síntomas o cómo se detecta:** Al menos la mitad de las mujeres infectadas no tienen síntomas; otras notan flujo, escozor al orinar o sangrado entre reglas. Se diagnostica con una **prueba de amplificación de ácidos nucleicos (PCR)** en muestra vaginal, orina, recto o faringe, y con **cultivo** para estudiar las resistencias.
 - **Tratamiento y seguimiento:** Una **inyección única de ceftriaxona** es el tratamiento de elección en las guías actuales (OMS 2024, CDC, BASHH), con estudio y tratamiento de las parejas, abstinencia sexual hasta completar el tratamiento y, según la guía, **prueba de curación**.
 
@@ -26,8 +26,8 @@ Desde el cuello del útero, el gonococo puede **ascender** y causar una [enferme
 ## Cuánto afecta
 
 - **Mundo:** la OMS estimó **82 millones de nuevas infecciones** en 2020 en personas de 15 a 49 años y considera el gonococo resistente un **patógeno prioritario**.
-- **Europa:** el ECDC notificó **casi 97.000 casos** en la Unión Europea y el Espacio Económico Europeo en **2023**, alrededor de un 31 % más que en 2022, y más del triple que una década antes. El aumento afecta también a las mujeres jóvenes.
-- **España:** en **2024** se notificaron **37.257 infecciones gonocócicas** (76,6 por 100.000 habitantes), con mayor afectación de **menores de 25 años** y de hombres que tienen sexo con hombres, y una tendencia ascendente sostenida en la última década (Centro Nacional de Epidemiología, informe publicado en octubre de 2025).
+- **Europa:** el ECDC notificó **106.331 casos** en la Unión Europea y el Espacio Económico Europeo en **2024** (26,9 por 100.000 habitantes), la tasa más alta desde que coordina la vigilancia (2009). Entre 2023 y 2024 la tasa subió en los hombres y bajó alrededor de un 9 % en las mujeres.
+- **España:** en **2025** se notificaron **37.467 infecciones gonocócicas**, casi las mismas que en 2024, con mayor afectación de **menores de 25 años** y de hombres que tienen sexo con hombres; tras una década de ascenso, la cifra se ha estabilizado (Centro Nacional de Epidemiología, informe publicado en octubre de 2026).
 - **Reino Unido:** Inglaterra alcanzó en 2023 la cifra más alta desde que hay registros y diagnosticó **63.943 gonorreas en 2025**, algo menos que en 2024 (UKHSA, 2026). UKHSA ha documentado además un aumento de casos **resistentes a la ceftriaxona**, muchos adquiridos en viajes.
 
 ## Causas y factores de riesgo
@@ -98,14 +98,14 @@ Detalles en [tratamiento de infecciones ginecológicas](../../tratamientos/trata
 
 - **No tener relaciones sexuales** hasta 7 días después del tratamiento y hasta que la pareja lo haya completado.
 - **Parejas sexuales**: de los últimos **60 días** (CDC) o, en la guía británica, de las últimas 2 semanas si hay síntomas y de los últimos 3 meses si no los hay; deben hacerse pruebas y recibir tratamiento.
-- **Prueba de curación**: la guía británica la recomienda a todas las personas (con PCR a las 2 semanas o cultivo antes); los CDC, sobre todo en la infección **faríngea**, a los 7-14 días. Siempre si persisten los síntomas.
+- **Prueba de curación**: la guía británica de 2025 ya no la considera necesaria de forma rutinaria en la infección anogenital tratada con ceftriaxona si la cepa es sensible, pero la mantiene en otras situaciones; los CDC la indican sobre todo en la infección **faríngea**, a los 7-14 días. Siempre si persisten los síntomas o se usó una pauta alternativa.
 - **Nueva prueba a los 3 meses** por el riesgo de reinfección.
 
 ### Resistencias y nuevos fármacos
 
 La OMS vigila las resistencias mediante su programa mundial (EGASP y GASP) y el ECDC mediante Euro-GASP. Los casos resistentes a la ceftriaxona siguen siendo poco frecuentes en Europa, pero **están aumentando**, y algunos son **extremadamente resistentes**. Por eso es tan importante el **cultivo antes del tratamiento**, la **prueba de curación** y avisar a las parejas.
 
-Se investigan antibióticos orales nuevos: la **zoliflodacina** y la **gepotidacina** demostraron en ensayos de fase 3 una eficacia no inferior a la pauta estándar en la gonorrea urogenital no complicada, y la FDA de EE. UU. las autorizó para esta indicación a finales de 2025. Su situación en Europa debe consultarse en la EMA y la AEMPS.
+Se investigan antibióticos orales nuevos: la **zoliflodacina** y la **gepotidacina** demostraron en ensayos de fase 3 una eficacia no inferior a la pauta estándar en la gonorrea urogenital no complicada, y la FDA de EE. UU. las autorizó en diciembre de 2025, solo para la infección urogenital (no para la faríngea ni la rectal). Su situación en Europa debe consultarse en la EMA y la AEMPS.
 
 ## Embarazo, fertilidad y lactancia
 
@@ -148,13 +148,13 @@ Tratada correctamente, la gonorrea **se cura sin secuelas** en la mayoría de lo
 ## Fuentes
 
 1. World Health Organization. Updated recommendations for the treatment of *Neisseria gonorrhoeae*, *Chlamydia trachomatis* and *Treponema pallidum* (syphilis), and new recommendations on syphilis testing and partner services. Ginebra: OMS; 2024.
-2. Centro Nacional de Epidemiología (ISCIII). Vigilancia epidemiológica de las infecciones de transmisión sexual en España, 2024. Madrid: Instituto de Salud Carlos III; 2025.
+2. Centro Nacional de Epidemiología (ISCIII). [Vigilancia epidemiológica de las infecciones de transmisión sexual en España, 2025](https://cne.isciii.es/documents/d/cne/vigilancia_its_2025). Madrid: Instituto de Salud Carlos III; octubre de 2026.
 3. UK Health Security Agency. [Sexually transmitted infections and screening for chlamydia in England: 2025 report](https://www.gov.uk/government/statistics/sexually-transmitted-infections-stis-annual-data-tables/sexually-transmitted-infections-and-screening-for-chlamydia-in-england-2025-report). Londres: UKHSA; 2026.
-4. European Centre for Disease Prevention and Control. [Gonorrhoea: annual epidemiological report for 2023](https://www.ecdc.europa.eu/en/publications-data/gonorrhoea-annual-epidemiological-report-2023). Estocolmo: ECDC.
+4. European Centre for Disease Prevention and Control. [Gonorrhoea: annual epidemiological report for 2024](https://www.ecdc.europa.eu/en/publications-data/gonorrhoea-annual-epidemiological-report-2024). Estocolmo: ECDC; 2026.
 5. Ministerio de Sanidad. [Hoja de ruta para la prevención y el control de las ITS 2026-2030](https://www.sanidad.gob.es/areas/DCVIHT/ITS/docs/Hoja_de_Ruta_ITS_2026-2030_DCVIHT_vOK.pdf). Madrid; 2026.
 6. St Cyr S, et al. Update to CDC's treatment guidelines for gonococcal infection, 2020. *MMWR Morb Mortal Wkly Rep*. 2020;69:1911-6.
 7. Workowski KA, et al. Sexually transmitted infections treatment guidelines, 2021. *MMWR Recomm Rep*. 2021;70(4):1-187. [CDC: gonococcal infections](https://www.cdc.gov/std/treatment-guidelines/gonorrhea-adults.htm).
-8. Fifer H, et al. British Association for Sexual Health and HIV national guideline for the management of infection with *Neisseria gonorrhoeae* (2019). *Int J STD AIDS*. 2020;31:4-15.
+8. Fifer H, et al. British Association of Sexual Health and HIV UK national guideline for the management of infection with *Neisseria gonorrhoeae* (2025). *Int J STD AIDS*. 2025;36(11-12).
 9. Bachmann LH, et al. CDC clinical guidelines on the use of doxycycline postexposure prophylaxis for bacterial sexually transmitted infection prevention, United States, 2024. *MMWR Recomm Rep*. 2024;73(2):1-8.
 10. Organización Mundial de la Salud. [Gonorrea (infección por *Neisseria gonorrhoeae*): nota descriptiva](https://www.who.int/news-room/fact-sheets/detail/gonorrhoea-(neisseria-gonorrhoeae-infection)).
 11. US Preventive Services Task Force. Screening for chlamydia and gonorrhea: recommendation statement. *JAMA*. 2021;326(10):949-56.

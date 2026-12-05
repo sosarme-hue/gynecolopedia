@@ -149,4 +149,4 @@ Tras un embarazo con una anomalía congénita, el riesgo de repetición depende 
 8. Salomon LJ, Alfirevic Z, Berghella V, et al. ISUOG Practice Guidelines (updated): performance of the routine mid-trimester fetal ultrasound scan. *Ultrasound Obstet Gynecol*. 2022;59:840-856.
 9. Estudio Colaborativo Español de Malformaciones Congénitas (ECEMC). Informes periódicos y Boletín del ECEMC (consultado en 2026). Instituto de Salud Carlos III.
 10. España. Ley Orgánica 1/2023, de 28 de febrero, por la que se modifica la Ley Orgánica 2/2010, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo. *BOE*. 2023.
-11. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 27.ª ed. McGraw Hill; 2025.
+11. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 26.ª ed. McGraw Hill; 2022.

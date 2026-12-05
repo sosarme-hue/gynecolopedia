@@ -69,7 +69,7 @@ First-trimester discomforts (nausea, food aversions) are eased by small, frequen
 
 ### Folic acid
 
-This is the supplement with the strongest evidence. Because the neural tube closes around day 28 after conception, **starting when the pregnancy is confirmed is often too late** for that protection, although it is still worthwhile. That is why it is advised for any woman who could become pregnant and is not using effective contraception. The US Preventive Services Task Force reaffirmed this recommendation in 2023. Several countries fortify flour with folic acid; in 2024 the UK approved **mandatory fortification of non-wholemeal wheat flour**, due to be implemented by the end of 2026. Spain has no mandatory fortification.
+This is the supplement with the strongest evidence. Because the neural tube closes around day 28 after conception, **starting when the pregnancy is confirmed is often too late** for that protection, although it is still worthwhile. That is why it is advised for any woman who could become pregnant and is not using effective contraception. The US Preventive Services Task Force reaffirmed this recommendation in 2023. Several countries fortify flour with folic acid; in 2024 the UK approved **mandatory fortification of non-wholemeal wheat flour**, compulsory from December 2026 (Food Standards Agency). Spain has no mandatory fortification.
 
 ### Iodine
 

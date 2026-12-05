@@ -11,7 +11,7 @@ rel: ginecologia/enfermedad-inflamatoria-pelvica, ginecologia/gonorrea, atencion
 **En resumen**
 
 - **Qué es:** Una infección de transmisión sexual causada por la bacteria *Chlamydia trachomatis*, que infecta el cuello del útero, la uretra, el recto y, con menos frecuencia, la garganta y los ojos. Se cura con antibióticos.
-- **Cuánto afecta:** La OMS estimó **129 millones de nuevas infecciones** en 2020 en personas de 15 a 49 años. En España se notificaron **41.918 casos en 2024** (86,3 por 100.000 habitantes), la ITS de declaración obligatoria más frecuente, con predominio en menores de 25 años (Centro Nacional de Epidemiología, 2025).
+- **Cuánto afecta:** La OMS estimó **129 millones de nuevas infecciones** en 2020 en personas de 15 a 49 años. En España se notificaron **44.511 casos en 2025** (90,6 por 100.000 habitantes), la ITS de declaración obligatoria más frecuente, con predominio en menores de 25 años (Centro Nacional de Epidemiología, 2026).
 - **Síntomas o cómo se detecta:** Alrededor de **7 de cada 10 mujeres** infectadas no tienen síntomas. Cuando aparecen: flujo anormal, sangrado tras las relaciones o entre reglas, escozor al orinar o dolor pélvico. Se diagnostica con una **prueba de amplificación de ácidos nucleicos (PCR)** en una muestra vaginal, que puede tomarse una misma, o en orina.
 - **Tratamiento y seguimiento:** **Doxiciclina durante 7 días** (azitromicina u otras opciones en el embarazo), tratamiento de las parejas, abstinencia sexual hasta completar el tratamiento y **repetir la prueba a los 3 meses** por el alto riesgo de reinfección.
 
@@ -30,8 +30,8 @@ En la mujer, la bacteria infecta sobre todo el **cuello del útero** (la zona de
 ## Cuánto afecta
 
 - **Mundo:** la OMS estimó **129 millones de nuevas infecciones** en 2020 en personas de 15 a 49 años, la ITS bacteriana más frecuente.
-- **Europa:** es la ITS bacteriana más notificada en la Unión Europea, con **más de 200.000 casos al año** en los informes del ECDC, aunque las cifras dependen mucho de cuánto se analiza en cada país.
-- **España:** en **2024** se notificaron **41.918 infecciones por clamidia** (86,3 por 100.000 habitantes), alrededor de un 10 % más que en 2023, con mayor afectación en **menores de 25 años** y crecimiento sostenido desde que pasó a ser de declaración obligatoria en 2016 (Centro Nacional de Epidemiología, informe publicado en octubre de 2025). En conjunto, las ITS de declaración obligatoria sumaron 93.101 casos ese año.
+- **Europa:** es la ITS bacteriana más notificada en la Unión Europea, con **más de 213.000 casos en 2024** según el ECDC, aunque las cifras dependen mucho de cuánto se analiza en cada país.
+- **España:** en **2025** se notificaron **44.511 infecciones por clamidia** (90,6 por 100.000 habitantes), con mayor afectación en **menores de 25 años**. Sigue siendo la única de las grandes ITS bacterianas que continúa aumentando, aunque a un ritmo menor que en años anteriores (Centro Nacional de Epidemiología, informe publicado en octubre de 2026).
 - **Reino Unido:** en Inglaterra se diagnosticaron **151.163 infecciones por clamidia en 2025** (UKHSA, 2026); el programa nacional de cribado se centra desde 2021 en mujeres jóvenes.
 - Las cifras oficiales **infraestiman** la realidad: la mayoría de las infecciones no dan síntomas y no se diagnostican.
 
@@ -156,7 +156,7 @@ Tratada a tiempo, la clamidia **se cura sin secuelas** en la gran mayoría de lo
 ## Fuentes
 
 1. World Health Organization. Updated recommendations for the treatment of *Neisseria gonorrhoeae*, *Chlamydia trachomatis* and *Treponema pallidum* (syphilis), and new recommendations on syphilis testing and partner services. Ginebra: OMS; 2024.
-2. Centro Nacional de Epidemiología (ISCIII). Vigilancia epidemiológica de las infecciones de transmisión sexual en España, 2024. Madrid: Instituto de Salud Carlos III; 2025.
+2. Centro Nacional de Epidemiología (ISCIII). [Vigilancia epidemiológica de las infecciones de transmisión sexual en España, 2025](https://cne.isciii.es/documents/d/cne/vigilancia_its_2025). Madrid: Instituto de Salud Carlos III; octubre de 2026.
 3. UK Health Security Agency. [Sexually transmitted infections and screening for chlamydia in England: 2025 report](https://www.gov.uk/government/statistics/sexually-transmitted-infections-stis-annual-data-tables/sexually-transmitted-infections-and-screening-for-chlamydia-in-england-2025-report). Londres: UKHSA; 2026.
 4. Ministerio de Sanidad. [Hoja de ruta para la prevención y el control de las ITS 2026-2030](https://www.sanidad.gob.es/areas/DCVIHT/ITS/docs/Hoja_de_Ruta_ITS_2026-2030_DCVIHT_vOK.pdf). Madrid; 2026.
 5. Bachmann LH, et al. CDC clinical guidelines on the use of doxycycline postexposure prophylaxis for bacterial sexually transmitted infection prevention, United States, 2024. *MMWR Recomm Rep*. 2024;73(2):1-8.

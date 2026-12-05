@@ -39,7 +39,7 @@ Well-controlled gestational diabetes generally has **a good outlook**: most risk
 
 ## How common it is
 
-- **Worldwide:** according to the IDF *Diabetes Atlas* (2021 estimate, Wang and colleagues, 2022), the standardised prevalence of gestational diabetes by IADPSG criteria was **14.0%**, with large regional differences (highest in the Middle East and South-East Asia). The IDF estimates that around **one in six live births** is affected by some form of hyperglycaemia in pregnancy; the 11th edition of the *Atlas* (2025) confirms the upward trend.
+- **Worldwide:** according to the IDF *Diabetes Atlas* (2021 estimate, Wang and colleagues, 2022), the standardised prevalence of gestational diabetes by IADPSG criteria was **14.0%**, with large regional differences (highest in the Middle East and South-East Asia). The IDF estimates that around **one in six live births** is affected by some form of hyperglycaemia in pregnancy (10th edition of the *Atlas*, 2021); the 11th edition (2025) updates these estimates.
 - **Europe:** around **8%** by IADPSG criteria, according to the same estimate; it varies widely with the screening method.
 - **Spain and the UK:** with the two-step strategy of the Spanish Diabetes and Pregnancy Group (GEDE), hospital series put prevalence at **8-12%**. At Hospital Clínico San Carlos in Madrid, applying IADPSG criteria raised prevalence from **10.6% to 35.5%** (Duran and colleagues, *Diabetes Care*, 2014), with better perinatal outcomes and lower cost per case. In the UK, NICE estimates that gestational diabetes affects up to about 5% of pregnancies with its risk-based criteria.
 
@@ -104,7 +104,7 @@ Capillary glucose is measured fasting and after meals. Indicative targets (ADA a
 ## Birth
 
 - Gestational diabetes is **not in itself an indication for [caesarean birth](../cesarea/)**. A caesarean is considered if the estimated fetal weight is very high (for example, over 4,500 g, depending on the guideline) because of the risk of shoulder dystocia.
-- **Timing**: with good control on diet alone, spontaneous labour can be awaited until 40-41 weeks; with medicines, guidelines usually recommend birth between **39 and 40+6 weeks** (earlier if there are complications), through [induction of labour](../induccion-del-parto/) if labour has not started.
+- **Timing**: with good control on diet alone, spontaneous labour can be awaited, generally not beyond **40+6 weeks** (NICE, ACOG); with medicines, ACOG suggests birth between **39+0 and 39+6 weeks**, and earlier if control is poor or there are complications, through [induction of labour](../induccion-del-parto/) if labour has not started.
 - During labour maternal glucose is monitored, and after birth the **newborn's glucose** is checked, with skin-to-skin contact and early feeding encouraged.
 
 ## Breastfeeding and the postnatal period

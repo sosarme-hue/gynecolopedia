@@ -11,7 +11,7 @@ rel: obstetricia/infecciones-congenitas, obstetricia/primera-visita-prenatal, at
 **En resumen**
 
 - **Qué es:** Una infección causada por la bacteria *Treponema pallidum*, que se transmite sobre todo por contacto sexual y, durante el embarazo, de la madre al feto. Sin tratamiento avanza por **fases** (primaria, secundaria, latente y tardía) y puede dañar la piel, el sistema nervioso, los ojos, el corazón y los huesos.
-- **Cuánto afecta:** La OMS estimó **7,1 millones de nuevas infecciones** en 2020 en personas de 15 a 49 años, y su informe de 2024 señala un aumento a unos **8 millones en 2022**. En España la sífilis lleva dos décadas creciendo: en 2024, la sífilis (incluida la congénita) y el linfogranuloma venéreo sumaron cerca de **14.000 de las 93.101 ITS** de declaración obligatoria (Centro Nacional de Epidemiología, 2025).
+- **Cuánto afecta:** La OMS estimó **7,1 millones de nuevas infecciones** en 2020 en personas de 15 a 49 años, y su informe de 2024 señala un aumento a unos **8 millones en 2022**. En España se notificaron **11.879 casos de sífilis en 2025** (24,2 por 100.000 habitantes), tras dos décadas de aumento (Centro Nacional de Epidemiología, 2026).
 - **Síntomas o cómo se detecta:** Una **úlcera indolora** (chancro) en la zona de contacto, semanas después **erupción** en el tronco, palmas y plantas, o ningún síntoma. Se diagnostica con **análisis de sangre** que combinan pruebas treponémicas y no treponémicas, y con PCR de las lesiones.
 - **Tratamiento y seguimiento:** La **penicilina G benzatina** intramuscular sigue siendo el tratamiento de elección y el **único** recomendado en el embarazo. Se tratan las parejas y se controla la respuesta con análisis seriados durante 1-2 años.
 
@@ -28,9 +28,9 @@ Se transmite:
 ## Cuánto afecta
 
 - **Mundo:** la OMS estimó **7,1 millones de nuevas infecciones** en 2020 en personas de 15 a 49 años; su informe mundial de progreso de 2024 sitúa la cifra en torno a **8 millones en 2022**. La **sífilis congénita** causa cada año cientos de miles de muertes fetales, muertes neonatales y niños con secuelas, sobre todo en África y en países de ingresos bajos.
-- **Europa:** el ECDC notificó **más de 41.000 casos** confirmados en la Unión Europea y el Espacio Económico Europeo en **2023**, el doble que una década antes, con predominio en hombres que tienen sexo con hombres, pero con aumento también en mujeres jóvenes y, en algunos países, de la sífilis congénita.
-- **España:** la sífilis lleva aumentando desde principios de los años 2000. En **2024** se notificaron **93.101 ITS** de declaración obligatoria; descontando clamidia (41.918) y gonococo (37.257), la sífilis, la sífilis congénita y el linfogranuloma venéreo sumaron **cerca de 14.000** (Centro Nacional de Epidemiología, informe de octubre de 2025). La sífilis congénita es poco frecuente, pero sigue notificándose cada año.
-- **Reino Unido:** Inglaterra superó en 2023 los **9.500 diagnósticos** de sífilis, la cifra más alta desde finales de los años cuarenta (UKHSA).
+- **Europa:** el ECDC notificó **45.577 casos** en la Unión Europea y el Espacio Económico Europeo en **2024**, más del doble que en 2015, con predominio en hombres que tienen sexo con hombres, pero con aumento también en mujeres en edad reproductiva. Los casos de **sífilis congénita** pasaron de 78 en 2023 a **140 en 2024**, la cifra más alta desde 2009.
+- **España:** la sífilis lleva aumentando desde principios de los años 2000. En **2025** se notificaron **11.879 casos** (24,2 por 100.000 habitantes), algo menos que en 2024, lo que apunta a una estabilización en niveles altos (Centro Nacional de Epidemiología, informe de octubre de 2026). La sífilis congénita es poco frecuente, pero sigue notificándose cada año.
+- **Reino Unido:** Inglaterra superó en 2023 los **9.500 diagnósticos** de sífilis infecciosa, la cifra más alta desde finales de los años cuarenta; en 2025 bajaron a **8.262**, pero siguieron aumentando en mujeres heterosexuales (UKHSA, 2026).
 
 ## Causas y factores de riesgo
 
@@ -150,14 +150,15 @@ La **penicilina** convirtió la sífilis en curable en los años cuarenta. Tambi
 
 1. World Health Organization. Updated recommendations for the treatment of *Neisseria gonorrhoeae*, *Chlamydia trachomatis* and *Treponema pallidum* (syphilis), and new recommendations on syphilis testing and partner services. Ginebra: OMS; 2024.
 2. World Health Organization. Implementing the global health sector strategies on HIV, viral hepatitis and sexually transmitted infections, 2022-2030: report on progress and gaps 2024. Ginebra: OMS; 2024.
-3. Centro Nacional de Epidemiología (ISCIII). Vigilancia epidemiológica de las infecciones de transmisión sexual en España, 2024. Madrid: Instituto de Salud Carlos III; 2025.
+3. Centro Nacional de Epidemiología (ISCIII). [Vigilancia epidemiológica de las infecciones de transmisión sexual en España, 2025](https://cne.isciii.es/documents/d/cne/vigilancia_its_2025). Madrid: Instituto de Salud Carlos III; octubre de 2026.
 4. Ministerio de Sanidad. [Hoja de ruta para la prevención y el control de las ITS 2026-2030](https://www.sanidad.gob.es/areas/DCVIHT/ITS/docs/Hoja_de_Ruta_ITS_2026-2030_DCVIHT_vOK.pdf). Madrid; 2026.
-5. European Centre for Disease Prevention and Control. [Syphilis: annual epidemiological report](https://www.ecdc.europa.eu/en/publications-data/syphilis-annual-epidemiological-report-2024). Estocolmo: ECDC.
+5. European Centre for Disease Prevention and Control. [Congenital syphilis: annual epidemiological report for 2024](https://www.ecdc.europa.eu/en/publications-data/congenital-syphilis-annual-epidemiological-report-2024) y [Bacterial STIs reach record highs in Europe, as congenital syphilis cases nearly double](https://www.ecdc.europa.eu/en/news-events/bacterial-stis-reach-record-highs-europe-congenital-syphilis-cases-nearly-double). Estocolmo: ECDC; 2026.
 6. Workowski KA, et al. Sexually transmitted infections treatment guidelines, 2021. *MMWR Recomm Rep*. 2021;70(4):1-187. [CDC: syphilis](https://www.cdc.gov/std/treatment-guidelines/syphilis.htm).
 7. Janier M, et al. 2020 European guideline on the management of syphilis. *J Eur Acad Dermatol Venereol*. 2021;35:574-88.
 8. Bachmann LH, et al. CDC clinical guidelines on the use of doxycycline postexposure prophylaxis for bacterial sexually transmitted infection prevention, United States, 2024. *MMWR Recomm Rep*. 2024;73(2):1-8.
 9. American College of Obstetricians and Gynecologists. Screening for syphilis in pregnancy. Practice Advisory. ACOG; 2024.
 10. Organización Mundial de la Salud. [Sífilis: nota descriptiva](https://www.who.int/news-room/fact-sheets/detail/syphilis).
 11. Peeling RW, et al. Syphilis. *Nat Rev Dis Primers*. 2017;3:17073.
+12. UK Health Security Agency. [Sexually transmitted infections and screening for chlamydia in England: 2025 report](https://www.gov.uk/government/statistics/sexually-transmitted-infections-stis-annual-data-tables/sexually-transmitted-infections-and-screening-for-chlamydia-in-england-2025-report). Londres: UKHSA; 2026.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

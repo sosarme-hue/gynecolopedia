@@ -11,7 +11,7 @@ rel: pruebas/ecografia-morfologica-fetal, obstetricia/anomalias-congenitas, obst
 **In brief**
 
 - **What it is:** The second-trimester scan (usually between **18 and 22 weeks**; in Spain around **20**, in England between 18+0 and 20+6) that follows a protocol to check the baby's anatomy, growth, the placenta and the amniotic fluid. It is a **screening test for structural anomalies**, not a diagnosis of normality.
-- **How common it is / what it finds:** It identifies most major anomalies, with large differences between them: over 95% of anencephaly and around 90% of open spina bifida, but about half of serious heart defects in population programmes (NHS Fetal Anomaly Screening Programme, FASP).
+- **How common it is / what it finds:** It identifies most major anomalies, with large differences between them: over 95% of anencephaly and around 90% of open spina bifida, but considerably fewer serious heart defects, which remain the greatest challenge (NHS Fetal Anomaly Screening Programme, FASP).
 - **Symptoms or how it is found:** Done through the abdomen, it lasts about 30-45 minutes and has no known risks to the baby.
 - **Treatment and follow-up:** If something is found, the woman is referred to a fetal medicine unit to confirm it and consider genetic tests, fetal echocardiography, [fetal MRI](../../pruebas/resonancia-magnetica-pelvica-y-fetal/) and a follow-up plan.
 
@@ -62,7 +62,7 @@ If the woman wishes, the **fetal sex** may be identified, although this is not a
 
 ## What it detects: sensitivity and limitations
 
-The NHS Fetal Anomaly Screening Programme in England (FASP) publishes the expected detection rate for 11 conditions looked for at the 18+0 to 20+6 week scan:
+The NHS Fetal Anomaly Screening Programme in England (FASP) set minimum expected detection rates in 2010 for the 11 conditions looked for at the 18+0 to 20+6 week scan:
 
 | Condition | Expected detection (NHS FASP) |
 |---|---|
@@ -78,7 +78,7 @@ The NHS Fetal Anomaly Screening Programme in England (FASP) publishes the expect
 | Edwards' syndrome (trisomy 18) | 95% |
 | Patau's syndrome (trisomy 13) | 95% |
 
-Real-world detection depends heavily on **sonographer training**, available time, equipment and the type of anomaly. Detection of **heart defects** has improved with the addition of outflow tract and three-vessel and trachea views, but remains the main challenge.
+Real-world detection depends heavily on **sonographer training**, available time, equipment and the type of anomaly. Detection of **heart defects** has improved with the addition of outflow tract and three-vessel and trachea views, but remains the main challenge. A national English cohort study (*BJOG*, 2023) found that real-world detection now exceeds those expectations for most conditions (for example, about 96% of anencephaly and over 90% of hypoplastic left heart syndrome, though only around 70-75% of atrioventricular septal defect or tetralogy of Fallot).
 
 Some anomalies **cannot be seen** or appear later: most genetic conditions without structural anomalies, many learning disabilities, autism, some small heart defects (ventricular septal defects), oesophageal atresia, microcephaly or disorders of cortical brain development, which may only become apparent in the third trimester.
 
@@ -137,5 +137,8 @@ More on the types and causes in [congenital anomalies](../anomalias-congenitas/)
 5. Petrovski S, Aggarwal V, Giordano JL, et al. Whole-exome sequencing in the evaluation of fetal structural anomalies: a prospective cohort study. *Lancet*. 2019;393:758-767.
 6. Society for Maternal-Fetal Medicine. Consult Series #57: Evaluation and management of isolated soft ultrasound markers for aneuploidy in the second trimester. *Am J Obstet Gynecol*. 2021;225:B2-B15.
 7. National Institute for Health and Care Excellence. Antenatal care. NICE guideline NG201 (current version accessed 2026). https://www.nice.org.uk/guidance/ng201
-8. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 27th ed. McGraw Hill; 2025.
-9. EUROCAT (European Platform on Rare Disease Registration). Prenatal detection rates and prevalence tables (accessed 2026). https://eu-rd-platform.jrc.ec.europa.eu/eurocat
+8. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 26th ed. McGraw Hill; 2022.
+9. Detection rates of a national fetal anomaly screening programme: a national cohort study. *BJOG*. 2023.
+10. UK Health Security Agency / NHS England. Fetal anomaly screening standards valid for data collected from 1 April 2026. 2026. https://www.gov.uk/government/publications/fetal-anomaly-screening-programme-standards
+11. NHS England. Fetal anomaly screening: 20-week scan (information for pregnant women, updated 2026). https://www.gov.uk/government/publications/fetal-anomaly-screening-20-week-scan
+12. EUROCAT (European Platform on Rare Disease Registration). Prenatal detection rates and prevalence tables (accessed 2026). https://eu-rd-platform.jrc.ec.europa.eu/eurocat

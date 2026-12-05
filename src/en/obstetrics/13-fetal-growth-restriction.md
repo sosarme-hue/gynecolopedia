@@ -37,7 +37,7 @@ The most widely used definition comes from an **international Delphi consensus**
 ## How common it is
 
 - By statistical definition, about **10%** of fetuses fall below the 10th centile and **3%** below the 3rd. The proportion with true restriction depends on the chart used (population-based, customised, or international standards such as INTERGROWTH-21st or WHO).
-- **Worldwide**, *The Lancet* series on small vulnerable newborns (Lawn and colleagues, 2023) estimated that around **one in four births** in 2020 was small for gestational age, with the heaviest burden in South Asia and sub-Saharan Africa.
+- **Worldwide**, *The Lancet* series on small vulnerable newborns (Lawn and colleagues, 2023) estimated that about **23 million live births** in 2020 (roughly **one in six**) were small for gestational age, and that one in four babies was born "small and vulnerable" when preterm births are added, with the heaviest burden in South Asia and sub-Saharan Africa.
 - In high-income countries, undetected FGR accounts for a substantial share of **antepartum stillbirths**: in the UK, the stillbirth risk of an unrecognised small fetus is several times higher than when it is detected before birth, the idea behind NHS England's *Saving Babies' Lives* care bundle (version 3, 2023) and the 2024 RCOG guideline.
 - In **Spain**, the INE (National Statistics Institute) records more than 300,000 births a year; there is no national FGR registry, and figures come from hospital series. In the **UK**, the ONS publishes birthweight data for England and Wales, and MBRRACE-UK audits stillbirths.
 
@@ -153,8 +153,8 @@ The outlook depends mainly on **gestational age at birth**, weight and cause. Mo
 
 ## Sources
 
-1. Morris RK, Johnstone E, Lees C, Morton V, Smith G; Royal College of Obstetricians and Gynaecologists. Investigation and care of a small-for-gestational-age fetus and a growth restricted fetus (Green-top Guideline No. 31). *BJOG*. 2024.
-2. Khalil A, et al. ISUOG Practice Guidelines (updated): performance of third-trimester obstetric ultrasound scan. *Ultrasound Obstet Gynecol*. 2024.
+1. Morris RK, Johnstone E, Lees C, Morton V, Smith G; Royal College of Obstetricians and Gynaecologists. Investigation and care of a small-for-gestational-age fetus and a growth restricted fetus (Green-top Guideline No. 31). *BJOG*. 2024. doi:10.1111/1471-0528.17814.
+2. Khalil A, Sotiriadis A, et al. ISUOG Practice Guidelines: performance of third-trimester obstetric ultrasound scan. *Ultrasound Obstet Gynecol*. 2024;63:131-147.
 3. Lees CC, et al. ISUOG Practice Guidelines: diagnosis and management of small-for-gestational-age fetus and fetal growth restriction. *Ultrasound Obstet Gynecol*. 2020;56:298-312.
 4. Melamed N, et al. FIGO (International Federation of Gynecology and Obstetrics) initiative on fetal growth: best practice advice for screening, diagnosis, and management of fetal growth restriction. *Int J Gynaecol Obstet*. 2021;152 Suppl 1:3-57.
 5. American College of Obstetricians and Gynecologists. Practice Bulletin No. 227: Fetal growth restriction. *Obstet Gynecol*. 2021;137:e16-e28.
@@ -162,7 +162,7 @@ The outlook depends mainly on **gestational age at birth**, weight and cause. Mo
 7. Figueras F, Gratacós E. Update on the diagnosis and classification of fetal growth restriction and proposal of a stage-based management protocol. *Fetal Diagn Ther*. 2014;36:86-98.
 8. Lees CC, et al. 2 year neurodevelopmental and intermediate perinatal outcomes in infants with very preterm fetal growth restriction (TRUFFLE). *Lancet*. 2015;385:2162-72.
 9. Rolnik DL, et al. Aspirin versus placebo in pregnancies at high risk for preterm preeclampsia. *N Engl J Med*. 2017;377:613-22.
-10. Lawn JE, et al. Small babies, big risks: global estimates of prevalence and mortality for vulnerable newborns. *Lancet*. 2023;401:1707-19.
+10. Lawn JE, et al. Small babies, big risks: global estimates of prevalence and mortality for vulnerable newborns to accelerate change and improve counting. *Lancet*. 2023;401:1707-19.
 11. NHS England. [Saving Babies' Lives Care Bundle, version 3](https://www.england.nhs.uk/). 2023.
 12. Instituto Nacional de Estadística. [Natural Population Movement: births](https://www.ine.es/).
 

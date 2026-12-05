@@ -11,7 +11,7 @@ rel: obstetricia/seguimiento-por-trimestres, pruebas/ecografia-obstetrica-del-pr
 **In brief**
 
 - **What it is:** The first pregnancy check-up (the "booking appointment" in the UK), in which the medical history is taken, gestational age is calculated, baseline blood tests are requested, first-trimester screening is arranged and risk is assessed to plan care.
-- **How common it is:** It is for every pregnant woman. The WHO recommends the first contact **before 12 weeks** and a minimum of **eight contacts** over the whole pregnancy; NICE advises that the booking appointment should ideally take place by 10 weeks. About 320,000 babies are born each year in Spain (INE, 2023-2024) and around 590,000 in England and Wales (ONS, 2023).
+- **How common it is:** It is for every pregnant woman. The WHO recommends the first contact **before 12 weeks** and a minimum of **eight contacts** over the whole pregnancy; NICE advises that the booking appointment should ideally take place by 10 weeks. In Spain 318,005 babies were born in 2024 (INE, 2025) and around 590,000 in England and Wales (ONS, 2023).
 - **Symptoms or how it is found:** It starts with a positive pregnancy test. There is no need to wait for symptoms or a scan before contacting your health centre or midwife.
 - **Treatment and follow-up:** Folic acid (and iodine in Spain) if not already started, medication review, recommended vaccines, advice on diet and lifestyle, and a schedule of visits, scans and tests tailored to the risk of each pregnancy.
 
@@ -148,7 +148,7 @@ Light painless bleeding is common in the first trimester and does not always mea
 4. National Institute for Health and Care Excellence. *Maternal and child nutrition: nutrition and weight management in pregnancy, and nutrition in children up to 5 years (NG247)*. London: NICE; 2025.
 5. Spanish Ministry of Health. Calendario común de vacunación a lo largo de toda la vida. Calendario recomendado año 2026. Madrid: Interterritorial Council of the National Health System; 2026.
 6. Spanish Ministry of Health, Social Services and Equality. *Guía de práctica clínica de atención en el embarazo y puerperio*. Madrid; 2014.
-7. Sociedad Española de Ginecología y Obstetricia. Control prenatal del embarazo normal. *Prog Obstet Ginecol*. 2018;61(5):510-27.
+7. Sociedad Española de Ginecología y Obstetricia. Control prenatal del embarazo normal. *Prog Obstet Ginecol*. 2018.
 8. Rolnik DL, et al. Aspirin versus placebo in pregnancies at high risk for preterm preeclampsia (ASPRE). *N Engl J Med*. 2017;377(7):613-22.
 9. Schillie S, et al. CDC recommendations for hepatitis C screening among adults — United States, 2020. *MMWR Recomm Rep*. 2020;69(2):1-17.
 10. Instituto Nacional de Estadística (INE). [Vital statistics: births](https://www.ine.es/). Accessed December 2026.

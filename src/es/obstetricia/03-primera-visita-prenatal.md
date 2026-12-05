@@ -11,7 +11,7 @@ rel: obstetricia/seguimiento-por-trimestres, pruebas/ecografia-obstetrica-del-pr
 **En resumen**
 
 - **Qué es:** La primera consulta de control del embarazo, en la que se recoge la historia clínica, se calcula la edad gestacional, se piden las analíticas básicas, se organizan los cribados del primer trimestre y se valora el riesgo para planificar el seguimiento.
-- **Cuánto afecta:** Es para todas las embarazadas. La OMS recomienda el primer contacto **antes de la semana 12** y un mínimo de **ocho contactos** en todo el embarazo; el NICE británico aconseja que la primera cita se haga, idealmente, antes de la semana 10. En España nacen en torno a 320.000 bebés al año (INE, 2023-2024).
+- **Cuánto afecta:** Es para todas las embarazadas. La OMS recomienda el primer contacto **antes de la semana 12** y un mínimo de **ocho contactos** en todo el embarazo; el NICE británico aconseja que la primera cita se haga, idealmente, antes de la semana 10. En España nacieron 318.005 bebés en 2024 (INE, 2025).
 - **Síntomas o cómo se detecta:** Empieza con una prueba de embarazo positiva. No hace falta esperar a tener síntomas ni a una ecografía para pedir cita en el centro de salud.
 - **Tratamiento y seguimiento:** Ácido fólico y yodo si no se tomaban, revisión de la medicación, vacunas recomendadas, información sobre alimentación y hábitos, y un calendario de visitas, ecografías y analíticas adaptado al riesgo de cada embarazo.
 
@@ -147,7 +147,7 @@ Un sangrado escaso sin dolor es frecuente en el primer trimestre y no siempre si
 4. National Institute for Health and Care Excellence. *Maternal and child nutrition: nutrition and weight management in pregnancy, and nutrition in children up to 5 years (NG247)*. Londres: NICE; 2025.
 5. Ministerio de Sanidad. Calendario común de vacunación a lo largo de toda la vida. Calendario recomendado año 2026. Madrid: Consejo Interterritorial del SNS; 2026.
 6. Ministerio de Sanidad, Servicios Sociales e Igualdad. *Guía de práctica clínica de atención en el embarazo y puerperio*. Madrid; 2014.
-7. Sociedad Española de Ginecología y Obstetricia. Control prenatal del embarazo normal. *Prog Obstet Ginecol*. 2018;61(5):510-27.
+7. Sociedad Española de Ginecología y Obstetricia. Control prenatal del embarazo normal. *Prog Obstet Ginecol*. 2018.
 8. Rolnik DL, et al. Aspirin versus placebo in pregnancies at high risk for preterm preeclampsia (ASPRE). *N Engl J Med*. 2017;377(7):613-22.
 9. Schillie S, et al. CDC recommendations for hepatitis C screening among adults — United States, 2020. *MMWR Recomm Rep*. 2020;69(2):1-17.
 10. Instituto Nacional de Estadística (INE). [Movimiento natural de la población: nacimientos](https://www.ine.es/). Consultado en diciembre de 2026.

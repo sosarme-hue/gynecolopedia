@@ -25,7 +25,7 @@ This article focuses on gynaecological and sexual health. Hormone therapy itself
 
 ## How common it is
 
-- **UK:** in the **2021 census** for England and Wales (published by the Office for National Statistics in 2023), **0.5%** of people aged 16 and over reported a gender identity different from their sex registered at birth; of these, about 48,000 identified as trans men, another 48,000 as trans women and about 30,000 as non-binary.
+- **UK:** in the **2021 census** for England and Wales (published by the Office for National Statistics in 2023), **0.5%** of people aged 16 and over reported a gender identity different from their sex registered at birth; of these, about 48,000 identified as trans men, another 48,000 as trans women and about 30,000 as non-binary. The ONS itself has since flagged possible problems with how this question was understood, so these figures should be treated as approximate.
 - **Spain:** there are no official statistics on the trans population. Since **Law 4/2023**, people can change their registered sex without medical reports, and administrative records will gradually provide data.
 - **Inequalities:** European surveys, such as the EU Agency for Fundamental Rights (FRA) LGBTIQ survey published in 2024, show that many trans people have avoided health services for fear of discrimination and that they **take part in screening less** than the general population.
 

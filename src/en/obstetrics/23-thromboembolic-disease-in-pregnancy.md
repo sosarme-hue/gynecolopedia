@@ -11,7 +11,7 @@ rel: salud-reproductiva/anticoncepcion-y-riesgo-de-trombosis, obstetricia/cesare
 **In brief**
 
 - **What it is:** A clot forming in a deep vein, nearly always in the leg or pelvis (**deep vein thrombosis**, DVT), which can break off and reach the lung (**pulmonary embolism**, PE). Together they make up **venous thromboembolism** (VTE).
-- **How common it is:** It occurs in **1-2 in every 1,000 pregnancies**, a risk 4-5 times higher than outside pregnancy, and peaks in the weeks after birth. In the UK and Ireland, thrombosis remains one of the leading **direct** causes of maternal death (MBRRACE-UK, 2024).
+- **How common it is:** It occurs in **1-2 in every 1,000 pregnancies**, a risk 4-5 times higher than outside pregnancy, and peaks in the weeks after birth. In the UK and Ireland, thrombosis remains the leading cause of maternal death during pregnancy and up to six weeks afterwards (MBRRACE-UK, 2025).
 - **Symptoms or how it is found:** **Pain and swelling of one leg**, nearly always the left; or **sudden breathlessness**, chest pain on breathing, coughing up blood or collapse. It is confirmed with a **venous ultrasound** and, if embolism is suspected, with **CT pulmonary angiography** or a **lung scan**, both safe in pregnancy.
 - **Treatment and follow-up:** **Low-molecular-weight heparin** for the rest of pregnancy and at least six weeks after birth (with a minimum of three months in total). Prevention relies on assessing each woman's risk early in pregnancy, on any admission and after birth.
 
@@ -32,7 +32,7 @@ These changes start in the first trimester and take **up to 12 weeks** to disapp
 ## How common it is
 
 - **Frequency**: about **1-2 cases per 1,000 pregnancies**. The risk is **4-5 times higher** than in non-pregnant women of the same age and is split between pregnancy (more DVT) and the postnatal period (more PE). Per day, the highest-risk period is the **first six weeks after birth**.
-- **Mortality**: in the 2024 MBRRACE-UK report (deaths in 2020-2022 in the UK and Ireland), **thrombosis and thromboembolism** were the leading **direct** cause of maternal death, as in previous editions. See [maternal mortality](../mortalidad-materna/).
+- **Mortality**: in the 2025 MBRRACE-UK report (deaths in 2021-2023 in the UK and Ireland), **thrombosis and thromboembolism** remained the leading cause of maternal death during pregnancy or up to six weeks afterwards, ahead of heart disease and COVID-19, as in the 2024 report. The UK maternal death rate was about 12.8 per 100,000 women giving birth. See [maternal mortality](../mortalidad-materna/).
 - **Spain**: maternal mortality is among the lowest in the world, but VTE is among its main direct causes in published series; there is no specific national registry.
 
 ## Causes and risk factors
@@ -116,7 +116,7 @@ The RCOG recommends **assessing each woman's risk** early in pregnancy, on any a
 - **Intermediate risk** (several factors): antenatal preventive heparin from the third trimester or from the first, depending on the score, and for at least **10 days** after birth; longer if risk factors persist.
 - **Low risk**: early mobilisation, good hydration and avoiding immobility.
 
-The **Highlow** trial (Bistervels and colleagues, *Lancet*, 2022), in 1,110 pregnant women with previous VTE, compared a fixed low preventive dose with a weight-adjusted intermediate dose: the rate of new VTE was low in both groups (2% and 3%) and the higher dose was not superior. It supports the standard preventive dose in these women.
+The **Highlow** trial (Bistervels and colleagues, *Lancet*, 2022), in 1,110 pregnant women with previous VTE, compared a fixed low preventive dose with a weight-adjusted intermediate dose: the rate of new symptomatic VTE up to six weeks after birth was low in both groups (3% with the fixed dose and 2% with the intermediate dose, not a significant difference) and major bleeding was similar. It supports the standard preventive dose in these women.
 
 Other measures:
 
@@ -160,5 +160,6 @@ With timely diagnosis and treatment, the great majority of women recover well. I
 8. Righini M, Robert-Ebadi H, Elias A, et al. Diagnosis of pulmonary embolism during pregnancy: a multicenter prospective management outcome study. *Ann Intern Med*. 2018;169:766-73.
 9. Bistervels IM, Buchmüller A, Wiegers HMG, et al. Intermediate-dose versus low-dose low-molecular-weight heparin in pregnant and post-partum women with a history of venous thromboembolism (Highlow study): an open-label, multicentre, randomised, controlled trial. *Lancet*. 2022;400:1777-87.
 10. Konstantinides SV, Meyer G, Becattini C, et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. *Eur Heart J*. 2020;41:543-603.
+11. MBRRACE-UK. Saving Lives, Improving Mothers' Care: UK and Ireland Confidential Enquiries into Maternal Deaths and Morbidity 2021-23. Oxford: National Perinatal Epidemiology Unit, University of Oxford; 2025.
 
 *Sources reviewed and updated in December 2026.*

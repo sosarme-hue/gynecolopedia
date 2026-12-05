@@ -168,7 +168,7 @@ El hirsutismo es **crónico**: el tratamiento lo controla, pero suele volver al 
 2. Teede HJ, et al. Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome. *Hum Reprod*. 2023;38(9):1655-79.
 3. Stener-Victorin E, et al. Polycystic ovary syndrome. *Nat Rev Dis Primers*. 2024;10:27. [doi:10.1038/s41572-024-00511-3](https://doi.org/10.1038/s41572-024-00511-3).
 4. Auchus RJ, et al. Phase 3 trial of crinecerfont in adult congenital adrenal hyperplasia (CAHtalyst). *N Engl J Med*. 2024;391:504-14.
-5. Teede HJ, et al. Polyendocrine metabolic ovarian syndrome, the new name for polycystic ovary syndrome: a multistep global consensus process. *Lancet*. 2026 (publicado en línea el 12 de mayo de 2026). [doi:10.1016/S0140-6736(26)00717-8](https://doi.org/10.1016/S0140-6736(26)00717-8).
+5. Teede HJ, et al. Polyendocrine metabolic ovarian syndrome, the new name for polycystic ovary syndrome: a multistep global consensus process. *Lancet*. 2026;407(10545):2329-39 (publicado en línea el 12 de mayo de 2026). [doi:10.1016/S0140-6736(26)00717-8](https://doi.org/10.1016/S0140-6736(26)00717-8).
 6. Escobar-Morreale HF, et al. Epidemiology, diagnosis and management of hirsutism: a consensus statement by the Androgen Excess and Polycystic Ovary Syndrome Society. *Hum Reprod Update*. 2012;18(2):146-70.
 7. Asunción M, et al. A prospective study of the prevalence of the polycystic ovary syndrome in unselected Caucasian women from Spain. *J Clin Endocrinol Metab*. 2000;85:2434-8.
 8. European Medicines Agency. Restrictions in use of cyproterone due to meningioma risk. EMA/PRAC; 2020.

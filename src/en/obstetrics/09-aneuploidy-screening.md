@@ -11,7 +11,7 @@ rel: obstetricia/adn-fetal-libre-circulante, pruebas/ecografia-obstetrica-del-pr
 **In brief**
 
 - **What it is:** A set of voluntary tests that **estimate the chance** that the baby has an abnormal number of chromosomes (aneuploidy), mainly trisomy 21 (Down's syndrome), 18 (Edwards') and 13 (Patau's). It **does not diagnose**: it sorts pregnancies into higher or lower chance.
-- **How common it is:** Trisomy 21 is the most common aneuploidy compatible with life; its likelihood rises with maternal age, from around 1 in 1,500 pregnancies at 20 to about 1 in 100 at 40 (classic Fetal Medicine Foundation estimates, reproduced in Williams Obstetrics, 27th ed.).
+- **How common it is:** Trisomy 21 is the most common aneuploidy compatible with life; its likelihood rises with maternal age, from around 1 in 1,500 pregnancies at 20 to about 1 in 100 at 40 (classic Fetal Medicine Foundation estimates, reproduced in Williams Obstetrics, 26th ed.).
 - **Symptoms or how it is found:** In Spain every pregnant woman is offered the **first-trimester combined test** (age, nuchal translucency and two blood hormones); if the chance is high or intermediate, **cell-free DNA** testing or an invasive test is offered. In England the NHS uses a similar pathway.
 - **Treatment and follow-up:** Only a **diagnostic test** ([chorionic villus sampling](../../pruebas/biopsia-corial/) or [amniocentesis](../../pruebas/amniocentesis/)) confirms or rules out aneuploidy. Every step is optional and decided with information and without pressure.
 
@@ -36,7 +36,7 @@ Two concepts need to be kept apart from the start:
 ## How common it is
 
 - **World and Europe:** trisomy 21 occurs in roughly 1 in 700-1,000 conceptions that reach the second trimester. In Europe, **EUROCAT** registries show that total prevalence (live births, fetal deaths and terminations) has risen over recent decades as motherhood is delayed, while live-birth prevalence has fallen in countries with widespread screening and access to termination of pregnancy (de Graaf and colleagues, *European Journal of Human Genetics*, 2021).
-- **Spain and the UK:** the mean age of mothers at first birth in Spain is over 31 (INE), one of the highest in Europe, which raises the background chance. Trisomies 18 and 13 are much rarer (around 1 in 5,000 and 1 in 10,000 births respectively) and many of these pregnancies end in miscarriage.
+- **Spain and the UK:** the mean maternal age at childbirth in Spain was **32.6 years in 2024** (INE, Vital Statistics), one of the highest in Europe, which raises the background chance. Trisomies 18 and 13 are much rarer (around 1 in 5,000 and 1 in 10,000 births respectively) and many of these pregnancies end in miscarriage.
 - **Chance by maternal age** (approximate, trisomy 21 at birth):
 
 | Maternal age | Approximate chance |
@@ -82,8 +82,8 @@ There are three ways of using it:
 
 | Model | How it works | Where it is used |
 |---|---|---|
-| **Contingent** | Combined test for everyone; cfDNA only if the chance is high or intermediate | Most Spanish regions; NHS programme in England since 2021 (cut-off 1 in 150) |
-| **First-line (universal)** | cfDNA for everyone who wants it, alongside the 11-14-week scan | Netherlands, Belgium; recommended by the American College of Medical Genetics and Genomics (2023) |
+| **Contingent** | Combined test for everyone; cfDNA only if the chance is high or intermediate | Spanish National Health System programme (Order SND/606/2024, which limits cfDNA to trisomies 21, 18 and 13 as a second-line test); NHS programme in England since 2021 (cut-off 1 in 150) |
+| **First-line (universal)** | cfDNA for everyone who wants it, alongside the 11-14-week scan | Netherlands, Belgium; recommended by the American College of Medical Genetics and Genomics (2023) and by the Society for Maternal-Fetal Medicine (2025), which advises offering it to all pregnant women |
 | **Straight to diagnosis** | Invasive test without intermediate steps | Very high chance, nuchal translucency ≥ 3.5 mm or structural anomalies |
 
 Even when cfDNA is the first test, **the 11-14-week scan remains essential**: it dates the pregnancy, identifies twins and detects major anomalies that no blood test can see.
@@ -152,7 +152,9 @@ For the context of these appointments, see the [first antenatal visit](../primer
 6. Royal College of Obstetricians and Gynaecologists. Amniocentesis and Chorionic Villus Sampling. Green-top Guideline No. 8. 2021.
 7. NHS England. Screening for Down's syndrome, Edwards' syndrome and Patau's syndrome: NHS fetal anomaly screening programme handbook (online version accessed 2026). https://www.gov.uk/government/publications/fetal-anomaly-screening-programme-handbook
 8. de Graaf G, Buckley F, Skotko BG. Estimation of the number of people with Down syndrome in Europe. *Eur J Hum Genet*. 2021;29:402-410.
-9. Instituto Nacional de Estadística (INE). Birth and fertility indicators: mean age at maternity (accessed 2026). https://www.ine.es
-10. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 27th ed. McGraw Hill; 2025 (chapters on prenatal diagnosis and genetics).
+9. Instituto Nacional de Estadística (INE). Vital Statistics (Movimiento Natural de la Población), 2024 (press release, 2025). https://www.ine.es
+10. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 26th ed. McGraw Hill; 2022 (chapters on prenatal diagnosis and genetics).
 11. ISUOG. Practice Guidelines (updated): performance of 11-14-week ultrasound scan. *Ultrasound Obstet Gynecol*. 2023;61:127-143.
-12. EUROCAT (European Platform on Rare Disease Registration). Prevalence charts and tables (accessed 2026). https://eu-rd-platform.jrc.ec.europa.eu/eurocat
+12. Spain. Order SND/606/2024, of 13 June, amending the annexes of Royal Decree 1030/2006 (common services portfolio of the National Health System), including the prenatal chromosomal anomaly screening programme. *BOE*, 18 June 2024.
+13. Society for Maternal-Fetal Medicine. Consult Series #74: Cell-free DNA screening for aneuploidies: updated guidance. *Am J Obstet Gynecol*. 2025.
+14. EUROCAT (European Platform on Rare Disease Registration). Prevalence charts and tables (accessed 2026). https://eu-rd-platform.jrc.ec.europa.eu/eurocat

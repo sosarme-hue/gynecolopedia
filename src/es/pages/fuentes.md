@@ -41,6 +41,6 @@ Estas son las fuentes en las que se apoya Gynecolopedia. Varias están solo en i
 
 ## Manuales
 
-- *Williams Obstetrics*, 27.ª edición.
+- *Williams Obstetrics* (edición vigente).
 - *Berek & Novak's Gynecology*.
 - *Speroff's Clinical Gynecologic Endocrinology and Infertility*.

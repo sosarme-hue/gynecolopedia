@@ -13,7 +13,7 @@ rel: obstetricia/consulta-preconcepcional, obstetricia/seguimiento-por-trimestre
 - **Qué es:** La administración de vacunas inactivadas durante la gestación para proteger a la embarazada de infecciones que en ella son más graves (gripe, COVID-19) y para transmitir anticuerpos al feto a través de la placenta, de modo que el bebé nazca protegido en sus primeros meses, cuando aún no puede vacunarse o no ha completado sus dosis (tos ferina, virus respiratorio sincitial).
 - **Cuánto afecta:** La vacuna de la tos ferina (dTpa) en el embarazo evita alrededor del **90 %** de los casos de tos ferina en lactantes menores de 3 meses (programa británico, *Lancet*, 2014). La vacuna materna frente al VRS redujo un **82 %** la enfermedad respiratoria grave del bebé en sus primeros 90 días (ensayo MATISSE, *NEJM*, 2023).
 - **Cómo se valora:** En la [primera visita prenatal](../primera-visita-prenatal/) se revisa el historial de vacunas y la inmunidad frente a rubéola, varicela y hepatitis B, y se planifican las vacunas según la semana y la temporada.
-- **Recomendaciones y seguimiento:** En España se recomiendan **dTpa en cada embarazo** (a partir de la semana 27, preferentemente en la 27-28), **gripe** en temporada en cualquier trimestre y **COVID-19** según la campaña vigente; la protección frente al VRS se organiza con la vacuna materna o con el anticuerpo nirsevimab para el bebé. Las **vacunas vivas** (triple vírica, varicela) no se ponen en el embarazo.
+- **Recomendaciones y seguimiento:** En España se recomiendan **dTpa en cada embarazo** (a partir de la semana 27, preferentemente en la 27-28), **gripe** en temporada en cualquier trimestre y **COVID-19** según la campaña vigente; frente al VRS, los programas públicos españoles protegen al bebé con el anticuerpo nirsevimab, y la vacuna materna está disponible con receta. Las **vacunas vivas** (triple vírica, varicela) no se ponen en el embarazo.
 
 ## Qué es y cómo funciona
 
@@ -35,7 +35,7 @@ La lactancia añade anticuerpos IgA en la leche, que completan la protección (v
 
 ### Tos ferina
 
-La tos ferina (*Bordetella pertussis*) es leve en adultos, pero en los **lactantes menores de 3 meses** causa crisis de tos con apneas, neumonía, encefalopatía y muertes. Tras el repunte británico de 2012, el Reino Unido introdujo la vacunación de embarazadas y un estudio publicado en *The Lancet* en 2014 (Amirthalingam y colaboradores) estimó una **efectividad del 91 %** para prevenir la enfermedad en el lactante. España la incorporó en 2015-2016. En **2023-2024** el Centro Europeo para la Prevención y el Control de Enfermedades (ECDC) alertó de un aumento importante de casos en la Unión Europea, también en España, con muertes de lactantes no vacunados, y el Reino Unido vivió un repunte similar en 2024. La vacunación en cada embarazo sigue siendo la mejor protección del recién nacido. Se repite en cada gestación porque los anticuerpos disminuyen rápido.
+La tos ferina (*Bordetella pertussis*) es leve en adultos, pero en los **lactantes menores de 3 meses** causa crisis de tos con apneas, neumonía, encefalopatía y muertes. Tras el repunte británico de 2012, el Reino Unido introdujo la vacunación de embarazadas y un estudio publicado en *The Lancet* en 2014 (Amirthalingam y colaboradores) estimó una **efectividad del 91 %** para prevenir la enfermedad en el lactante. España la incorporó en 2015-2016. En **2023-2024** el Centro Europeo para la Prevención y el Control de Enfermedades (ECDC) alertó de un aumento importante de casos en la Unión Europea, también en España, con muertes de lactantes no vacunados: en 2024 se notificaron unos 210.000 casos en la UE/EEE, con las tasas más altas en menores de un año (ECDC, informe anual de 2024), y el Reino Unido vivió un repunte similar en 2024. La vacunación en cada embarazo sigue siendo la mejor protección del recién nacido. Se repite en cada gestación porque los anticuerpos disminuyen rápido.
 
 ### Gripe
 
@@ -110,7 +110,7 @@ Se recomienda **esperar un mes** tras recibirlas antes de buscar un embarazo. Si
 
 1. Consejo Interterritorial del Sistema Nacional de Salud. Calendario común de vacunación e inmunización a lo largo de toda la vida. Calendario recomendado año 2026. Ministerio de Sanidad.
 2. UK Health Security Agency. *Immunisation against infectious disease (The Green Book)*: capítulo 27a, Respiratory syncytial virus (actualizado en 2024) y capítulo 24, Pertussis.
-3. European Centre for Disease Prevention and Control. Increase of pertussis cases in the EU/EEA. Estocolmo: ECDC; 2024.
+3. European Centre for Disease Prevention and Control. Increase of pertussis cases in the EU/EEA. Estocolmo: ECDC; 2024; y *Pertussis. Annual epidemiological report for 2024*. Estocolmo: ECDC.
 4. Dieussaert I, et al. RSV prefusion F protein-based maternal vaccine: preterm birth and other outcomes. *N Engl J Med*. 2024;390:1009-21.
 5. Kampmann B, et al. Bivalent prefusion F vaccine in pregnancy to prevent RSV illness in infants (MATISSE). *N Engl J Med*. 2023;388:1451-64.
 6. Amirthalingam G, et al. Effectiveness of maternal pertussis vaccination in England: an observational study. *Lancet*. 2014;384:1521-8.

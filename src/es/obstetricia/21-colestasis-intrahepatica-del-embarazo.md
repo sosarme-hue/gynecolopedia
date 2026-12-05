@@ -84,10 +84,10 @@ Otras pruebas habituales:
 
 ## Riesgos para el bebé
 
-El trabajo de referencia es el **metaanálisis de Ovadia y colaboradores** (*Lancet*, 2019), con 5.557 embarazos con CIE y más de 165.000 controles:
+El trabajo de referencia es el **metaanálisis de Ovadia y colaboradores** (*Lancet*, 2019), con 5.557 embarazos con CIE y más de 165.000 controles en el análisis agregado, más un análisis con datos individuales:
 
 - Con ácidos biliares **por debajo de 100 µmol/L**, el riesgo de muerte fetal **no fue mayor** que en embarazos sin CIE.
-- Con valores **de 100 µmol/L o más**, la muerte fetal se acercó al **3 %**, un aumento claro frente a la población general.
+- Con valores **de 100 µmol/L o más**, la muerte fetal fue del **3,4 %** en las gestaciones únicas (análisis de datos individuales), un aumento claro frente a la población general.
 - Los ácidos biliares altos se asociaron también a **parto prematuro espontáneo**, **líquido teñido de meconio** e ingreso neonatal.
 
 Esto ha cambiado la práctica: hoy no se adelanta el parto de forma sistemática a todas las mujeres con CIE, sino que se ajusta al valor de ácidos biliares y al resto de factores. La CIE se asocia también a más riesgo de **diabetes gestacional** y preeclampsia.
@@ -130,7 +130,7 @@ Por eso el RCOG (2022) **no lo recomienda para mejorar los resultados del bebé*
 
 ## Seguimiento y pronóstico
 
-Para la madre, el pronóstico es **excelente**: la enfermedad desaparece tras el parto. Para el bebé, con vigilancia y parto planificado el pronóstico es muy bueno en la gran mayoría de los casos; el riesgo se concentra en las formas con ácidos biliares muy elevados. La CIE se asocia también a más riesgo de [parto prematuro](../amenaza-de-parto-prematuro/), en buena parte por la decisión de adelantar el nacimiento.
+Para la madre, el pronóstico es **excelente**: la enfermedad desaparece tras el parto. Para el bebé, con vigilancia y parto planificado el pronóstico es muy bueno en la gran mayoría de los casos; el riesgo se concentra en las formas con ácidos biliares muy elevados. Las revisiones de 2025 (*Nature Reviews Disease Primers* y *Diagnostics*) coinciden en que la causa es multifactorial (genética, hormonas, origen étnico y ambiente), en que el AUDC sigue siendo el fármaco más usado aunque su efecto sobre los resultados perinatales se discute, y en que planificar el parto según los ácidos biliares sigue siendo la principal medida para proteger al bebé. La CIE se asocia también a más riesgo de [parto prematuro](../amenaza-de-parto-prematuro/), en buena parte por la decisión de adelantar el nacimiento.
 
 ## Señales de alarma
 
@@ -165,5 +165,7 @@ Consulta en pocos días si tienes **picor persistente**, sobre todo en manos y p
 5. European Association for the Study of the Liver. EASL Clinical Practice Guidelines on the management of liver diseases in pregnancy. *J Hepatol*. 2023;79:768-828.
 6. Society for Maternal-Fetal Medicine; Lee RH, Greenberg M, Metz TD, Pettker CM. Consult Series #53: Intrahepatic cholestasis of pregnancy. *Am J Obstet Gynecol*. 2021;224:B2-B9.
 7. Marschall HU, Wikström Shemer E, Ludvigsson JF, Stephansson O. Intrahepatic cholestasis of pregnancy and associated hepatobiliary disease: a population-based cohort study. *Hepatology*. 2013;58:1385-91.
+8. Intrahepatic cholestasis of pregnancy. *Nat Rev Dis Primers*. 2025;11:51.
+9. Intrahepatic cholestasis of pregnancy: diagnosis, management, and future directions. A review of the literature. *Diagnostics (Basel)*. 2025;15:2002.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

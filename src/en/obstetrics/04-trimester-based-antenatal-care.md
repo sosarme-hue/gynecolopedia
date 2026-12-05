@@ -159,7 +159,7 @@ Seek advice soon if you have **intense itching** of the palms and soles (possibl
 3. National Institute for Health and Care Excellence. [Antenatal care (NG201)](https://www.nice.org.uk/guidance/ng201). London: NICE; 2021.
 4. Spanish Ministry of Health. Calendario común de vacunación a lo largo de toda la vida. Calendario recomendado año 2026. Madrid: Interterritorial Council of the National Health System; 2026.
 5. UK Health Security Agency. Respiratory syncytial virus: the green book, chapter 27a (maternal RSV vaccination programme from September 2024). London: UKHSA; 2024.
-6. Sociedad Española de Ginecología y Obstetricia. Control prenatal del embarazo normal. *Prog Obstet Ginecol*. 2018;61(5):510-27.
+6. Sociedad Española de Ginecología y Obstetricia. Control prenatal del embarazo normal. *Prog Obstet Ginecol*. 2018.
 7. Spanish Ministry of Health, Social Services and Equality. *Guía de práctica clínica de atención en el embarazo y puerperio*. Madrid; 2014.
 8. Grupo Español de Diabetes y Embarazo (GEDE). Asistencia a la gestante con diabetes. Guía de práctica clínica actualizada en 2014. *Av Diabetol*. 2015;31(2):45-59.
 9. American College of Obstetricians and Gynecologists. Prevention of group B streptococcal early-onset disease in newborns. ACOG Committee Opinion No. 797. *Obstet Gynecol*. 2020;135(2):e51-72.

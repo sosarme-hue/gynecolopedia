@@ -11,7 +11,7 @@ rel: pruebas/ecografia-obstetrica-del-primer-trimestre, obstetricia/amenaza-de-p
 **In brief**
 
 - **What it is:** A pregnancy with two or more fetuses. The most important factor for the outlook is **chorionicity**: whether each baby has its own placenta (dichorionic) or they share one (monochorionic).
-- **How common it is:** Around 1.6 million twin pairs are born worldwide each year, about 12 per 1,000 deliveries (Monden and colleagues, *Hum Reprod*, 2021). In Spain, multiple births account for around 2% of deliveries (INE).
+- **How common it is:** Around 1.6 million twin pairs are born worldwide each year, about 12 per 1,000 deliveries (Monden and colleagues, *Hum Reprod*, 2021). In Spain, twin deliveries more than doubled between the mid-1990s and the late 2000s (INE).
 - **Symptoms or how it is found:** There may be more nausea and tiredness, but diagnosis is by ultrasound, ideally before 14 weeks, when chorionicity is also determined.
 - **Treatment and follow-up:** More frequent visits and scans (every two weeks from 16 weeks if monochorionic), early detection of complications such as twin-to-twin transfusion syndrome, and birth planned according to the type of twins.
 
@@ -38,7 +38,7 @@ A **multiple pregnancy** is one in which **two or more fetuses** develop at the 
 ## How common it is
 
 - **Worldwide:** an analysis of 165 countries (Monden, Pison and Smits, *Hum Reprod*, 2021) estimated a twinning rate of about **12 per 1,000 deliveries** and around **1.6 million twin deliveries a year**. The rate rose in recent decades in high-income countries because of assisted reproduction and older maternal age, and is starting to level off or fall where single embryo transfer has become standard. The highest rates are found in Central and West Africa.
-- **Spain:** according to the INE (National Statistics Institute), around **2% of deliveries** are multiple, a high figure by historical standards, linked to later motherhood and assisted reproduction. In **England and Wales**, the ONS reports a multiple maternity rate in the order of 14 per 1,000 maternities.
+- **Spain:** according to the INE (National Statistics Institute), twin deliveries **rose from about 4,400 in 1996 to almost 10,000 in 2009**, an increase linked to later motherhood and assisted reproduction; multiple births are still a small proportion of deliveries, but higher than three decades ago. In **England and Wales**, the ONS reports a multiple maternity rate in the order of 14 per 1,000 maternities.
 - **Assisted reproduction:** the policy of **single embryo transfer**, supported by ESHRE, the Spanish Fertility Society and the UK HFEA, has clearly reduced the proportion of multiple pregnancies after [IVF](../../salud-reproductiva/fecundacion-in-vitro-e-icsi/). Ovarian stimulation without close ultrasound monitoring remains a cause of triplets and higher-order pregnancies.
 
 ## Causes and risk factors
@@ -154,9 +154,9 @@ NICE guideline NG137 (2019) recommends offering birth, if there are no complicat
 
 ## Sources
 
-1. Khalil A, et al. ISUOG Practice Guidelines (updated): role of ultrasound in twin pregnancy. *Ultrasound Obstet Gynecol*. 2025.
+1. Khalil A, et al. ISUOG Practice Guidelines (updated): role of ultrasound in twin pregnancy. *Ultrasound Obstet Gynecol*. 2025;65:253-276.
 2. National Institute for Health and Care Excellence. [Twin and triplet pregnancy (NG137)](https://www.nice.org.uk/guidance/ng137). 2019.
-3. Instituto Nacional de Estadística. [Natural Population Movement: deliveries by multiplicity. 2024 data](https://www.ine.es/). 2025.
+3. Instituto Nacional de Estadística. [Natural Population Movement: deliveries by multiplicity](https://www.ine.es/) (historical series, accessed 2026).
 4. FIGO Working Group on Good Clinical Practice in Maternal-Fetal Medicine. Good clinical practice advice: management of twin pregnancy. *Int J Gynaecol Obstet*. 2019;144:330-7.
 5. Monden C, Pison G, Smits J. Twin Peaks: more twinning in humans than ever before. *Hum Reprod*. 2021;36:1666-73.
 6. Senat MV, et al. Endoscopic laser surgery versus serial amnioreduction for severe twin-to-twin transfusion syndrome. *N Engl J Med*. 2004;351:136-44.
@@ -164,6 +164,7 @@ NICE guideline NG137 (2019) recommends offering birth, if there are no complicat
 8. Barrett JF, et al. A randomized trial of planned cesarean or vaginal delivery for twin pregnancy. *N Engl J Med*. 2013;369:1295-305.
 9. Quintero RA, et al. Staging of twin-twin transfusion syndrome. *J Perinatol*. 1999;19:550-5.
 10. Hillman SC, Morris RK, Kilby MD. Co-twin prognosis after single fetal death: a systematic review and meta-analysis. *Obstet Gynecol*. 2011;118:928-40.
-11. ESHRE. [Guidelines and good practice recommendations in assisted reproduction](https://www.eshre.eu/).
+11. Update on management and outcomes of monochorionic twin pregnancies. *Obstet Gynecol*. 2025;145(5):486-502.
+12. ESHRE. [Guidelines and good practice recommendations in assisted reproduction](https://www.eshre.eu/).
 
 *Sources reviewed in December 2026.*

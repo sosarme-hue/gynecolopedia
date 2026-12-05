@@ -113,7 +113,7 @@ Se indica el parto inmediato, a cualquier edad gestacional, ante eclampsia, HELL
 
 - **[Aspirina a dosis bajas](../../farmacos/aspirina-para-prevenir-la-preeclampsia/)**: el ensayo **ASPRE** (Rolnik, *N Engl J Med*, 2017) mostró que, en mujeres con riesgo alto según el cribado del primer trimestre, tomar aspirina por la noche desde las 11-14 semanas hasta la 36 **redujo un 62 % la preeclampsia pretérmino** (antes de la semana 37). Las guías la recomiendan a mujeres con riesgo alto, empezando **antes de la semana 16**.
 - **[Cribado del primer trimestre](../../novedades/cribado-de-preeclampsia-en-el-primer-trimestre/)**: combina historia materna, tensión arterial media, Doppler de las arterias uterinas y PlGF (algoritmo de la Fetal Medicine Foundation). Detecta alrededor de tres de cada cuatro preeclampsias pretérmino con un 10 % de falsos positivos. Se hace junto a la [ecografía del primer trimestre](../../pruebas/ecografia-obstetrica-del-primer-trimestre/) en muchos hospitales españoles.
-- **Calcio**: la OMS recomienda suplementos de calcio en poblaciones con baja ingesta dietética, que reducen el riesgo de preeclampsia.
+- **Calcio**: la OMS recomienda suplementos de calcio en poblaciones con baja ingesta dietética, que reducen el riesgo de preeclampsia. La segunda edición de las recomendaciones de salud materna de la OMS (2025) mantiene el calcio, la aspirina a dosis bajas en mujeres de riesgo (en su caso, empezando antes de la semana 20) y el sulfato de magnesio como anticonvulsivo de elección, y desaconseja restringir la sal para prevenir la preeclampsia.
 - No sirven las vitaminas C y E, la restricción de sal ni el reposo.
 
 ## Lactancia y posparto
@@ -162,5 +162,6 @@ Se indica el parto inmediato, a cualquier edad gestacional, ante eclampsia, HELL
 12. Chappell LC, et al. Planned early delivery or expectant management for late preterm pre-eclampsia (PHOENIX). *Lancet*. 2019;394:1181-90.
 13. Bellamy L, et al. Pre-eclampsia and risk of cardiovascular disease and cancer in later life: systematic review and meta-analysis. *BMJ*. 2007;335:974.
 14. Knight M; UKOSS. Eclampsia in the United Kingdom 2005. *BJOG*. 2007;114:1072-8.
+15. World Health Organization. WHO recommendations on maternal health: guidelines approved by the WHO Guidelines Review Committee. 2.ª ed. Ginebra: OMS; 2025.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

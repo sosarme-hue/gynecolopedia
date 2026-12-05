@@ -11,7 +11,7 @@ rel: obstetricia/adn-fetal-libre-circulante, pruebas/ecografia-obstetrica-del-pr
 **En resumen**
 
 - **Qué es:** Un conjunto de pruebas voluntarias que **estiman la probabilidad** de que el feto tenga una alteración en el número de cromosomas (aneuploidía), sobre todo la trisomía 21 (síndrome de Down), la 18 (Edwards) y la 13 (Patau). **No diagnostica**: clasifica el embarazo en mayor o menor probabilidad.
-- **Cuánto afecta:** La trisomía 21 es la aneuploidía más frecuente compatible con la vida; su probabilidad aumenta con la edad materna, de alrededor de 1 de cada 1.500 embarazos a los 20 años a cerca de 1 de cada 100 a los 40 (estimaciones clásicas de la Fetal Medicine Foundation, recogidas en Williams Obstetrics, 27.ª ed.).
+- **Cuánto afecta:** La trisomía 21 es la aneuploidía más frecuente compatible con la vida; su probabilidad aumenta con la edad materna, de alrededor de 1 de cada 1.500 embarazos a los 20 años a cerca de 1 de cada 100 a los 40 (estimaciones clásicas de la Fetal Medicine Foundation, recogidas en Williams Obstetrics, 26.ª ed.).
 - **Cómo se detecta:** En España se ofrece a todas las gestantes el **cribado combinado del primer trimestre** (edad, translucencia nucal y dos hormonas en sangre); si la probabilidad sale alta o intermedia, se ofrece el estudio de **ADN fetal libre circulante** o una prueba invasiva.
 - **Y después:** Solo una **prueba diagnóstica** ([biopsia corial](../../pruebas/biopsia-corial/) o [amniocentesis](../../pruebas/amniocentesis/)) confirma o descarta la aneuploidía. Cada paso es opcional y se decide con información y sin presiones.
 
@@ -36,7 +36,7 @@ Conviene distinguir desde el principio dos conceptos:
 ## Cuánto afecta
 
 - **Mundo y Europa:** la trisomía 21 se presenta en torno a 1 de cada 700-1.000 concepciones que llegan al segundo trimestre. En Europa, los registros de **EUROCAT** muestran que la prevalencia total (nacidos vivos, muertes fetales e interrupciones) ha aumentado en las últimas décadas por el retraso de la maternidad, mientras que la prevalencia en nacidos vivos ha descendido en los países con cribado extendido y acceso a la interrupción voluntaria del embarazo (de Graaf y colaboradores, *European Journal of Human Genetics*, 2021).
-- **España:** la edad media de las madres al primer hijo supera los 31 años (INE), una de las más altas de Europa, lo que eleva la probabilidad de base. Las trisomías 18 y 13 son mucho menos frecuentes (del orden de 1 de cada 5.000 y 1 de cada 10.000 nacimientos, respectivamente) y buena parte de esos embarazos termina en pérdida espontánea.
+- **España:** la edad media a la maternidad fue de **32,6 años en 2024** (INE, Movimiento Natural de la Población), una de las más altas de Europa, lo que eleva la probabilidad de base. Las trisomías 18 y 13 son mucho menos frecuentes (del orden de 1 de cada 5.000 y 1 de cada 10.000 nacimientos, respectivamente) y buena parte de esos embarazos termina en pérdida espontánea.
 - **Probabilidad según la edad materna** (aproximada, trisomía 21 al nacimiento):
 
 | Edad materna | Probabilidad aproximada |
@@ -82,8 +82,8 @@ Hay tres modelos de uso:
 
 | Modelo | Cómo funciona | Dónde se usa |
 |---|---|---|
-| **Contingente** | Cribado combinado para todas; ADN libre solo si la probabilidad es alta o intermedia | La mayoría de las comunidades autónomas españolas; programa del NHS en Inglaterra desde 2021 (umbral 1 de cada 150) |
-| **Primera línea (universal)** | ADN libre para todas las que lo deseen, junto con la ecografía de 11-14 semanas | Países Bajos, Bélgica; recomendado por el American College of Medical Genetics (2023) |
+| **Contingente** | Cribado combinado para todas; ADN libre solo si la probabilidad es alta o intermedia | Programa del Sistema Nacional de Salud (Orden SND/606/2024, que limita el ADN libre a las trisomías 21, 18 y 13 como prueba de segunda línea); programa del NHS en Inglaterra desde 2021 (umbral 1 de cada 150) |
+| **Primera línea (universal)** | ADN libre para todas las que lo deseen, junto con la ecografía de 11-14 semanas | Países Bajos, Bélgica; recomendado por el American College of Medical Genetics (2023) y por la Society for Maternal-Fetal Medicine (2025), que aconseja ofrecerlo a todas las gestantes |
 | **Directo a diagnóstico** | Prueba invasiva sin pasos intermedios | Probabilidad muy alta, translucencia nucal ≥ 3,5 mm o malformaciones |
 
 Incluso con el ADN libre como primera prueba, **la ecografía de las 11-14 semanas sigue siendo imprescindible**: data el embarazo, identifica gemelos y detecta malformaciones graves que ningún análisis de sangre ve.
@@ -152,7 +152,9 @@ Para el contexto de la visita, consulta la [primera visita prenatal](../primera-
 6. Royal College of Obstetricians and Gynaecologists. Amniocentesis and Chorionic Villus Sampling. Green-top Guideline No. 8. 2021.
 7. NHS England. Screening for Down's syndrome, Edwards' syndrome and Patau's syndrome: NHS fetal anomaly screening programme handbook (versión en línea consultada en 2026). https://www.gov.uk/government/publications/fetal-anomaly-screening-programme-handbook
 8. de Graaf G, Buckley F, Skotko BG. Estimation of the number of people with Down syndrome in Europe. *Eur J Hum Genet*. 2021;29:402-410.
-9. Instituto Nacional de Estadística (INE). Indicadores de natalidad y fecundidad: edad media a la maternidad (datos consultados en 2026). https://www.ine.es
-10. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 27.ª ed. McGraw Hill; 2025 (capítulos de diagnóstico prenatal y genética).
+9. Instituto Nacional de Estadística (INE). Movimiento Natural de la Población. Año 2024 (nota de prensa, 2025). https://www.ine.es
+10. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 26.ª ed. McGraw Hill; 2022 (capítulos de diagnóstico prenatal y genética).
 11. ISUOG. Practice Guidelines (updated): performance of 11-14-week ultrasound scan. *Ultrasound Obstet Gynecol*. 2023;61:127-143.
-12. EUROCAT (European Platform on Rare Disease Registration). Prevalence charts and tables (consultado en 2026). https://eu-rd-platform.jrc.ec.europa.eu/eurocat
+12. España. Orden SND/606/2024, de 13 de junio, por la que se modifican los anexos del Real Decreto 1030/2006 (cartera de servicios comunes del SNS), incluido el programa de cribado prenatal de anomalías cromosómicas. *BOE*, 18 de junio de 2024.
+13. Society for Maternal-Fetal Medicine. Consult Series #74: Cell-free DNA screening for aneuploidies: updated guidance. *Am J Obstet Gynecol*. 2025.
+14. EUROCAT (European Platform on Rare Disease Registration). Prevalence charts and tables (consultado en 2026). https://eu-rd-platform.jrc.ec.europa.eu/eurocat

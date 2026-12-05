@@ -86,7 +86,7 @@ En el metaanálisis de **Gil y colaboradores** (*Ultrasound Obstet Gynecol*, 201
 | Trisomía 13 | 99,0 % | 0,04 % |
 | Monosomía X | 95,8 % | 0,14 % |
 
-Estos estudios se hicieron sobre todo en poblaciones de alto riesgo; en población general las cifras son algo menores. La guía del **ACMG de 2023** concluyó que el ADN libre supera al cribado convencional y recomendó ofrecerlo a **todas las gestantes de embarazo único o gemelar**.
+Estos estudios se hicieron sobre todo en poblaciones de alto riesgo; en población general las cifras son algo menores. La guía del **ACMG de 2023** concluyó que el ADN libre supera al cribado convencional y recomendó ofrecerlo a **todas las gestantes de embarazo único o gemelar**. En 2025, la Society for Maternal-Fetal Medicine (Consult Series #74, respaldada por el ACOG) recomendó también ofrecerlo de forma rutinaria a todas las gestantes para las trisomías 21, 18 y 13, con el estudio de cromosomas sexuales solo si la gestante lo elige y sin cribado rutinario de microdeleciones.
 
 Limitaciones que conviene conocer:
 
@@ -97,9 +97,9 @@ Limitaciones que conviene conocer:
 
 ## Situación en España y en otros países
 
-- **España:** la cartera común del Sistema Nacional de Salud incluye el cribado prenatal de anomalías cromosómicas, y la mayoría de las comunidades autónomas ofrecen el ADN libre de forma **contingente** y gratuita cuando el cribado combinado da una probabilidad alta o intermedia. Los puntos de corte y la organización varían entre comunidades. En la sanidad privada se ofrece también como primera prueba.
+- **España:** la cartera común del Sistema Nacional de Salud (Orden SND/606/2024) incluye el programa de cribado prenatal de anomalías cromosómicas y contempla el ADN libre como prueba **contingente** o de segunda línea, limitada a las trisomías 21, 18 y 13, que se ofrece de forma gratuita cuando el cribado combinado da una probabilidad alta o intermedia. Los puntos de corte y la organización varían entre comunidades. En la sanidad privada se ofrece también como primera prueba.
 - **Reino Unido:** el NHS lo ofrece en Inglaterra desde 2021 como prueba contingente cuando el cribado combinado o el cuádruple da una probabilidad de 1 de cada 150 o mayor.
-- **Países Bajos y Bélgica:** se ofrece como **primera línea** a todas las gestantes, tras estudios de implantación como TRIDENT-2 (van der Meij y colaboradores, *American Journal of Human Genetics*, 2019), que también describió hallazgos adicionales en alrededor del 0,3 % de las pruebas genómicas.
+- **Países Bajos y Bélgica:** se ofrece como **primera línea** a todas las gestantes, tras estudios de implantación como TRIDENT-2 (van der Meij y colaboradores, *American Journal of Human Genetics*, 2019), que también describió hallazgos adicionales en una pequeña proporción (menos del 0,5 %) de las pruebas genómicas.
 
 Antes de hacerlo, la gestante tiene derecho a una información clara sobre lo que analiza, lo que no, y lo que podría implicar el resultado. Puede **renunciar** a conocer el sexo fetal o los cromosomas sexuales.
 
@@ -129,6 +129,8 @@ Antes de hacerlo, la gestante tiene derecho a una información clara sobre lo qu
 5. van der Meij KRM, Sistermans EA, Macville MVE, et al. TRIDENT-2: national implementation of genome-wide non-invasive prenatal testing as a first-tier screening test in the Netherlands. *Am J Hum Genet*. 2019;105:1091-1101.
 6. NHS England. Fetal anomaly screening programme handbook: NIPT as part of screening for Down's, Edwards' and Patau's syndromes (versión en línea consultada en 2026). https://www.gov.uk/government/publications/fetal-anomaly-screening-programme-handbook
 7. Sociedad Española de Ginecología y Obstetricia (SEGO). Protocolos de diagnóstico prenatal y cribado de anomalías cromosómicas. *Progresos de Obstetricia y Ginecología* (consultado en diciembre de 2026). https://sego.es
-8. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 27.ª ed. McGraw Hill; 2025.
+8. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 26.ª ed. McGraw Hill; 2022.
 9. ISUOG. Practice Guidelines (updated): performance of 11-14-week ultrasound scan. *Ultrasound Obstet Gynecol*. 2023;61:127-143.
-10. Ministerio de Sanidad. Cartera de servicios comunes del Sistema Nacional de Salud: cribado prenatal (consultado en 2026). https://www.sanidad.gob.es
+10. España. Orden SND/606/2024, de 13 de junio, por la que se modifican los anexos del Real Decreto 1030/2006 (cartera de servicios comunes del SNS), incluido el programa de cribado prenatal de anomalías cromosómicas. *BOE*, 18 de junio de 2024.
+11. Society for Maternal-Fetal Medicine. Consult Series #74: Cell-free DNA screening for aneuploidies: updated guidance. *Am J Obstet Gynecol*. 2025.
+12. Ministerio de Sanidad. Programa de cribado prenatal de anomalías cromosómicas: información general (consultado en 2026). https://www.sanidad.gob.es

@@ -86,7 +86,7 @@ In the meta-analysis by **Gil and colleagues** (*Ultrasound Obstet Gynecol*, 201
 | Trisomy 13 | 99.0% | 0.04% |
 | Monosomy X | 95.8% | 0.14% |
 
-These studies were mostly done in high-risk populations; in the general population figures are somewhat lower. The **2023 ACMG guideline** concluded that cfDNA outperforms conventional screening and recommended offering it to **all singleton and twin pregnancies**.
+These studies were mostly done in high-risk populations; in the general population figures are somewhat lower. The **2023 ACMG guideline** concluded that cfDNA outperforms conventional screening and recommended offering it to **all singleton and twin pregnancies**. In 2025 the Society for Maternal-Fetal Medicine (Consult Series #74, endorsed by ACOG) also recommended routinely offering it to all pregnant women for trisomies 21, 18 and 13, with sex chromosome screening only on an opt-in basis and no routine screening for microdeletions.
 
 Limitations to be aware of:
 
@@ -97,9 +97,9 @@ Limitations to be aware of:
 
 ## Situation in Spain, the UK and elsewhere
 
-- **Spain:** the National Health System common service portfolio includes prenatal screening for chromosomal anomalies, and most regions offer cfDNA **contingently** and free of charge when the combined test gives a high or intermediate chance. Cut-offs and organisation vary between regions. Private providers also offer it as a first-line test.
+- **Spain:** the National Health System common service portfolio (Order SND/606/2024) includes the prenatal chromosomal anomaly screening programme and provides cfDNA as a **contingent** or second-line test, limited to trisomies 21, 18 and 13, offered free of charge when the combined test gives a high or intermediate chance. Cut-offs and organisation vary between regions. Private providers also offer it as a first-line test.
 - **United Kingdom:** the NHS has offered it in England since 2021 as a contingent test when the combined or quadruple test gives a chance of 1 in 150 or higher.
-- **Netherlands and Belgium:** it is offered **first-line** to all pregnant women, following implementation studies such as TRIDENT-2 (van der Meij and colleagues, *American Journal of Human Genetics*, 2019), which also reported additional findings in about 0.3% of genome-wide tests.
+- **Netherlands and Belgium:** it is offered **first-line** to all pregnant women, following implementation studies such as TRIDENT-2 (van der Meij and colleagues, *American Journal of Human Genetics*, 2019), which also reported additional findings in a small proportion (under 0.5%) of genome-wide tests.
 
 Before testing, the woman is entitled to clear information on what it analyses, what it does not, and what the result might imply. She may **decline** to learn the fetal sex or sex chromosome results.
 
@@ -129,6 +129,8 @@ Before testing, the woman is entitled to clear information on what it analyses, 
 5. van der Meij KRM, Sistermans EA, Macville MVE, et al. TRIDENT-2: national implementation of genome-wide non-invasive prenatal testing as a first-tier screening test in the Netherlands. *Am J Hum Genet*. 2019;105:1091-1101.
 6. NHS England. Fetal anomaly screening programme handbook: NIPT as part of screening for Down's, Edwards' and Patau's syndromes (online version accessed 2026). https://www.gov.uk/government/publications/fetal-anomaly-screening-programme-handbook
 7. Sociedad Española de Ginecología y Obstetricia (SEGO). Prenatal diagnosis and chromosomal anomaly screening protocols. *Progresos de Obstetricia y Ginecología* (accessed December 2026). https://sego.es
-8. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 27th ed. McGraw Hill; 2025.
+8. Cunningham FG, Leveno KJ, Dashe JS, et al. *Williams Obstetrics*. 26th ed. McGraw Hill; 2022.
 9. ISUOG. Practice Guidelines (updated): performance of 11-14-week ultrasound scan. *Ultrasound Obstet Gynecol*. 2023;61:127-143.
-10. Ministerio de Sanidad. Common service portfolio of the Spanish National Health System: prenatal screening (accessed 2026). https://www.sanidad.gob.es
+10. Spain. Order SND/606/2024, of 13 June, amending the annexes of Royal Decree 1030/2006 (common services portfolio of the National Health System), including the prenatal chromosomal anomaly screening programme. *BOE*, 18 June 2024.
+11. Society for Maternal-Fetal Medicine. Consult Series #74: Cell-free DNA screening for aneuploidies: updated guidance. *Am J Obstet Gynecol*. 2025.
+12. Ministerio de Sanidad. Prenatal chromosomal anomaly screening programme: general information (accessed 2026). https://www.sanidad.gob.es

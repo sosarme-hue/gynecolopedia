@@ -84,10 +84,10 @@ Other usual tests:
 
 ## Risks for the baby
 
-The key study is the **meta-analysis by Ovadia and colleagues** (*Lancet*, 2019), with 5,557 pregnancies with ICP and more than 165,000 controls:
+The key study is the **meta-analysis by Ovadia and colleagues** (*Lancet*, 2019), with 5,557 pregnancies with ICP and more than 165,000 controls in the aggregate analysis, plus an individual patient data analysis:
 
 - With bile acids **below 100 µmol/L**, the risk of stillbirth was **no higher** than in pregnancies without ICP.
-- With levels **of 100 µmol/L or more**, stillbirth approached **3%**, a clear increase over the general population.
+- With levels **of 100 µmol/L or more**, stillbirth was **3.4%** in singleton pregnancies (individual patient data analysis), a clear increase over the general population.
 - High bile acids were also associated with **spontaneous preterm birth**, **meconium-stained fluid** and neonatal unit admission.
 
 This has changed practice: birth is no longer brought forward routinely for every woman with ICP, but tailored to the bile acid level and other factors. ICP is also linked with a higher risk of **gestational diabetes** and pre-eclampsia.
@@ -130,7 +130,7 @@ The RCOG (2022) therefore **does not recommend it to improve outcomes for the ba
 
 ## Follow-up and outlook
 
-For the mother, the outlook is **excellent**: the condition disappears after birth. For the baby, with monitoring and a planned birth the outlook is very good in the vast majority of cases; the risk is concentrated in those with very high bile acids. ICP is also linked with more [preterm birth](../amenaza-de-parto-prematuro/), largely because of the decision to bring birth forward.
+For the mother, the outlook is **excellent**: the condition disappears after birth. For the baby, with monitoring and a planned birth the outlook is very good in the vast majority of cases; the risk is concentrated in those with very high bile acids. Reviews published in 2025 (*Nature Reviews Disease Primers* and *Diagnostics*) agree that the cause is multifactorial (genetics, hormones, ethnicity and environment), that UDCA remains the most used medicine although its effect on perinatal outcomes is debated, and that planning birth according to bile acid levels remains the main way to protect the baby. ICP is also linked with more [preterm birth](../amenaza-de-parto-prematuro/), largely because of the decision to bring birth forward.
 
 ## Warning signs
 
@@ -165,5 +165,7 @@ Seek advice within a few days if you have **persistent itching**, especially on 
 5. European Association for the Study of the Liver. EASL Clinical Practice Guidelines on the management of liver diseases in pregnancy. *J Hepatol*. 2023;79:768-828.
 6. Society for Maternal-Fetal Medicine; Lee RH, Greenberg M, Metz TD, Pettker CM. Consult Series #53: Intrahepatic cholestasis of pregnancy. *Am J Obstet Gynecol*. 2021;224:B2-B9.
 7. Marschall HU, Wikström Shemer E, Ludvigsson JF, Stephansson O. Intrahepatic cholestasis of pregnancy and associated hepatobiliary disease: a population-based cohort study. *Hepatology*. 2013;58:1385-91.
+8. Intrahepatic cholestasis of pregnancy. *Nat Rev Dis Primers*. 2025;11:51.
+9. Intrahepatic cholestasis of pregnancy: diagnosis, management, and future directions. A review of the literature. *Diagnostics (Basel)*. 2025;15:2002.
 
 *Sources reviewed and updated in December 2026.*

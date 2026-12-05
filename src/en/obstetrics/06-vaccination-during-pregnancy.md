@@ -13,7 +13,7 @@ rel: obstetricia/consulta-preconcepcional, obstetricia/seguimiento-por-trimestre
 - **What it is:** Giving inactivated vaccines during pregnancy to protect the pregnant woman from infections that are more severe in her (flu, COVID-19) and to pass antibodies to the baby across the placenta, so that the baby is born protected in the first months of life, when it cannot yet be vaccinated or has not completed its doses (whooping cough, respiratory syncytial virus).
 - **How common it is:** Whooping cough (pertussis) vaccination in pregnancy prevents around **90%** of pertussis cases in babies under 3 months (English programme, *Lancet*, 2014). The maternal RSV vaccine reduced severe respiratory illness in the baby's first 90 days by **82%** (MATISSE trial, *NEJM*, 2023).
 - **Symptoms or how it is found:** At the [booking visit](../primera-visita-prenatal/) the vaccination history and immunity to rubella, chickenpox and hepatitis B are reviewed, and vaccines are planned according to the week of pregnancy and the season.
-- **Treatment and follow-up:** Spain recommends **Tdap in every pregnancy** (from week 27, preferably weeks 27-28), **flu** vaccine in season in any trimester and **COVID-19** vaccine according to the current campaign; RSV protection is organised either with the maternal vaccine or with the antibody nirsevimab for the baby. In the UK, pertussis vaccine is offered from 16 weeks and RSV vaccine from 28 weeks. **Live vaccines** (MMR, chickenpox) are not given in pregnancy.
+- **Treatment and follow-up:** Spain recommends **Tdap in every pregnancy** (from week 27, preferably weeks 27-28), **flu** vaccine in season in any trimester and **COVID-19** vaccine according to the current campaign; for RSV, Spanish public programmes protect the baby with the antibody nirsevimab, and the maternal vaccine is available on prescription. In the UK, pertussis vaccine is offered from 16 weeks and RSV vaccine from 28 weeks. **Live vaccines** (MMR, chickenpox) are not given in pregnancy.
 
 ## What it is and how it works
 
@@ -35,7 +35,7 @@ Breastfeeding adds IgA antibodies in milk, which complement this protection (see
 
 ### Whooping cough
 
-Whooping cough (*Bordetella pertussis*) is mild in adults, but in **babies under 3 months** it causes coughing fits with apnoea, pneumonia, encephalopathy and deaths. After the 2012 outbreak, the UK introduced vaccination of pregnant women, and a study published in *The Lancet* in 2014 (Amirthalingam and colleagues) estimated **91% effectiveness** in preventing disease in infants. Spain added it in 2015-2016. In **2023-2024** the European Centre for Disease Prevention and Control (ECDC) warned of a major increase in cases across the European Union, Spain included, with deaths among unvaccinated infants; the UK saw a similar surge in 2024. Vaccination in every pregnancy remains the best protection for the newborn. It is repeated in each pregnancy because antibodies fall quickly.
+Whooping cough (*Bordetella pertussis*) is mild in adults, but in **babies under 3 months** it causes coughing fits with apnoea, pneumonia, encephalopathy and deaths. After the 2012 outbreak, the UK introduced vaccination of pregnant women, and a study published in *The Lancet* in 2014 (Amirthalingam and colleagues) estimated **91% effectiveness** in preventing disease in infants. Spain added it in 2015-2016. In **2023-2024** the European Centre for Disease Prevention and Control (ECDC) warned of a major increase in cases across the European Union, Spain included, with deaths among unvaccinated infants: about 210,000 cases were reported in the EU/EEA in 2024, with the highest rates in babies under one (ECDC annual report for 2024); the UK saw a similar surge in 2024. Vaccination in every pregnancy remains the best protection for the newborn. It is repeated in each pregnancy because antibodies fall quickly.
 
 ### Flu
 
@@ -110,7 +110,7 @@ It is recommended to **wait one month** after receiving them before trying to co
 
 1. Consejo Interterritorial del Sistema Nacional de Salud. Common lifetime vaccination and immunisation schedule. Recommended schedule for 2026. Spanish Ministry of Health.
 2. UK Health Security Agency. *Immunisation against infectious disease (The Green Book)*: chapter 27a, Respiratory syncytial virus (updated 2024) and chapter 24, Pertussis.
-3. European Centre for Disease Prevention and Control. Increase of pertussis cases in the EU/EEA. Stockholm: ECDC; 2024.
+3. European Centre for Disease Prevention and Control. Increase of pertussis cases in the EU/EEA. Stockholm: ECDC; 2024; and *Pertussis. Annual epidemiological report for 2024*. Stockholm: ECDC.
 4. Dieussaert I, et al. RSV prefusion F protein-based maternal vaccine: preterm birth and other outcomes. *N Engl J Med*. 2024;390:1009-21.
 5. Kampmann B, et al. Bivalent prefusion F vaccine in pregnancy to prevent RSV illness in infants (MATISSE). *N Engl J Med*. 2023;388:1451-64.
 6. Amirthalingam G, et al. Effectiveness of maternal pertussis vaccination in England: an observational study. *Lancet*. 2014;384:1521-8.

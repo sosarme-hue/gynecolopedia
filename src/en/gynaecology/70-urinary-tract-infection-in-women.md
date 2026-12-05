@@ -169,7 +169,7 @@ Uncomplicated cystitis is **benign**: it does not damage the kidneys and clears 
 1. European Association of Urology. [EAU Guidelines on Urological Infections](https://uroweb.org/guidelines/urological-infections). Arnhem: EAU; 2025.
 2. National Institute for Health and Care Excellence. [Urinary tract infection (lower): antimicrobial prescribing (NG109)](https://www.nice.org.uk/guidance/ng109) and [Urinary tract infection (recurrent): antimicrobial prescribing (NG112)](https://www.nice.org.uk/guidance/ng112). London: NICE.
 3. Hayward G, et al. D-mannose for prevention of recurrent urinary tract infection among women: a randomized clinical trial (MERIT). *JAMA Intern Med*. 2024;184:619-28.
-4. Infectious Diseases Society of America. Guideline on the management of complicated urinary tract infections. *Clin Infect Dis*. 2025.
+4. Trautner BW, et al. 2025 clinical practice guideline by the Infectious Diseases Society of America (IDSA): management and treatment of complicated urinary tract infections. *Clin Infect Dis*. 2025 (published online 17 July 2025).
 5. Harding C, et al. Alternative to prophylactic antibiotics for the treatment of recurrent urinary tract infections in women (ALTAR): randomised, non-inferiority trial. *BMJ*. 2022;376:e068229.
 6. Williams G, et al. Cranberries for preventing urinary tract infections. *Cochrane Database Syst Rev*. 2023;11:CD001321.
 7. Hooton TM, et al. Effect of increased daily water intake in premenopausal women with recurrent urinary tract infections: a randomized clinical trial. *JAMA Intern Med*. 2018;178:1509-15.
