@@ -2,7 +2,10 @@
 // Descarga en el servidor las imágenes de Wikimedia Commons de lista.json (solo upload.wikimedia.org e images.unsplash.com)
 // a assets/img/<clave>.jpg (máx. 960 px). Cada visita hace una tanda; se puede repetir hasta que diga «Faltan: 0».
 header('Content-Type: text/html; charset=utf-8');
-@set_time_limit(90);
+@set_time_limit(120);
+define('GYN_TRAER', 1);
+if (is_file(__DIR__ . '/buscar.php')) { require __DIR__ . '/buscar.php'; }
+$bf = $GLOBALS['busq_faltan'] ?? 0;
 $L = json_decode(file_get_contents(__DIR__ . '/lista.json'), true) ?: [];
 $dir = realpath(__DIR__ . '/../assets/img');
 $hechas = 0; $fallos = []; $t0 = time();
@@ -10,7 +13,7 @@ foreach ($L as $k => $url) {
     if (!preg_match('/^[a-z0-9-]+$/', $k) || (strpos($url, 'https://upload.wikimedia.org/') !== 0 && strpos($url, 'https://images.unsplash.com/') !== 0)) continue;
     $dest = "$dir/$k.jpg";
     if (is_file($dest)) continue;
-    if (time() - $t0 > 40) break;
+    if (time() - $t0 > 35) break;
     $ch = curl_init($url);
     curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_FOLLOWLOCATION => true, CURLOPT_TIMEOUT => 60,
         CURLOPT_USERAGENT => 'GynecolopediaImages/1.0 (https://gynecolopedia.com/)']);
@@ -28,5 +31,5 @@ foreach ($L as $k => $url) {
     usleep(800000);
 }
 $faltan = 0; foreach ($L as $k => $u) if (!is_file("$dir/$k.jpg")) $faltan++;
-if ($faltan > 0 && ($hechas > 0 || preg_grep("/429/", $fallos))) echo '<meta http-equiv="refresh" content="3">';
-echo "<pre>Hechas ahora: $hechas\nFaltan: $faltan\n" . ($fallos ? "Fallos: " . htmlspecialchars(implode(', ', $fallos)) . "\n" : "") . ($faltan > 0 && ($hechas > 0 || preg_grep("/429/", $fallos)) ? "Sigue solo; deja esta pestaña abierta.\n" : ($faltan == 0 ? "Listo. Ya puedes cerrar esta pestaña.\n" : "")) . "</pre>";
+if ($bf > 0 || ($faltan > 0 && ($hechas > 0 || preg_grep("/429/", $fallos)))) echo '<meta http-equiv="refresh" content="3">';
+echo "<pre>Búsquedas pendientes: $bf\nHechas ahora: $hechas\nFaltan: $faltan\n" . ($fallos ? "Fallos: " . htmlspecialchars(implode(', ', $fallos)) . "\n" : "") . ($bf > 0 || ($faltan > 0 && ($hechas > 0 || preg_grep("/429/", $fallos))) ? "Sigue solo; deja esta pestaña abierta.\n" : ($faltan == 0 && $bf == 0 ? "Listo. Ya puedes cerrar esta pestaña.\n" : "")) . "</pre>";
