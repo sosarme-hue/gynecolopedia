@@ -113,7 +113,7 @@ La miomectomía histeroscópica y laparoscópica se realiza en la mayoría de lo
 4. National Institute for Health and Care Excellence. [Heavy menstrual bleeding: assessment and management (NG88)](https://www.nice.org.uk/guidance/ng88). Londres: NICE; 2018, con actualizaciones posteriores.
 5. National Institute for Health and Care Excellence. [Laparoscopic removal of uterine fibroids with power morcellation (IPG703, ahora HTG589)](https://www.nice.org.uk/guidance/htg589). Londres: NICE; 2021.
 6. US Food and Drug Administration. Laparoscopic power morcellators: safety communications (2014 y 2020).
-7. Daniels J, Middleton LJ, Cheed V, et al. Uterine artery embolization or myomectomy for women with uterine fibroids (FEMME). *N Engl J Med*. 2020;383:440-51.
+7. Manyonda I, Belli AM, Lumsden MA, et al. Uterine-artery embolization or myomectomy for uterine fibroids (FEMME). *N Engl J Med*. 2020;383:440-51.
 8. Bhave Chittawar P, Franik S, Pouwer AW, Farquhar C. Minimally invasive surgical techniques versus open myomectomy for uterine fibroids. *Cochrane Database Syst Rev*. 2014;(10):CD004638.
 9. Munro MG, Critchley HOD, Fraser IS; FIGO Menstrual Disorders Committee. The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes of abnormal uterine bleeding in the reproductive years: 2018 revisions. *Int J Gynaecol Obstet*. 2018;143:393-408.
 10. American College of Obstetricians and Gynecologists. Management of symptomatic uterine leiomyomas. Practice Bulletin No. 228. *Obstet Gynecol*. 2021;137:e100-15.
