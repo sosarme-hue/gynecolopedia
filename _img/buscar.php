@@ -1,7 +1,6 @@
 <?php
-// Solo por cron (CLI): busca candidatas en Wikimedia Commons para _img/consultas.json y escribe _img/candidatas.json
-if (php_sapi_name() !== 'cli') { http_response_code(404); exit; }
-@set_time_limit(600);
+if (!defined('GYN_TRAER')) { http_response_code(404); exit; }
+// Busca candidatas en Wikimedia Commons para _img/consultas.json y escribe _img/candidatas.json
 $Q = json_decode(@file_get_contents(__DIR__ . '/consultas.json'), true) ?: [];
 $outf = __DIR__ . '/candidatas.json';
 $out = json_decode(@file_get_contents($outf), true) ?: [];
@@ -13,12 +12,14 @@ function g($u) {
   return $c == 200 ? json_decode($b, true) : ['_err' => $c];
 }
 $t0 = time();
+$GLOBALS['busq_faltan'] = 0;
 foreach ($Q as $k => $q) {
-  if (isset($out[$k]) || time() - $t0 > 480) continue;
+  if (isset($out[$k])) continue;
+  if (time() - $t0 > 25) { $GLOBALS['busq_faltan']++; continue; }
   $s = g('https://commons.wikimedia.org/w/api.php?' . http_build_query(['action' => 'query', 'generator' => 'search',
     'gsrsearch' => $q . ' filetype:bitmap', 'gsrnamespace' => 6, 'gsrlimit' => 6, 'prop' => 'imageinfo',
     'iiprop' => 'url|size|mime|extmetadata', 'iiurlwidth' => 1280, 'format' => 'json']));
-  if (isset($s['_err'])) { $out['_err'][] = "$k " . $s['_err']; if ($s['_err'] == 429) sleep(30); continue; }
+  if (isset($s['_err'])) { $out['_err'][] = "$k " . $s['_err']; $GLOBALS['busq_faltan']++; if ($s['_err'] == 429) sleep(5); continue; }
   $r = [];
   foreach (($s['query']['pages'] ?? []) as $p) {
     $ii = $p['imageinfo'][0] ?? null; if (!$ii) continue;

@@ -147,7 +147,7 @@ HOME = {
         author_a="About →", ed_a="Editorial approach →", n="articles"),
 }
 PPL = [5, 8, 9, 10, 13, 15]
-FACES = ["person-trotula-de-salerno", "person-ambroise-pare", "person-ignaz-semmelweis", "person-margaret-sanger", "person-harald-zur-hausen", "person-catherine-hamlin"]
+FACES = ["person-trotula-de-salerno", "person-ambroise-pare", "person-ignaz-semmelweis", "person-george-papanicolaou", "person-virginia-apgar", "person-catherine-hamlin"]
 HP_BIG = ["histor-las-parteras-y-la-historia-", "histor-el-forceps-un-secreto-de-fa"]   # Semmelweis, Papanicolaou, Apgar, Donald, Steptoe y Edwards, Hamlin
 AREA_CLS = {"ginecologia": "g", "obstetricia": "o", "salud-reproductiva": "f", "atencion-integral": "a"}
 
@@ -189,8 +189,14 @@ def home(lang, g, allsec):
 
     nall = sum(len(v) for v in allsec.values())
     meta = h["meta"].replace("@N@", str(nall)).replace("@A@", "3")
+    HK = "portada-cesarea-medieval"
+    HCAP = {"es": "El nacimiento de Julio César por cesárea, en una miniatura medieval de los «Hechos de los romanos». La cesárea, durante siglos casi siempre mortal para la madre, es hoy una de las operaciones más seguras y frecuentes del mundo.",
+            "en": "The birth of Julius Caesar by caesarean section, in a medieval miniature from the 'Deeds of the Romans'. For centuries almost always fatal for the mother, the caesarean is now one of the safest and most common operations in the world."}[lang]
+    HALT = {"es": "Miniatura medieval del nacimiento de Julio César por cesárea", "en": "Medieval miniature of the birth of Julius Caesar by caesarean section"}[lang]
+    hfig = (f'<figure class="gh-hfig"><img src="{g["isrc"](HK, r)}" alt="{esc_(HALT)}" width="{g["IMG"][HK]["w"]}" height="{g["IMG"][HK]["h"]}" decoding="async">'
+            f'<figcaption>{esc_(HCAP)} {g["credit"](HK, lang)}</figcaption></figure>') if g["has_img"](HK) else ""
     hero = (f'<div class="gh-top"><div class="wrap"><span>{esc_(h["top"])}</span><span>{esc_(h["topr"])}</span></div></div>'
-            f'<section class="wrap gh-hero"><span class="eyebrow">{esc_(h["eyebrow"])}</span><h1>{h["h1"]}</h1><p class="lead">{esc_(h["lead"])}</p>'
+            f'<section class="wrap gh-hero"><div class="gh-hgrid"><div><span class="eyebrow">{esc_(h["eyebrow"])}</span><h1>{h["h1"]}</h1><p class="lead">{esc_(h["lead"])}</p></div>{hfig}</div>'
             f'<div class="gh-hb"><form class="search" id="hero-search" role="search"><input id="hero-q" type="search" placeholder="{esc_(h["ph"])}" aria-label="{esc_(h["go"])}" autocomplete="off"><button type="submit">{esc_(h["go"])}</button></form>'
             f'<p class="gh-ed">{h["edition"]}</p></div><p class="gh-meta">{esc_(meta)}</p>'
             f'<div class="gh-portals"><a class="gh-portal g" href="#ginecologia" data-letter="G"><div><span class="eyebrow">{esc_(h["core"])}</span><h2>{esc_(S_TITLE[sec_of("ginecologia")])}</h2><p>{esc_(h["g_p"])}</p></div><strong>{esc_(h["g_a"])}</strong></a>'

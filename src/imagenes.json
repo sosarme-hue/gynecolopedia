@@ -1,4 +1,16 @@
 {
+ "atenci-anatomia-pelvica": {
+  "artist": "Henry Vandyke Carter",
+  "desc": "Median sagittal section of female pelvis.Note: very similar to Gray1230.png, but not identical -- two captions are different.",
+  "file": "Gray1139.png",
+  "h": 1047,
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Gray1139.png",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
  "atenci-cirugia-minimamente-invasiv": {
   "artist": "National Cancer Institute",
   "desc": "",
@@ -10,6 +22,18 @@
   "remoto": true,
   "source": "Unsplash",
   "via": "unsplash",
+  "w": 1200
+ },
+ "atenci-embriologia-y-desarrollo-fe": {
+  "artist": "Museum of Veterinary Anatomy FMVZ USP / Wagner Souza e Silva",
+  "desc": "Didactic model of a human embryonic development.\nTeaching model representing different phases of the embryonic development on display at the Museum of Veterinary Anatomy, FMVZ USP.\nThis file was publi",
+  "file": "Didactic model of a human embryonic development 01.jpg",
+  "h": 803,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Didactic_model_of_a_human_embryonic_development_01.jpg",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "atenci-recuperacion-mejorada-tras-": {
@@ -25,6 +49,18 @@
   "via": "unsplash",
   "w": 1200
  },
+ "farmac-acido-tranexamico": {
+  "artist": "Mark Oniffrey",
+  "desc": "Tranexamic acid preparation, single dose vial for intravenous administration.",
+  "file": "Tranexamic acid (cropped).jpg",
+  "h": 1170,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tranexamic_acid_(cropped).jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
  "farmac-anticonceptivos-hormonales": {
   "artist": "Bryancalabro",
   "desc": "Oral birth control pills.",
@@ -35,6 +71,42 @@
   "page": "https://commons.wikimedia.org/wiki/File:Opened_Oral_Birth_Control.jpg",
   "remoto": true,
   "via": "lead",
+  "w": 1200
+ },
+ "farmac-aspirina-para-prevenir-la-p": {
+  "artist": "Ragesoss",
+  "desc": "Generic regular strength enteric coated 325mg aspirin tablets, distributed by Target Corporation.  The orange tablets are imprinted in black with \"L429\".",
+  "file": "Regular strength enteric coated aspirin tablets.jpg",
+  "h": 800,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Regular_strength_enteric_coated_aspirin_tablets.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "farmac-estrogenos-y-progestagenos-": {
+  "artist": "Vack Xu",
+  "desc": "Two boxes of estradiol patches with different brands sold in Australia",
+  "file": "Estradiol Patch Australia.jpg",
+  "h": 1015,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Estradiol_Patch_Australia.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "farmac-gonadotropinas": {
+  "artist": "Fan QR, Hendrickson WA",
+  "desc": "Crystal Structure of Human Follicle Stimulating Hormone Complexed with its Receptor\nGreen: Glycoprotein hormones alpha chain, Gene name: CGA\nBrown: Follitropin subunit beta, Gene names: FSHB\nBlue: Fol",
+  "file": "Human Follicle Stimulating Hormone Complexed with its Receptor 1XWD.png",
+  "h": 1263,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Human_Follicle_Stimulating_Hormone_Complexed_with_its_Receptor_1XWD.png",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "farmac-inhibidores-de-parp": {
@@ -49,6 +121,30 @@
   "via": "lead",
   "w": 1200
  },
+ "farmac-letrozol-y-citrato-de-clomi": {
+  "artist": "MarinaVladivostok",
+  "desc": "Ball-and-stick model of clomifene molecule. The structure is taken from ChemSpider. ID 2698",
+  "file": "Clomifene ball-and-stick.png",
+  "h": 851,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Clomifene_ball-and-stick.png",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "farmac-oxitocina-y-carbetocina": {
+  "artist": "Ben Mills",
+  "desc": "Ball-and-stick model of an oxytocin molecule, C43H66N12O12S2, as found in solution by NMR. The structure was reported in PNAS (2013) 110, 21183–21188 and PDB entry 2MGO.\nColour code:\n\n  Carbon, C: gre",
+  "file": "Oxytocin-from-NMR-soln-3D-bs-17.png",
+  "h": 965,
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Oxytocin-from-NMR-soln-3D-bs-17.png",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
  "farmac-sulfato-de-magnesio": {
   "artist": "Smokefoot",
   "desc": "structure of magnesium hexahydrate, sulfate",
@@ -59,6 +155,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:Mgaq6SO4.svg",
   "remoto": true,
   "via": "lead",
+  "w": 1200
+ },
+ "farmac-tamoxifeno-e-inhibidores-de": {
+  "artist": "Ben Mills",
+  "desc": "Space-filling model of the tamoxifen molecule, as found in the solid state. X-ray diffraction data from G. Precigoux, C. Courseille, S. Geoffre et M. Hospital (1979). \"[p-(Diméthylamino-2 éthoxy)phény",
+  "file": "Tamoxifen-3D-vdW.png",
+  "h": 1660,
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Tamoxifen-3D-vdW.png",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "gineco-adenomiosis": {
@@ -107,6 +215,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:Vaginal_candidiasis,_Gram_stain.jpg",
   "remoto": true,
   "via": "lead",
+  "w": 1200
+ },
+ "gineco-ciclo-menstrual-normal": {
+  "artist": "Drawn by Dharani Kalidasan MSc and modified by Jerilynn C. Prior BA, MD, FRCPC",
+  "desc": "This diagram shows the percentage increases in both estradiol and progesterone serum levels across the menstrual cycle. Both hormone levels rise from their low levels during menstruation (early follic",
+  "file": "Estradiol and progesterone % changes across the menstrual cycle.tif",
+  "h": 741,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Estradiol_and_progesterone_%25_changes_across_the_menstrual_cycle.tif",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "gineco-clamidia": {
@@ -169,6 +289,18 @@
   "via": "lead",
   "w": 1200
  },
+ "gineco-endometriosis": {
+  "artist": "Mikael Häggström",
+  "desc": "Vaginal ultrasonography at the right ovary of a 41 year old woman with endometriosis as confirmed by laparoscopy. It shows a 67 x 40 mm \"endometrioma\" as distinguished from other types of ovarian cyst",
+  "file": "Endometrioma.jpg",
+  "h": 975,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Endometrioma.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
  "gineco-enfermedad-inflamatoria-pel": {
   "artist": "BruceBlaus",
   "desc": "Typical Sites for Pelvic Inflammatory Disease. See a related animation of this medical topic.",
@@ -179,6 +311,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:Blausen_0732_PID-Sites.png",
   "remoto": true,
   "via": "lead",
+  "w": 1200
+ },
+ "gineco-fistulas-urogenitales": {
+  "artist": "Flickr user gigi4791",
+  "desc": "The Addis Abeba Fistula Hospital, a hospital in Addis Ababa specialized in the treatment of vaginal fistulas, a condition which results from birth-related complications and which has severe implicatio",
+  "file": "Addis Ababa Fistula Hospital - from Flickr 159817756.jpg",
+  "h": 900,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Addis_Ababa_Fistula_Hospital_-_from_Flickr_159817756.jpg",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "gineco-gonorrea": {
@@ -193,6 +337,18 @@
   "via": "lead",
   "w": 1200
  },
+ "gineco-herpes-genital": {
+  "artist": "CDC/ Dr. Fred Murphy",
+  "desc": "This negatively-stained transmission electron micrograph (TEM) revealed the presence of numerous herpes simplex virions, members of the Herpesviridae virus family. There are two strains of the herpes ",
+  "file": "Herpes simplex virions, TEM.jpg",
+  "h": 1404,
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Herpes_simplex_virions,_TEM.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
  "gineco-hiperplasia-endometrial": {
   "artist": "Nephron",
   "desc": "Low magnification micrograph of simple endometrial hyperplasia without nuclear atypia. H&E stain. Endometrial biopsy. Histomorphologic features: Normal gland-to-stroma ratio (~1:3). Proliferating pseu",
@@ -205,6 +361,30 @@
   "via": "lead",
   "w": 1200
  },
+ "gineco-hiperprolactinemia": {
+  "artist": "Yakafaucon",
+  "desc": "Resonancia mágnética nuclear de la cabeza, visión lateral. La flecha indica la posición de un microadenoma de hipófisis.",
+  "file": "Adenome hypophyse esp.jpg",
+  "h": 941,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Adenome_hypophyse_esp.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "gineco-incontinencia-urinaria-de-e": {
+  "artist": "Openstax",
+  "desc": "Caption: The perineum muscles play roles in urination in both sexes, ejaculation in men, and vaginal contraction in women. URL: https://cnx.org/contents/FPtK1zmh@8.108:b3YG6PIp@6/Axial-Muscles-of-the-",
+  "file": "1116 Muscle of the Female Perineum.png",
+  "h": 987,
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1116_Muscle_of_the_Female_Perineum.png",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
  "gineco-infeccion-por-vph": {
   "artist": "Deposition authors: Bishop, B., Dasgupta, J., Chen, X.S.; visualization author: User:Astrojan",
   "desc": "Major capsid protein L1 pentamer, Human papillomavirus 11",
@@ -215,6 +395,54 @@
   "page": "https://commons.wikimedia.org/wiki/File:2r5k.jpg",
   "remoto": true,
   "via": "lead",
+  "w": 1200
+ },
+ "gineco-insuficiencia-ovarica-prema": {
+  "artist": "Ed Uthman from Houston, TX, USA",
+  "desc": "Graafian Follicle, Human Ovary\n\nPathological and histological images courtesy of Ed Uthman at flickr.",
+  "file": "Graafian Follicle, Human Ovary (3595010317).jpg",
+  "h": 998,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Graafian_Follicle,_Human_Ovary_(3595010317).jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "gineco-lesiones-intraepiteliales-c": {
+  "artist": "Ed Uthman from Houston, TX, USA",
+  "desc": "This LEEP cone conveniently shows the spectrum from normal, to borderline koilocytosis, to low-grade SIL, to high-grade SIL, all in one field.\n\nPathological and histological images courtesy of Ed Uthm",
+  "file": "Spectrum of SIL Cervical Dysplasia (4445758838).jpg",
+  "h": 480,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Spectrum_of_SIL_Cervical_Dysplasia_(4445758838).jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "gineco-liquen-escleroso-vulvar": {
+  "artist": "Ed Uthman from Houston, TX, USA",
+  "desc": "Lichen Sclerosus, Atrophic\n\nPathological and histological images courtesy of Ed Uthman at flickr.",
+  "file": "Lichen Sclerosus, Atrophic (3704077045).jpg",
+  "h": 801,
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lichen_Sclerosus,_Atrophic_(3704077045).jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "gineco-malformaciones-mullerianas": {
+  "artist": "Sciencia58",
+  "desc": "Fehlbildungen der Gebärmutter: zweihörnige Gebärmutter mit einem Gebärmutterhals und zweihörnige Gebärmutter mit zwei Gebärmutterhälsen.",
+  "file": "Uterus bicornis 1.png",
+  "h": 923,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Uterus_bicornis_1.png",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "gineco-miomas-uterinos": {
@@ -239,6 +467,30 @@
   "page": "https://commons.wikimedia.org/wiki/File:Campaign_road_sign_against_female_genital_mutilation_(cropped)_2.jpg",
   "remoto": true,
   "via": "lead",
+  "w": 1200
+ },
+ "gineco-polipos-endometriales": {
+  "artist": "Drhan9394",
+  "desc": "Endometrial polyp",
+  "file": "Endometrial polyp.png",
+  "h": 864,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Endometrial_polyp.png",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "gineco-predisposicion-hereditaria-": {
+  "artist": "Kuebi = Armin Kübelbeck",
+  "desc": "BRCA1-Gene located on chromosome 17. English version",
+  "file": "BRCA1 en.png",
+  "h": 1444,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:BRCA1_en.png",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "gineco-quistes-ovaricos": {
@@ -275,6 +527,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:Treponema_pallidum_Bacteria_(Syphilis)_(cropped).jpg",
   "remoto": true,
   "via": "lead",
+  "w": 1200
+ },
+ "gineco-sindrome-de-lynch-y-cancer-": {
+  "artist": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.Consent note: Consent from the patient or patient's relatives is regarded as redundant, because ",
+  "desc": "Immunohistochemistry of indeterminate expression of MSH-6 in a case of colon adenocarcinoma. It is defined as more than 0% but less than 10% nuclear expression.[1]\nReference:\n\n\n\n↑  (2019). \"Screening ",
+  "file": "Immunohistochemistry of indeterminate expression of MSH-6.jpg",
+  "h": 980,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Immunohistochemistry_of_indeterminate_expression_of_MSH-6.jpg",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "gineco-sindrome-de-ovario-poliquis": {
@@ -325,6 +589,18 @@
   "via": "lead",
   "w": 1200
  },
+ "gineco-tumores-borderline-de-ovari": {
+  "artist": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.Consent note: Consent from the patient or patient's relatives is regarded as redundant, because ",
+  "desc": "Histopathology of the typical features of an ovarian serous borderline tumor: Hierarchical branching, exfoliated cell clusters, calcifications, up to moderate atypia, and pseudostratified, crowded epi",
+  "file": "Histopathology of ovarian serous borderline tumor.jpg",
+  "h": 828,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Histopathology_of_ovarian_serous_borderline_tumor.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
  "gineco-vaginosis-bacteriana": {
   "artist": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: None Mikael Häggström, M.D.Consent note: Consent from the patient or patient's relatives is regarded as redundant, because o",
   "desc": "Vaginal squamous cell with normal vaginal flora versus bacterial vaginosis on Pap stain. Normal vaginal flora (left) is predominantly rod-shaped Lactobacilli whereas in bacterial vaginosis (right) the",
@@ -349,6 +625,30 @@
   "via": "lead",
   "w": 1200
  },
+ "histor-el-vph-y-la-vacuna-contra-e": {
+  "artist": "Aveaoz",
+  "desc": "Box of the Gardasil 9 vaccine.",
+  "file": "HPV Vaccine Gardasil 9 box.jpg",
+  "h": 800,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:HPV_Vaccine_Gardasil_9_box.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "histor-historia-de-la-cesarea": {
+  "artist": "Wikimedia Commons",
+  "desc": "Anatomical engraving of caesarian.\n\nWellcome Images",
+  "file": "Anatomes Caspari Bavhini Basil, liber Primus Wellcome L0029734.jpg",
+  "h": 1718,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anatomes_Caspari_Bavhini_Basil,_liber_Primus_Wellcome_L0029734.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
  "histor-la-anestesia-en-el-parto": {
   "artist": "User:Ravedave",
   "desc": "An Epidural performed for childbirth.",
@@ -371,6 +671,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:High-grade_squamous_intraepithelial_lesion.jpg",
   "remoto": true,
   "via": "lead",
+  "w": 1200
+ },
+ "histor-la-ecografia-obstetrica": {
+  "artist": "Ptrump16",
+  "desc": "Polaroid instant photograph of the screen of a medical ultrasound machine displaying an obstetric ultrasound of a human fetus taken in 1985. \nPrior to widespread use of digital picture archiving (PACS",
+  "file": "Obstetric Ultrasound Polaroid Photograph 1985.jpg",
+  "h": 956,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Obstetric_Ultrasound_Polaroid_Photograph_1985.jpg",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "histor-la-fiebre-puerperal-y-el-la": {
@@ -433,6 +745,18 @@
   "remoto": true,
   "source": "Unsplash",
   "via": "unsplash",
+  "w": 1200
+ },
+ "obstet-anemia-en-el-embarazo": {
+  "artist": "Roberto J. Galindo",
+  "desc": "Blood smear of a patient with Iron deficiency anemia at 40x enhancement",
+  "file": "AnemiaFrote.jpg",
+  "h": 900,
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:AnemiaFrote.jpg",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "obstet-anomalias-congenitas": {
@@ -507,6 +831,18 @@
   "via": "lead",
   "w": 1200
  },
+ "obstet-espectro-de-acretismo-place": {
+  "artist": "JLab Animation",
+  "desc": "3D medical illustration of the placenta accreta spectrum: side view of a pregnant uterus where the placenta grows abnormally deep into the uterine wall near the cervix.",
+  "file": "Placenta accreta spectrum, placenta invading the uterine wall, 3D illustration, JLab Animation.png",
+  "h": 675,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Placenta_accreta_spectrum,_placenta_invading_the_uterine_wall,_3D_illustration,_JLab_Animation.png",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
  "obstet-estreptococo-del-grupo-b": {
   "artist": "CDC",
   "desc": "Streptococcus agalactiae- Gram stain",
@@ -567,6 +903,30 @@
   "via": "lead",
   "w": 1200
  },
+ "obstet-infecciones-congenitas": {
+  "artist": "Wikimedia Commons",
+  "desc": "",
+  "file": "Toxoplasma gondii.jpg",
+  "h": 1200,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Toxoplasma_gondii.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "obstet-inicio-y-fases-del-parto": {
+  "artist": "OpenStax College",
+  "desc": "Illustration from Anatomy &amp; Physiology, Connexions Web site. http://cnx.org/content/col11496/1.6/, Jun 19, 2013.",
+  "file": "2920 Stages of Childbirth-02.jpg",
+  "h": 1878,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2920_Stages_of_Childbirth-02.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
  "obstet-lactancia-materna": {
   "artist": "Dave Clubb",
   "desc": "",
@@ -590,6 +950,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:A_mother_dies_and_is_taken_by_angels_as_her_new-born_child_is_taken_away,_A_grave_from_1863_in_Striesener_Friedhof_in_Dresden.jpg",
   "remoto": true,
   "via": "lead",
+  "w": 1200
+ },
+ "obstet-presentacion-de-nalgas-y-ve": {
+  "artist": "Wikimedia Commons",
+  "desc": "Obstetrics: Breech presentation\n\nRare Books\nKeywords: Childbirth; Child Labour; Parturition; Obstetrics; Hermann Friedrich Kilian",
+  "file": "Obstetrics; Breech presentation Wellcome L0033444.jpg",
+  "h": 910,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Obstetrics;_Breech_presentation_Wellcome_L0033444.jpg",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "obstet-primera-visita-prenatal": {
@@ -643,6 +1015,18 @@
   "via": "unsplash",
   "w": 1200
  },
+ "obstet-tiroides-y-embarazo": {
+  "artist": "Bhavya akula",
+  "desc": "microscopic view of thyroid gland with H&amp;E stain",
+  "file": "Histology of Thyroid gland.jpg",
+  "h": 1213,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Histology_of_Thyroid_gland.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
  "obstet-vacunacion-durante-el-embar": {
   "artist": "Sandra Rugio",
   "desc": "Woman receiving rubella vaccination, School of Public Health of the State of Minas Gerais (ESP-MG), Brazil",
@@ -677,6 +1061,18 @@
   "page": "https://commons.wikimedia.org/wiki/File:Dr_Catherine_Hamlin_(cropped).jpg",
   "remoto": true,
   "via": "lead",
+  "w": 1200
+ },
+ "person-george-papanicolaou": {
+  "artist": "Unknown authorUnknown author",
+  "desc": "George N. Papanikolaou, anatomy lesson",
+  "file": "Gnpapanikolaou.jpg",
+  "h": 1674,
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Gnpapanikolaou.jpg",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "person-gregory-pincus-y-la-pildora": {
@@ -727,6 +1123,18 @@
   "via": "lead",
   "w": 1200
  },
+ "person-james-young-simpson": {
+  "artist": "Wikimedia Commons",
+  "desc": "Sir James Young Simpson. Photograph.\n\nIconographic Collections\nKeywords: portrait photographs",
+  "file": "Sir James Young Simpson. Photograph. Wellcome V0028522.jpg",
+  "h": 1919,
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sir_James_Young_Simpson._Photograph._Wellcome_V0028522.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
  "person-la-familia-chamberlen-y-el-": {
   "artist": "McLeod",
   "desc": "William Smellie (1697-1763): A Sett of Anatomical Tables with Explanations and an Abridgement of the Practice of Midwifery, 1754.",
@@ -773,6 +1181,30 @@
   "page": "https://commons.wikimedia.org/wiki/File:Trotula_of_Salerno.jpg",
   "remoto": true,
   "via": "lead",
+  "w": 1200
+ },
+ "person-virginia-apgar": {
+  "artist": "World Journal Tribune photo by Al Ravenna",
+  "desc": "Dr. Virginia Apgar,  standing, facing right, examining baby with stethoscope.",
+  "file": "Virginia Apgar bei der Untersuchung eines Neugeborenen.jpg",
+  "h": 1448,
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Virginia_Apgar_bei_der_Untersuchung_eines_Neugeborenen.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "portada-cesarea-medieval": {
+  "artist": "Autor anónimo (miniatura medieval)",
+  "desc": "",
+  "file": "Caesarean section. Miniature. Faits de Romains (Acts of Romans) Chronicles the life of Julius Caesar. Medival Work. 1213-1214..png",
+  "h": 1520,
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Caesarean_section._Miniature._Faits_de_Romains_(Acts_of_Romans)_Chronicles_the_life_of_Julius_Caesar._Medival_Work._1213-1214..png",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "prueba-amniocentesis": {
@@ -835,6 +1267,42 @@
   "via": "lead",
   "w": 1200
  },
+ "prueba-citologia-cervical-y-prueba": {
+  "artist": "No machine-readable author provided. Cagliostro~commonswiki assumed (based on copyright claims).",
+  "desc": "author: cagliostro\n\npap test: normal cervicovaginal cytology (pap smear)",
+  "file": "Pap test wnl.jpg",
+  "h": 913,
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Pap_test_wnl.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "prueba-colposcopia": {
+  "artist": "S. Kellam",
+  "desc": "Image of Colposcope",
+  "file": "Colposcope.jpg",
+  "h": 1642,
+  "license": "Public domain",
+  "license_url": "",
+  "page": "https://commons.wikimedia.org/wiki/File:Colposcope.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "prueba-doppler-obstetrico": {
+  "artist": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copy",
+  "desc": "Ultrasound image of  human placenta and umbilical cord (colour Doppler rendering) with central cord insertion and three umbilical vessels, at 20 weeks of pregnancy.",
+  "file": "Human placenta umbilical cord Ultrasound by Dr. W. Moroder.jpg",
+  "h": 904,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Human_placenta_umbilical_cord_Ultrasound_by_Dr._W._Moroder.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
  "prueba-ecografia-obstetrica-del-pr": {
   "artist": "Volodymyr Hryshchenko",
   "desc": "",
@@ -858,6 +1326,30 @@
   "page": "https://commons.wikimedia.org/wiki/File:Transvaginal_ultrasonography_device.png",
   "remoto": true,
   "via": "lead",
+  "w": 1200
+ },
+ "prueba-estudio-de-permeabilidad-tu": {
+  "artist": "Jmarchn",
+  "desc": "Normal hysterosalpingography, 30-years-old woman.",
+  "file": "Hysterosalpingography Normal.png",
+  "h": 1036,
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hysterosalpingography_Normal.png",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "prueba-histeroscopia-diagnostica": {
+  "artist": "BruceBlaus",
+  "desc": "Hysteroscopy. This image was donated by Blausen Medical. Please visit our website to see more medical illustrations and animations.",
+  "file": "Hysteroscopy.png",
+  "h": 927,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hysteroscopy.png",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "prueba-seminograma": {
@@ -895,6 +1387,30 @@
   "page": "https://commons.wikimedia.org/wiki/File:Mirena_IUD_with_hand.jpg",
   "remoto": true,
   "via": "lead",
+  "w": 1200
+ },
+ "salud--donacion-de-gametos": {
+  "artist": "ZEISS Microscopy from Germany",
+  "desc": "Human oocyte with Zona pellucida, in vitro fertilization (IVF) and assisted reproductive technology (ART) with ZEISS Axio Vert.A1 and PlasDIC contrasting method www.zeiss.com/axiovert\n\nImages donated ",
+  "file": "Oocyte with Zona pellucida (27771482282).jpg",
+  "h": 951,
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Oocyte_with_Zona_pellucida_(27771482282).jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "salud--factor-masculino-y-coordina": {
+  "artist": "Prof. Ideal",
+  "desc": "human sperm under microscope",
+  "file": "Human sperm under microscope.jpg",
+  "h": 900,
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Human_sperm_under_microscope.jpg",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "salud--factor-tubarico": {
@@ -1016,6 +1532,54 @@
   "remoto": true,
   "source": "Unsplash",
   "via": "unsplash",
+  "w": 1200
+ },
+ "tratam-cirugia-robotica-en-ginecol": {
+  "artist": "Alvarogarciamd",
+  "desc": "Xi",
+  "file": "New Da Vinci Xi.jpg",
+  "h": 900,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:New_Da_Vinci_Xi.jpg",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "tratam-conizacion": {
+  "artist": "BruceBlaus",
+  "desc": "A medical illustration depicting the loop electrosurgical excision procedure (LEEP).",
+  "file": "LEEP.png",
+  "h": 900,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:LEEP.png",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "tratam-embolizacion-de-miomas": {
+  "artist": "JLab Animation",
+  "desc": "3D medical illustration of uterine fibroids (yellow) in the uterus and the uterine arteries (red) that supply them, as treated by uterine artery embolization.",
+  "file": "Uterine fibroids and uterine arteries before embolization, 3D illustration, JLab Animation.png",
+  "h": 675,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Uterine_fibroids_and_uterine_arteries_before_embolization,_3D_illustration,_JLab_Animation.png",
+  "remoto": true,
+  "via": "search-srv",
+  "w": 1200
+ },
+ "tratam-legrado-y-aspiracion-uterin": {
+  "artist": "FamPlanMD08",
+  "desc": "single-use disposable 60 mL double-valve manual vacuum aspirator",
+  "file": "Manual vacuum aspirator.jpg",
+  "h": 1600,
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Manual_vacuum_aspirator.jpg",
+  "remoto": true,
+  "via": "search-srv",
   "w": 1200
  },
  "tratam-reproduccion-asistida": {
