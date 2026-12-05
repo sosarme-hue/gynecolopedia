@@ -204,7 +204,7 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
     if lang == "en" and not sections_links:
         sections_links = "".join(f'<a href="{r}{es[0]}/" hreflang="es">{esc(en[1])} <small>(ES)</small></a>' for es, en in zip(SECTIONS["es"], SECTIONS["en"])) + "".join(f'<a href="{r}{es}/" hreflang="es">{esc(n)} <small>(ES)</small></a>' for (es, _), (_, n) in zip(EXTRA["es"], EXTRA["en"]))
     proj_links = "".join(f'<a href="{base}{u}/">{esc(n)}</a>' for u, n in PROJECT[lang])
-    net_links = "".join(f'<a href="{u}" rel="noopener">{n}</a>' for n, u in NETWORK if n in NET_CERCA) + ('<a href="https://medpedia.net" rel="noopener">Toda la red →</a>' if lang == "es" else '<a href="https://medpedia.net" rel="noopener">The whole network →</a>')
+    net_links = "".join(f'<a href="{u}" rel="noopener">{n}</a>' for n, u in NETWORK)
     rss = f'<link rel="alternate" type="application/rss+xml" title="{NAME}" href="{base}blog/feed.xml">' if "blog" in avail(lang) else ""
     noindex = '<meta name="robots" content="noindex">' if path.endswith("404.html") or path in ("buscar/", "en/search/") else ""
     canon = "" if path.endswith("404.html") else f'<link rel="canonical" href="{url}">'
