@@ -124,7 +124,7 @@ Consulta pronto si tras tomar la anticoncepción de urgencia tienes un retraso d
 ## Fuentes
 
 1. Faculty of Sexual and Reproductive Healthcare (FSRH, hoy College of Sexual and Reproductive Healthcare). [FSRH Guideline: Emergency Contraception (marzo de 2017, modificada en diciembre de 2020 y julio de 2023)](https://cosrh.org/Common/Uploaded%20files/documents/fsrh-guideline-emergency-contraception03dec2020-amendedjuly2023-11jul.pdf).
-2. Nguyen AT, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(3):1-77.
+2. Curtis KM, Nguyen AT, Tepper NK, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(3):1-77.
 3. Nguyen AT, et al. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(4):1-126.
 4. Glasier AF, et al. Ulipristal acetate versus levonorgestrel for emergency contraception: a randomised non-inferiority trial and meta-analysis. *Lancet*. 2010;375:555-62.
 5. Turok DK, et al. Levonorgestrel vs. copper intrauterine devices for emergency contraception. *N Engl J Med*. 2021;384:335-44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33503342/).

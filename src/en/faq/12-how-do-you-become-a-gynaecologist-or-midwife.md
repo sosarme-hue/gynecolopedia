@@ -11,7 +11,7 @@ rel: historia/las-parteras-y-la-historia-de-la-matroneria, guias/sego-y-sus-prot
 **In brief**
 
 - **Short answer:** In Spain, a **gynaecologist** takes a degree in Medicine (6 years), passes the national **MIR** exam and completes **4 years** of residency in Obstetrics and Gynaecology. A **midwife** takes a degree in Nursing (4 years), passes the **EIR** exam and completes **2 years** of residency in Obstetric-Gynaecological Nursing. In the UK, midwifery is usually a 3-year degree and obstetrics and gynaecology specialty training lasts 7 years after the Foundation Programme.
-- **Training places:** In the 2025-26 round, the Spanish Ministry of Health offered **477 midwifery places**; for 2026-27, **482** (exam on 23 January 2027).
+- **Training places:** The Spanish Ministry of Health sets the Specialised Health Training offer each year in the Official State Gazette (BOE); recent rounds have offered several hundred midwifery places a year.
 - **Who does what:** Midwives care for normal pregnancy, birth and the postnatal period and much of sexual and reproductive health; obstetricians and gynaecologists also diagnose and treat disease, operate and manage high-risk pregnancies.
 - **Key point:** These are complementary professions that work as a team, with the woman at the centre.
 
@@ -33,14 +33,14 @@ In Spain both professions are trained through a **residency system**: after the 
 ### Obstetrics and gynaecology
 
 1. **Degree in Medicine** (6 years) at a Spanish university, or a recognised equivalent.
-2. **MIR exam**: a multiple-choice test which, together with the academic record, gives a ranking number used to choose a post. The 2026-27 Specialised Health Training round offers **12,850 places** in total, **9,676** of them for Medicine, shared among all specialties.
+2. **MIR exam**: a multiple-choice test which, together with the academic record, gives a ranking number used to choose a post. Each annual Specialised Health Training round (BOE) offers several thousand places for Medicine, shared among all specialties; the exact figures change every year.
 3. **Four-year residency** rotating through the labour ward, emergencies, ultrasound, high-risk pregnancy clinics, general gynaecology, pelvic floor, gynaecological oncology, breast and reproductive medicine, with **on-call shifts** and a resident's logbook.
 4. **Specialist**: many then train further in a particular area (maternal-fetal medicine, reproductive medicine, gynaecological oncology, endoscopic surgery, urogynaecology) through master's degrees, placements or fellowships.
 
 ### Midwifery
 
 1. **Degree in Nursing** (4 years).
-2. **EIR exam**: the 2026-27 round offers **2,341 places** in nursing specialties, **482** of them in midwifery.
+2. **EIR exam**: each round offers around two thousand places in nursing specialties, with midwifery among those with the most places; check the exact figure in the BOE call.
 3. **Two-year residency** split between hospital (labour ward, postnatal ward, emergencies) and primary care. Programmes require a minimum number of births attended and antenatal checks, in line with European Directive 2005/36/EC on the recognition of professional qualifications.
 4. **Specialist**: the qualification allows practice throughout the European Union.
 

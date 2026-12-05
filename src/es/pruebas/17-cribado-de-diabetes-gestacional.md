@@ -10,7 +10,7 @@ rel: obstetricia/diabetes-gestacional, tratamientos/tratamiento-de-la-diabetes-g
 ---
 **En resumen**
 
-- **Para qué sirve:** Detectar la [diabetes gestacional](../../obstetricia/diabetes-gestacional/), una elevación de la glucosa que aparece en el embarazo y aumenta el riesgo de bebé grande, parto difícil, preeclampsia y diabetes futura. Según la OMS (2025), la hiperglucemia afecta a cerca de **una de cada seis gestaciones** en el mundo.
+- **Para qué sirve:** Detectar la [diabetes gestacional](../../obstetricia/diabetes-gestacional/), una elevación de la glucosa que aparece en el embarazo y aumenta el riesgo de bebé grande, parto difícil, preeclampsia y diabetes futura. Según estimaciones de la Federación Internacional de Diabetes recogidas por la OMS, la hiperglucemia afecta a cerca de **una de cada seis gestaciones** en el mundo.
 - **Cómo se hace:** Con análisis de sangre tras beber una solución de glucosa. En España se usa casi siempre la **estrategia en dos pasos**: test de O'Sullivan (50 g) y, si sale alterado, sobrecarga oral con 100 g. Otros países usan una sola sobrecarga con 75 g.
 - **Qué significa el resultado:** Un O'Sullivan alterado **no es un diagnóstico**; lo confirma o descarta la sobrecarga. El diagnóstico abre la puerta a un tratamiento eficaz, casi siempre con dieta y ejercicio.
 - **Limitaciones:** No hay un umbral universal: según el criterio usado, el número de mujeres diagnosticadas puede duplicarse. Las náuseas o vómitos con la bebida y la cirugía bariátrica previa dificultan la prueba.
@@ -125,8 +125,8 @@ Tras el parto la glucosa suele normalizarse, pero el riesgo de **diabetes tipo 2
 
 ## Fuentes
 
-1. World Health Organization. *Recommendations on the care of women with diabetes during pregnancy*. Ginebra: OMS; 14 de noviembre de 2025.
-2. American Diabetes Association Professional Practice Committee. Management of diabetes in pregnancy: *Standards of Care in Diabetes—2026*. *Diabetes Care*. 2026;49(Suppl 1).
+1. World Health Organization. *Recommendations on the care of women with diabetes during pregnancy*. Ginebra: OMS; noviembre de 2025.
+2. American Diabetes Association Professional Practice Committee. 15. Management of diabetes in pregnancy: *Standards of Care in Diabetes—2026*. *Diabetes Care*. 2026;49(Suppl 1).
 3. Grupo Español de Diabetes y Embarazo (GEDE), SED, SEGO. [Diabetes mellitus y embarazo. Guía de práctica clínica actualizada 2020](https://www.sediabetes.org/wp-content/uploads/GUIA-DIABETES-MELLITUS-Y-EMBARAZO.Nov-2020_V1.pdf).
 4. NICE. [Diabetes in pregnancy: management from preconception to the postnatal period (NG3)](https://www.nice.org.uk/guidance/ng3). 2015, actualizada en 2020.
 5. HAPO Study Cooperative Research Group. Hyperglycemia and adverse pregnancy outcomes. *N Engl J Med*. 2008;358(19):1991-2002.

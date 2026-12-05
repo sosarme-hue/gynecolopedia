@@ -30,7 +30,7 @@ Two concepts should be kept apart:
 
 - Fertility begins to decline gradually from about 30-32, faster after 35 and sharply after 40. The average age at menopause in Europe is around 51, but fertility usually ends about 10 years earlier.
 - [Premature ovarian insufficiency](../../ginecologia/insuficiencia-ovarica-prematura/) (loss of ovarian function before 40) affects about 1-3.5% of women according to recent estimates.
-- According to the [2023 Spanish Fertility Society registry](https://www.sefertilidad.net/), **65,805 eggs** were frozen for fertility preservation in Spain, 13% more than in 2022, reflecting concern about age and reserve. In the UK, the HFEA has also reported steady growth in egg freezing.
+- According to the [2023 Spanish Fertility Society registry](https://www.sefertilidad.net/), egg freezing for fertility preservation in Spain keeps growing every year, reflecting concern about age and reserve. In the UK, the HFEA has also reported steady growth in egg freezing.
 
 ## Causes of low reserve
 
@@ -118,7 +118,7 @@ Seek advice if you are under 40 and your periods become irregular or stop for mo
 ## Sources
 
 1. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility](https://www.who.int/publications/i/item/B09599). Geneva: WHO; 2025.
-2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026;41(1):25-38. doi:10.1093/humrep/deaf212.
+2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026.
 3. ESHRE Reproductive Endocrinology Guideline Group. [Ovarian stimulation for IVF/ICSI: guideline update 2025](https://www.eshre.eu/Guidelines-and-Legal/Guidelines). ESHRE; November 2025.
 4. Practice Committee of the American Society for Reproductive Medicine. Testing and interpreting measures of ovarian reserve: a committee opinion. *Fertil Steril*. 2020;114(6):1151-7.
 5. Steiner AZ, et al. Association between biomarkers of ovarian reserve and infertility among older women of reproductive age. *JAMA*. 2017;318(14):1367-76.

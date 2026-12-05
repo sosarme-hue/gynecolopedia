@@ -11,7 +11,7 @@ rel: ginecologia/dismenorrea, ginecologia/endometriosis, ginecologia/adenomiosis
 **In brief**
 
 - **Short answer:** Period discomfort is common; pain bad enough to limit your life is not. It can be treated, and sometimes it hides a cause such as endometriosis.
-- **How common it is:** around 71% of young women report period pain (meta-analysis of 70 countries, *Pain*, 2026), and many miss school or work because of it.
+- **How common it is:** around 71% of young women report period pain (meta-analysis by Armour et al., 2019; a worldwide meta-analysis published in *Pain* in 2026 confirms it is very common), and many miss school or work because of it.
 - **How it is assessed:** with a careful history and, if needed, an examination and an [ultrasound scan](../../pruebas/ecografia-transvaginal/). The NICE endometriosis guideline (updated in 2024) asks clinicians to suspect endometriosis when period pain affects daily activities.
 - **What helps:** anti-inflammatories started as the pain begins, local heat, exercise and hormonal contraception; if these are not enough, the cause should be looked for.
 

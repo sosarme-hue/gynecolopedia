@@ -66,7 +66,7 @@ La **OMS (2025)** sugiere, en mujeres con sospecha de enfermedad tubárica, usar
 
 ### Un efecto terapéutico inesperado
 
-Lavar las trompas con contraste puede aumentar ligeramente la probabilidad de embarazo en los meses siguientes. En el ensayo **H2Oh!** (Dreyer y colaboradores, *NEJM* 2017), con 1.119 mujeres, la tasa de embarazo en curso a los 6 meses fue del **39,7 %** con contraste oleoso frente al **29,1 %** con contraste acuoso. El contraste oleoso tiene sus propios riesgos (embolia oleosa, rara; posible efecto sobre el tiroides por el yodo), por lo que su uso se individualiza.
+Lavar las trompas con contraste puede aumentar ligeramente la probabilidad de embarazo en los meses siguientes. En el ensayo **H2Oil** (Dreyer y colaboradores, *NEJM* 2017), con 1.119 mujeres, la tasa de embarazo en curso a los 6 meses fue del **39,7 %** con contraste oleoso frente al **29,1 %** con contraste acuoso. El contraste oleoso tiene sus propios riesgos (embolia oleosa, rara; posible efecto sobre el tiroides por el yodo), por lo que su uso se individualiza.
 
 ## Tratamiento
 
@@ -120,7 +120,7 @@ Si tienes antecedentes de daño tubárico, cirugía de trompas o FIV y una prueb
 ## Fuentes
 
 1. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility](https://www.who.int/publications/i/item/B09599). Ginebra: OMS; 2025.
-2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026;41(1):25-38. doi:10.1093/humrep/deaf212.
+2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026.
 3. Dreyer K, et al. Oil-based or water-based contrast for hysterosalpingography in infertile women. *N Engl J Med*. 2017;376(21):2043-52.
 4. Melo P, et al. Surgical treatment for tubal disease in women due to undergo in vitro fertilisation. *Cochrane Database Syst Rev*. 2020;10:CD002125.
 5. Practice Committee of the American Society for Reproductive Medicine. Role of tubal surgery in the era of assisted reproductive technology: a committee opinion. *Fertil Steril*. 2021;115(5):1143-50.

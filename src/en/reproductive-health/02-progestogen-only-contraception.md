@@ -25,7 +25,7 @@ rel: salud-reproductiva/anticoncepcion-hormonal-combinada, salud-reproductiva/im
 | **Drospirenone pill** | Drospirenone 4 mg | 24 active and 4 inactive tablets | Suppresses ovulation |
 | **"Traditional" pills** | Levonorgestrel, norethisterone or norgestrel | Daily, continuous | Mainly cervical mucus; not marketed in Spain |
 | **[Injection](../inyeccion-anticonceptiva/)** | Medroxyprogesterone acetate | Every 12-13 weeks | Suppresses ovulation |
-| **[Implant](../implantes-anticonceptivos/)** | Etonogestrel | 3 years (5 in the US since 2026) | Suppresses ovulation |
+| **[Implant](../implantes-anticonceptivos/)** | Etonogestrel | 3 years in Europe (the FDA has extended this in the US) | Suppresses ovulation |
 | **[Hormonal IUD](../dispositivos-intrauterinos/)** | Levonorgestrel | 3 to 8 years depending on the device | Local effect on the uterus and mucus |
 
 This entry focuses on the **pills**; the other forms have their own entries. The [hormonal contraceptives](../../farmacos/anticonceptivos-hormonales/) entry reviews the individual drugs.
@@ -113,7 +113,7 @@ With drospirenone, which includes four hormone-free days, the pattern tends to b
 
 1. Faculty of Sexual and Reproductive Healthcare. Progestogen-only pills (August 2022, amended July 2023).
 2. World Health Organization. Medical eligibility criteria for contraceptive use. 6th ed. Geneva: WHO; 2025.
-3. College of Sexual and Reproductive Healthcare. UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). *BMJ Sex Reprod Health*. 2026;52:1-138.
+3. College of Sexual and Reproductive Healthcare. UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). London: CoSRH; 2025.
 4. Nguyen AT, et al. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(4):1-126.
 5. Curtis KM, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(3).
 6. Yonis H, et al. Stroke and myocardial infarction with contemporary hormonal contraception: real-world, nationwide, prospective cohort study. *BMJ*. 2025;388:e082801.

@@ -76,7 +76,7 @@ Estas pautas son **orientativas**: el equipo integra Doppler, edad gestacional, 
 ## Sensibilidad, especificidad y limitaciones
 
 - **En embarazos de riesgo** funciona: una revisión Cochrane (Alfirevic y colaboradores, 2017) mostró que el Doppler umbilical **reduce la mortalidad perinatal** (riesgo relativo 0,71) y se asocia a menos inducciones y cesáreas.
-- **En embarazos de bajo riesgo**, el Doppler sistemático no mejora los resultados (Cochrane, 2015). El ensayo **RATIO37** (*Lancet*, 2024), con más de 11.000 gestantes de bajo riesgo en nueve hospitales de seis países, no demostró que conocer el ICP a las 36-37 semanas y programar el parto si era bajo redujera la mortalidad perinatal.
+- **En embarazos de bajo riesgo**, el Doppler sistemático no mejora los resultados (Cochrane, 2015). El ensayo internacional **RATIO37** (*Lancet*, 2024), con más de 11.000 gestantes de bajo riesgo, no demostró que conocer el ICP a las 36-37 semanas y programar el parto si era bajo redujera la mortalidad perinatal.
 - **Momento del parto en el CIR precoz:** el ensayo **TRUFFLE** (*Lancet*, 2015) apoyó usar los cambios tardíos del ductus venoso, junto con la variabilidad del registro, para decidir el parto entre las semanas 26 y 32. El ensayo TRUFFLE 2, en el CIR tardío, sigue en curso.
 - **Variabilidad:** los índices cambian con la frecuencia cardiaca, los movimientos y la técnica; una medida aislada anómala se repite.
 - **Cribado de preeclampsia:** el IP uterino solo tiene una detección modesta; mejora mucho al combinarlo con la tensión arterial y el PlGF.

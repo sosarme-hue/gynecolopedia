@@ -46,7 +46,7 @@ The report *Trends in maternal mortality 2000 to 2023* (WHO, UNICEF, UNFPA, Worl
 
 - The global ratio in 2023 was **197 per 100,000 live births**, almost three times the **Sustainable Development Goal (SDG 3.1)** target of under **70 per 100,000** by 2030.
 - It has fallen by around **40%** since 2000, but progress has slowed: since 2016 it has dropped by only about 1.5% a year.
-- **Sub-Saharan Africa** accounts for roughly **70%** of deaths, and Central and Southern Asia for almost **17%**. Countries affected by conflict or fragility account for **64%**.
+- **Sub-Saharan Africa** accounts for roughly **70%** of deaths, and Central and Southern Asia for almost **17%**. A large share of deaths occurs in countries affected by conflict or fragility.
 - The authors themselves warn that the figures are not directly comparable with earlier reports because of changes in methods.
 
 ### In the United Kingdom

@@ -21,7 +21,7 @@ Durante mucho tiempo se aconsejó «reposo» a las embarazadas. Hoy sabemos que,
 
 ## Qué beneficios tiene
 
-- **Diabetes gestacional**: un metaanálisis de 2023 con 18 ensayos encontró un riesgo un 34 % menor con ejercicio (RR 0,66); el de la guía canadiense (*BJSM*, 2018) estimó reducciones de alrededor del 40 % en diabetes gestacional, hipertensión gestacional y [preeclampsia](../../obstetricia/preeclampsia-y-eclampsia/). Ver [diabetes gestacional](../../obstetricia/diabetes-gestacional/).
+- **Diabetes gestacional**: un metaanálisis de 2023 con 18 ensayos encontró un riesgo un 34 % menor con ejercicio (RR 0,66); el de la guía canadiense (*BJSM*, 2018) estimó reducciones de alrededor del 40 % en diabetes gestacional, hipertensión gestacional y [preeclampsia](../../obstetricia/preeclampsia-y-eclampsia/). Una metarrevisión de 2024 (*Life*) que reunió las revisiones sistemáticas publicadas llega a la misma conclusión protectora frente a la diabetes gestacional. Ver [diabetes gestacional](../../obstetricia/diabetes-gestacional/).
 - Menor **ganancia excesiva de peso**, mejor forma física y más energía.
 - Menos **síntomas depresivos** durante el embarazo y el posparto (ver [salud mental perinatal](../../obstetricia/salud-mental-perinatal/)).
 - Menos **dolor lumbopélvico** y, con entrenamiento del suelo pélvico, menos incontinencia urinaria.
@@ -66,3 +66,4 @@ Tras un parto sin complicaciones, caminar y los ejercicios de suelo pélvico pue
 4. Davenport MH, Ruchat SM, Poitras VJ, et al. Prenatal exercise for the prevention of gestational diabetes mellitus and hypertensive disorders of pregnancy: a systematic review and meta-analysis. *Br J Sports Med*. 2018;52:1367-1375.
 5. Paulsen y cols. The effects of exercise during pregnancy on gestational diabetes mellitus, preeclampsia, and spontaneous abortion among healthy women: a systematic review and meta-analysis. *Int J Environ Res Public Health*. 2023;20(12):6069.
 6. National Institute for Health and Care Excellence. Pelvic floor dysfunction: prevention and non-surgical management (NG210). Londres: NICE; 2021.
+7. Physical activity during pregnancy and risk of gestational diabetes mellitus: a meta-review. *Life (Basel)*. 2024;14(6):755.

@@ -62,7 +62,7 @@ The main guidelines now agree: treat from **140/90 mmHg** and keep blood pressur
 | **Methyldopa** | Long experience; more drowsiness and effects on mood, avoided after birth |
 | **ACE inhibitors, ARBs, renin inhibitors, routine diuretics** | The first three are **contraindicated** in pregnancy (fetal kidney damage); diuretics are not used routinely |
 
-The UK **Giant PANDA** trial compared nifedipine with labetalol as first-line treatment in more than 2,000 pregnant women; reported results point to comparable effectiveness and safety. Doses are always tailored individually.
+The UK **Giant PANDA** trial compares nifedipine with labetalol as first-line treatment in more than 2,000 pregnant women (protocol published in 2023); until its full results are published, guidelines regard both drugs as first-line options. Doses are always tailored individually.
 
 ### Severe hypertension: an emergency
 

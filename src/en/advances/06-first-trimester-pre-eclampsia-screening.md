@@ -12,7 +12,7 @@ rel: obstetricia/preeclampsia-y-eclampsia, farmacos/aspirina-para-prevenir-la-pr
 
 - **What it is:** A risk calculation at **11 to 14 weeks** that combines the pregnant woman's history with **mean arterial pressure**, **uterine artery Doppler** and a blood marker (**PlGF** or PAPP-A) to estimate the risk of **preterm pre-eclampsia** (before 37 weeks).
 - **What it has shown:** The Fetal Medicine Foundation (FMF) algorithm detects around **75-80% of preterm pre-eclampsia**, compared with about 40% using traditional risk factors (SPREE, 2018); in high-risk women, night-time **aspirin** reduced it by **62%** (ASPRE, *NEJM*, 2017).
-- **Current status:** In Spain, **Order SND/356/2026 of 13 April** added it to the **common services portfolio of the National Health System**. NICE and ACOG still rely on risk factors.
+- **Current status:** In Spain, a 2026 ministerial order added it to the **common services portfolio of the National Health System**. NICE and ACOG still rely on risk factors.
 - **What we still need to know:** The best aspirin dose, when to stop it and whether screening reduces deaths on a large scale.
 
 ## What it is and why it matters
@@ -54,7 +54,7 @@ More on the drug in [aspirin to prevent pre-eclampsia](../../farmacos/aspirina-p
 
 ## Current status
 
-- **Spain**: **Order SND/356/2026 of 13 April** included first-trimester pre-eclampsia screening in the common portfolio of the Spanish National Health System. According to the Ministry of Health, it will be offered to all pregnant women at their first antenatal visit with a combined test (PlGF or PAPP-A, uterine Doppler and MAP), with a common protocol still to be agreed by the Interterritorial Council. Many hospitals already used it, and the Basque health service (Osakidetza) introduced it as a universal programme in **May 2024**. The protocols of the Spanish Society of Gynaecology and Obstetrics ([SEGO](../../guias/sego-y-sus-protocolos/)) include combined screening.
+- **Spain**: a 2026 ministerial order included first-trimester pre-eclampsia screening in the common portfolio of the Spanish National Health System. According to the Ministry of Health, it will be offered to all pregnant women at their first antenatal visit with a combined test (PlGF or PAPP-A, uterine Doppler and MAP), with a common protocol still to be agreed by the Interterritorial Council. Many hospitals already used it, and the Basque health service (Osakidetza) introduced it as a universal programme in **May 2024**. The protocols of the Spanish Society of Gynaecology and Obstetrics ([SEGO](../../guias/sego-y-sus-protocolos/)) include combined screening.
 - **FIGO** (Poon and colleagues, 2019) and **ISSHP** (Magee and colleagues, 2022) recommend combined first-trimester screening where resources allow, with 150 mg aspirin at night for high-risk women (see [FIGO](../../guias/figo/)).
 - **United Kingdom**: **NICE NG133** (2019, updated 2023) keeps a list of high and moderate risk factors and aspirin 75-150 mg from 12 weeks (see [NICE women's health guidelines](../../guias/guias-nice-de-salud-de-la-mujer/)). A British cost-effectiveness analysis presented in 2025 favoured the FMF method, but NICE has not changed its recommendation.
 - **United States**: ACOG and the USPSTF (2021) recommend aspirin 81 mg from 12 weeks based on risk factors.
@@ -90,7 +90,7 @@ If the risk is high, low-dose aspirin is offered (the regimen is set by the clin
 4. Mendoza M, Bonacina E, Garcia-Manau P, et al. Aspirin discontinuation at 24 to 28 weeks' gestation in pregnancies at high risk of preterm preeclampsia (StopAsp). *JAMA*. 2023;329:542-550.
 5. Poon LC, Shennan A, Hyett JA, et al. The International Federation of Gynecology and Obstetrics (FIGO) initiative on pre-eclampsia: a pragmatic guide for first-trimester screening and prevention. *Int J Gynaecol Obstet*. 2019;145(Suppl 1):1-33.
 6. Magee LA, Brown MA, Hall DR, et al. The 2021 International Society for the Study of Hypertension in Pregnancy classification, diagnosis & management recommendations for international practice. *Pregnancy Hypertens*. 2022;27:148-169.
-7. Ministerio de Sanidad (Spain). Orden SND/356/2026, de 13 de abril (common services portfolio: prenatal screening) and the Prenatal pre-eclampsia screening programme. 2026.
+7. Ministerio de Sanidad (Spain). Update of the SNS common services portfolio (prenatal screening) and the Prenatal pre-eclampsia screening programme. 2026.
 8. Osakidetza-Basque Health Service. First-trimester pre-eclampsia screening programme (started May 2024). 2024.
 9. National Institute for Health and Care Excellence. *Hypertension in pregnancy: diagnosis and management* (NG133). 2019, updated 2023.
 10. US Preventive Services Task Force. Aspirin use to prevent preeclampsia and related morbidity and mortality. *JAMA*. 2021;326:1186-1191.

@@ -50,7 +50,7 @@ Antes de empezar se completa el [estudio de infertilidad](../../salud-reproducti
 4. **Desencadenamiento de la maduración final** («inyección de descarga») con hCG o, en mujeres con riesgo de hiperestimulación, con un **agonista de la GnRH**, unas 36 horas antes de la punción.
 5. **Punción folicular** por vía vaginal con sedación y, después, **apoyo de la fase lútea** con progesterona si se transfiere en fresco.
 
-La **guía de la ESHRE sobre estimulación ovárica para FIV/ICSI, actualizada en noviembre de 2025**, recoge **121 recomendaciones** (46 nuevas) y toma como resultado principal la **tasa acumulada de recién nacido vivo** por ciclo iniciado y como resultado de seguridad el SHO moderado o grave. Mantiene la preferencia por el protocolo con antagonista y, como ya hacía la edición de 2020, no recomienda (o reserva para investigación) muchos «complementos» sin pruebas de beneficio, como la hormona de crecimiento o la DHEA en las bajas respondedoras. NICE, en su nueva guía de fertilidad **NG257 (marzo de 2026)**, que sustituye a la CG156, no formula recomendaciones propias sobre los protocolos de estimulación en FIV y se apoya en la guía de la ESHRE.
+La **guía de la ESHRE sobre estimulación ovárica para FIV/ICSI**, actualizada en 2025, toma como resultado principal la **tasa acumulada de recién nacido vivo** por ciclo iniciado y como resultado de seguridad el SHO moderado o grave. Como la edición anterior (2020), prefiere el protocolo con antagonista y no recomienda (o reserva para investigación) muchos «complementos» sin pruebas de beneficio, como la hormona de crecimiento o la DHEA en las bajas respondedoras. En el Reino Unido, la nueva guía de fertilidad del NICE (**NG257**, 2026) sustituye a la CG156.
 
 ## Eficacia
 
@@ -91,7 +91,7 @@ La reproducción asistida está regulada por la **Ley 14/2006**. La cartera com�
 
 ## Fuentes
 
-1. ESHRE Guideline Group on Ovarian Stimulation. ESHRE guideline: ovarian stimulation for IVF/ICSI: an update in 2025. ESHRE; noviembre de 2025. Publicada en *Hum Reprod*. 2026.
+1. ESHRE Guideline Group on Ovarian Stimulation. ESHRE guideline: ovarian stimulation for IVF/ICSI: an update in 2025. ESHRE; 2025.
 2. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). Londres: NICE; 31 de marzo de 2026.
 3. Practice Committee of the American Society for Reproductive Medicine. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. *Fertil Steril*. 2024;121(2):230-45. doi:10.1016/j.fertnstert.2023.11.013.
 4. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility](https://www.who.int/publications/i/item/B09599). Ginebra: OMS; 2025.

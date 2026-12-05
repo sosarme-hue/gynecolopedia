@@ -23,7 +23,7 @@ El método está estandarizado por el **Manual de laboratorio de la Organizació
 
 ## Por qué importa
 
-La infertilidad es un problema **de la pareja**: el factor masculino participa, solo o junto a un factor femenino, en alrededor de la mitad de los casos, según la guía de la Asociación Europea de Urología (EAU). La guía EAU, actualizada en 2025, recomienda que todo hombre con problemas de fertilidad tenga una **valoración andrológica completa** y que la pareja femenina se estudie **en paralelo**. Lo mismo dice la guía británica NICE de fertilidad (NG257, 2026): el seminograma se pide desde el principio, a la vez que las pruebas de ella (ver [factor masculino y coordinación con andrología](../../salud-reproductiva/factor-masculino-y-coordinacion-con-andrologia/)).
+La infertilidad es un problema **de la pareja**: el factor masculino participa, solo o junto a un factor femenino, en alrededor de la mitad de los casos, según la guía de la Asociación Europea de Urología (EAU). La guía EAU, actualizada en 2025, recomienda que todo hombre con problemas de fertilidad tenga una **valoración andrológica completa** y que la pareja femenina se estudie **en paralelo**. Las guías británicas del NICE siguen el mismo enfoque: el seminograma se pide desde el principio, a la vez que las pruebas de ella (ver [factor masculino y coordinación con andrología](../../salud-reproductiva/factor-masculino-y-coordinacion-con-andrologia/)).
 
 ## Para qué sirve: indicaciones
 
@@ -91,7 +91,7 @@ La **azoospermia** afecta aproximadamente al 1 % de los hombres y a un 10-15 % d
 
 ### Qué pasa después de un resultado alterado
 
-La guía NICE NG257 (2026) recomienda **repetir el seminograma** si el primero es anormal, idealmente **a los tres meses**, o antes si el déficit es grave. Si se confirma, se completa con **exploración de los testículos**, analítica hormonal y, según el caso, ecografía escrotal o estudio genético. La guía EAU 2025 añade que los hombres con un seminograma alterado deben ser informados de que pueden tener **más riesgo de otros problemas de salud**, que conviene valorar.
+La guía NICE de fertilidad (CG156, hoy sustituida por la NG257) recomendaba **repetir el seminograma** si el primero es anormal, idealmente **a los tres meses**, o antes si el déficit es grave. Si se confirma, se completa con **exploración de los testículos**, analítica hormonal y, según el caso, ecografía escrotal o estudio genético. La guía EAU 2025 añade que los hombres con un seminograma alterado deben ser informados de que pueden tener **más riesgo de otros problemas de salud**, que conviene valorar.
 
 ## Sensibilidad, especificidad y limitaciones
 

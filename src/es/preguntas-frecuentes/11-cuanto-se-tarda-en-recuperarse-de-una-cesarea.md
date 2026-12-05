@@ -19,7 +19,7 @@ rel: obstetricia/cesarea, obstetricia/recuperacion-tras-el-parto, atencion-integ
 
 No hay una fecha única. Una [cesárea](../../obstetricia/cesarea/) es una **cirugía abdominal mayor** que se suma a la recuperación de cualquier parto: loquios, entuertos, lactancia, falta de sueño y cambios hormonales (ver [recuperación tras el parto](../../obstetricia/recuperacion-tras-el-parto/)). Como orientación general, la piel cicatriza en una o dos semanas, la mayoría se siente razonablemente bien a las **seis semanas**, y la fuerza abdominal y la resistencia física pueden tardar **de 3 a 6 meses o más**. Influyen si la cesárea fue programada o urgente (tras horas de parto, con más cansancio y más riesgo de infección), si hubo complicaciones como una [hemorragia posparto](../../obstetricia/hemorragia-posparto/) o anemia, el estado de salud previo y, sobre todo, el apoyo disponible en casa.
 
-Es una duda muy frecuente porque la cesárea también lo es: en España supuso el **22,4 %** de los partos de los hospitales públicos y el **34,5 %** de los privados en 2022 (Ministerio de Sanidad), y en Inglaterra alcanzó el **45 %** en 2024-2025 (NHS England).
+Es una duda muy frecuente porque la cesárea también lo es: en España supuso el **22,4 %** de los partos de los hospitales públicos y el **34,5 %** de los privados en 2022 (Ministerio de Sanidad), y en Inglaterra supera ya el **40 %** de los partos (NHS England, 2024-2025).
 
 ## Qué esperar, paso a paso
 
@@ -34,7 +34,7 @@ Es una duda muy frecuente porque la cesárea también lo es: en España supuso e
 
 ## Qué acelera la recuperación
 
-Los programas de **recuperación intensificada** (ERAS o ERAC) reúnen medidas con evidencia: ayuno corto, anestesia regional, **analgesia multimodal** con menos opioides, retirada precoz de la sonda, **comer y moverse pronto** y alta planificada. La sociedad ERAS publicó en 2025, en *American Journal of Obstetrics and Gynecology*, la actualización de sus recomendaciones para el posoperatorio de la cesárea, con 13 intervenciones. Se explican en [recuperación mejorada tras cirugía](../../atencion-integral/recuperacion-mejorada-tras-cirugia/).
+Los programas de **recuperación intensificada** (ERAS o ERAC) reúnen medidas con evidencia: ayuno corto, anestesia regional, **analgesia multimodal** con menos opioides, retirada precoz de la sonda, **comer y moverse pronto** y alta planificada. La sociedad ERAS publicó en 2025, en *American Journal of Obstetrics and Gynecology*, la actualización de sus recomendaciones para el posoperatorio de la cesárea. Se explican en [recuperación mejorada tras cirugía](../../atencion-integral/recuperacion-mejorada-tras-cirugia/).
 
 En casa ayudan:
 

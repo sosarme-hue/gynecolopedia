@@ -52,14 +52,14 @@ Entre 2015 y 2020 se publicaron decenas de series de casos con grandes mejorías
 |---|---|---|
 | **Li et al.**, *JAMA* 2021 (Sídney) | 85 mujeres, CO2 frente a simulado, 12 meses | Sin diferencias en síntomas, calidad de vida, índice de salud vaginal ni histología |
 | **Page et al.**, *BJOG* 2023 (Lovaina) | 60 mujeres, CO2 frente a simulado, doble ciego | El síntoma más molesto mejoró un 23,6 % con láser y un 13,2 % con simulado a las 12 semanas: diferencia no significativa |
-| **LIGHT**, Mension et al., *JAMA Netw Open* 2023 (Barcelona) | 84 supervivientes de cáncer de mama con inhibidores de la aromatasa; CO2 frente a simulado | Mejoría similar de la función sexual a los 6 meses |
+| **LIGHT**, Mension et al., *JAMA Netw Open* 2023 (Barcelona) | Supervivientes de cáncer de mama con inhibidores de la aromatasa; CO2 frente a simulado | Mejoría similar de la función sexual a los 6 meses |
 | **Pessoa et al.**, *Rev Bras Ginecol Obstet* 2024 | Metaanálisis de 12 ensayos aleatorizados (CO2 o erbio frente a simulado, nada o estrógeno) | Algo de mejoría con CO2 en sequedad y dispareunia, con **certeza baja**: no lo recomiendan de forma habitual |
 
 Los ensayos frente a **estrógeno vaginal** son pequeños, cortos y sin enmascaramiento: no permiten concluir que sean equivalentes, y no se sabe qué ocurre con sesiones repetidas durante años.
 
 ### Incontinencia urinaria de esfuerzo
 
-La **revisión Cochrane de Ippolito y colaboradores (2025)**, con búsqueda hasta abril de 2024, concluye que la evidencia sobre el láser vaginal en la incontinencia de esfuerzo es de **certeza muy baja**: hay pocos estudios, pequeños y con riesgo de que las participantes supieran qué recibían, de modo que **no se sabe** si es mejor que un tratamiento simulado o que otras opciones. Los ensayos posteriores (como uno multicéntrico europeo con láser de erbio frente a simulado, *BJOG* 2026) incluyen casos leves o moderados con seguimientos de solo 6-12 meses. Frente a esto, el **entrenamiento de la musculatura del suelo pélvico** tiene pruebas sólidas y es el primer escalón según NICE; ver [rehabilitación del suelo pélvico](../../atencion-integral/rehabilitacion-del-suelo-pelvico/).
+La **revisión Cochrane de Ippolito y colaboradores (2025)**, con búsqueda hasta abril de 2024, concluye que la evidencia sobre el láser vaginal en la incontinencia de esfuerzo es de **certeza muy baja**: hay pocos estudios, pequeños y con riesgo de que las participantes supieran qué recibían, de modo que **no se sabe** si es mejor que un tratamiento simulado o que otras opciones. Los ensayos posteriores con grupo simulado suelen incluir casos leves o moderados con seguimientos de solo 6-12 meses. Frente a esto, el **entrenamiento de la musculatura del suelo pélvico** tiene pruebas sólidas y es el primer escalón según NICE; ver [rehabilitación del suelo pélvico](../../atencion-integral/rehabilitacion-del-suelo-pelvico/).
 
 ### Liquen escleroso
 
@@ -133,11 +133,10 @@ Decidir con esta información es parte de la [decisión compartida](../../atenci
 4. Pessoa LLMN, et al. Laser therapy for genitourinary syndrome of menopause: systematic review and meta-analysis of randomized controlled trial. *Rev Bras Ginecol Obstet*. 2024;46. [doi:10.61622/rbgo/2024rbgo38](https://doi.org/10.61622/rbgo/2024rbgo38).
 5. Ippolito GM, et al. Vaginal lasers for treating stress urinary incontinence in women. *Cochrane Database Syst Rev*. 2025;(7):CD013643. [doi:10.1002/14651858.CD013643.pub2](https://doi.org/10.1002/14651858.CD013643.pub2).
 6. The AUA/SUFU/AUGS Guideline on Genitourinary Syndrome of Menopause. *J Urol*. 2025;214(3):242-50.
-7. Phillips C, et al. Vaginal erbium laser for the treatment of mild-to-moderate stress urinary incontinence: a multicentre randomised sham-controlled trial. *BJOG*. 2026;133(4):609-17.
-8. NICE. [Transvaginal laser therapy for stress urinary incontinence (IPG696)](https://www.nice.org.uk/guidance/ipg696) y [Transvaginal laser therapy for urogenital atrophy (IPG697)](https://www.nice.org.uk/guidance/ipg697). Mayo de 2021.
-9. Phillips C, et al. Laser treatment for genitourinary syndrome of menopause. Scientific Impact Paper No. 72. *BJOG*. 2022;129(12):e89-94.
-10. The 2020 genitourinary syndrome of menopause position statement of The North American Menopause Society. *Menopause*. 2020;27(9):976-92.
-11. U.S. Food and Drug Administration. FDA warns against use of energy-based devices to perform vaginal «rejuvenation» or vaginal cosmetic procedures. Julio de 2018.
-12. Mitchell L, et al. (láser CO2 frente a simulado) y Burkett LS, et al. (láser CO2 frente a clobetasol) en el liquen escleroso vulvar: ensayos aleatorizados. *Obstet Gynecol*. 2021.
+7. NICE. [Transvaginal laser therapy for stress urinary incontinence (IPG696)](https://www.nice.org.uk/guidance/ipg696) y [Transvaginal laser therapy for urogenital atrophy (IPG697)](https://www.nice.org.uk/guidance/ipg697). Mayo de 2021.
+8. Phillips C, et al. Laser treatment for genitourinary syndrome of menopause. Scientific Impact Paper No. 72. *BJOG*. 2022;129(12):e89-94.
+9. The 2020 genitourinary syndrome of menopause position statement of The North American Menopause Society. *Menopause*. 2020;27(9):976-92.
+10. U.S. Food and Drug Administration. FDA warns against use of energy-based devices to perform vaginal «rejuvenation» or vaginal cosmetic procedures. Julio de 2018.
+11. Mitchell L, et al. (láser CO2 frente a simulado) y Burkett LS, et al. (láser CO2 frente a clobetasol) en el liquen escleroso vulvar: ensayos aleatorizados. *Obstet Gynecol*. 2021.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

@@ -95,7 +95,7 @@ Other possible effects of the hormonal IUD: acne, breast tenderness and function
 
 ## In Spain and the UK
 
-The copper IUD is one of the cheapest methods in the long run. In Spain, IUD funding varies by region; Catalonia, for example, announced in 2023 free copper IUDs and implants for young people up to 29 and people in vulnerable situations at its sexual and reproductive health centres (ASSIR). In the UK, IUDs are free on the NHS through sexual health services and some GP practices.
+The copper IUD is one of the cheapest methods in the long run. In Spain, IUD funding varies by region; some regions, such as Catalonia, have announced free access to long-acting methods for young people and people in vulnerable situations at their sexual and reproductive health centres. In the UK, IUDs are free on the NHS through sexual health services and some GP practices.
 
 ## Myths and facts
 
@@ -117,7 +117,7 @@ The copper IUD is one of the cheapest methods in the long run. In Spain, IUD fun
 
 1. Faculty of Sexual and Reproductive Healthcare. Intrauterine contraception. *BMJ Sex Reprod Health*. 2023;49(Suppl 1):1-142.
 2. World Health Organization. Medical eligibility criteria for contraceptive use. 6th ed. Geneva: WHO; 2025.
-3. College of Sexual and Reproductive Healthcare. UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). *BMJ Sex Reprod Health*. 2026;52:1-138.
+3. College of Sexual and Reproductive Healthcare. UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). London: CoSRH; 2025.
 4. Nguyen AT, et al. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(4):1-126.
 5. Curtis KM, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(3).
 6. Yonis H, et al. Stroke and myocardial infarction with contemporary hormonal contraception: real-world, nationwide, prospective cohort study. *BMJ*. 2025;388:e082801.

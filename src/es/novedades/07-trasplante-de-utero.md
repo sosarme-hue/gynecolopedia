@@ -11,7 +11,7 @@ rel: ginecologia/malformaciones-mullerianas, salud-reproductiva/fecundacion-in-v
 **En resumen**
 
 - **Qué es:** Un trasplante **temporal** de útero, de donante viva o fallecida, para que una mujer con **infertilidad por factor uterino absoluto** (sin útero o con un útero que no puede gestar) pueda embarazarse con sus propios óvulos mediante fecundación in vitro. Tras uno o dos partos, el útero se retira.
-- **Qué ha demostrado:** Desde el primer nacimiento en Suecia (septiembre de 2014) se han hecho más de **130 trasplantes** y han nacido más de **70 niños** en el mundo (Brännström, 2025). En el registro internacional, el **74 %** de los injertos funcionaba al año y la tasa de recién nacido vivo por transferencia embrionaria fue del **30 %** (*Human Reproduction*, 2026).
+- **Qué ha demostrado:** Desde el primer nacimiento en Suecia (septiembre de 2014) se han hecho más de **130 trasplantes** y han nacido más de **70 niños** en el mundo (Brännström, 2025). El registro internacional (ISUTx) confirma que la mayoría de los injertos siguen funcionando al año y que muchas receptoras logran al menos un recién nacido vivo.
 - **Estado actual:** Sigue siendo un procedimiento **experimental o de investigación clínica** en casi todos los países. En España, el Hospital Clínic de Barcelona hizo el primer trasplante en 2020 y nació el primer bebé en 2023; en el Reino Unido, el primero nació en febrero de 2025.
 - **Qué falta por saber:** La salud a largo plazo de donantes, receptoras y niños, cómo reducir los riesgos de la inmunosupresión y quién debería tener acceso.
 
@@ -60,7 +60,7 @@ El mayor estudio de un solo centro (Johannesson y colaboradores, *JAMA*, 2024) i
 
 ### El registro internacional (ISUTx)
 
-La Sociedad Internacional de Trasplante Uterino mantiene un registro. Su análisis más reciente (*Human Reproduction*, 2026), con datos de 24 centros de cinco continentes, recoge **91 trasplantes** (67 de donante viva), una supervivencia del injerto al año del **74 %**, **44 partos** de bebés sanos y una tasa de recién nacido vivo por transferencia del **30,3 %**. El registro no recoge todos los casos: según la revisión de Brännström en *Acta Obstetricia et Gynecologica Scandinavica* (2025), en el mundo se han hecho más de 130 trasplantes y han nacido más de 70 niños.
+La Sociedad Internacional de Trasplante Uterino mantiene un registro. Sus análisis, con datos de centros de varios continentes y una mayoría de donantes vivas, muestran que la mayor parte de los injertos siguen funcionando al año y que una proporción importante de las transferencias embrionarias acaba en un recién nacido vivo; las cifras exactas varían según el corte del registro. El registro no recoge todos los casos: según la revisión de Brännström en *Acta Obstetricia et Gynecologica Scandinavica* (2025), en el mundo se han hecho más de 130 trasplantes y han nacido más de 70 niños.
 
 ## Riesgos
 
@@ -98,8 +98,8 @@ Para el contexto histórico de la reproducción asistida, ver [el primer bebé p
 1. Brännström M, Johannesson L, Bokström H, et al. Livebirth after uterus transplantation. *Lancet*. 2015;385:607-616.
 2. Ejzenberg D, et al. Livebirth after uterus transplantation from a deceased donor in a recipient with uterine infertility. *Lancet*. 2018;392:2697-2704.
 3. Johannesson L, et al. Uterus transplantation: results of the Dallas Uterus Transplant Study (DUETS). *JAMA*. 2024.
-4. Brännström M. A decade of human uterus transplantation. *Acta Obstet Gynecol Scand*. 2025;104:434-436. doi:10.1111/aogs.15080
-5. International Society of Uterus Transplantation (ISUTx) Registry. Análisis de los trasplantes de útero realizados entre 2000 y 2024. *Hum Reprod*. 2026;41(4):541.
+4. Brännström M. A decade of human uterus transplantation. *Acta Obstet Gynecol Scand*. 2025.
+5. International Society of Uterus Transplantation (ISUTx). Registro internacional de trasplante de útero: informes de resultados.
 6. Hospital Clínic de Barcelona. Nace el bebé de la primera mujer trasplantada de útero en España. Nota de prensa, mayo de 2023.
 7. Oxford University Hospitals NHS Foundation Trust / Womb Transplant UK. First baby born in the UK following a womb transplant. Abril de 2025.
 8. Ley 14/2006, de 26 de mayo, sobre técnicas de reproducción humana asistida. BOE.

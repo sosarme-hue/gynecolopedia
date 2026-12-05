@@ -45,7 +45,7 @@ El [cáncer de endometrio](../../ginecologia/cancer-de-endometrio/) se dispara s
 
 - **NICE NG23 (2024)** ofrece tablas de riesgo para hablar con cada mujer y recuerda que la THM es el tratamiento más eficaz de los [sofocos](../../ginecologia/sofocos-y-sintomas-vasomotores/).
 - **The Menopause Society (2022)** considera que, para mujeres sanas de menos de 60 años o con menos de 10 años desde la menopausia, los beneficios suelen superar los riesgos.
-- **FDA (noviembre de 2025)** anunció la retirada del recuadro de advertencia de 2003 sobre cáncer de mama, enfermedad cardiovascular y demencia en los productos de THM; se mantiene la advertencia sobre cáncer de endometrio con estrógeno solo. En febrero de 2026 aprobó las primeras fichas modificadas.
+- **FDA (noviembre de 2025)** anunció la retirada del recuadro de advertencia de 2003 sobre cáncer de mama, enfermedad cardiovascular y demencia en los productos de THM; se mantiene la advertencia sobre cáncer de endometrio con estrógeno solo. Los cambios se trasladan a las fichas técnicas de cada producto.
 
 **Importante:** que se hayan suavizado las advertencias no significa que la THM sea «inocua»; sigue sin indicarse para prevenir enfermedades crónicas y está contraindicada en general tras un cáncer de mama.
 
@@ -70,6 +70,6 @@ El [cáncer de endometrio](../../ginecologia/cancer-de-endometrio/) se dispara s
 2. Manson JE, Crandall CJ, Rossouw JE, et al. The Women's Health Initiative randomized trials and clinical practice: a review. *JAMA*. 2024. [doi:10.1001/jama.2024.6542](https://doi.org/10.1001/jama.2024.6542)
 3. NICE. [Menopause: identification and management (NG23)](https://www.nice.org.uk/guidance/ng23). Actualizada en noviembre de 2024.
 4. The 2022 Hormone Therapy Position Statement of The North American Menopause Society. *Menopause*. 2022;29(7):767-794.
-5. FDA. Anuncio de retirada del recuadro de advertencia de la terapia hormonal de la menopausia, 10 de noviembre de 2025, y aprobación de cambios de ficha técnica, febrero de 2026.
+5. FDA. Anuncio de retirada del recuadro de advertencia de la terapia hormonal de la menopausia, 10 de noviembre de 2025.
 6. Collaborative Group on Epidemiological Studies of Ovarian Cancer. Menopausal hormone use and ovarian cancer risk. *Lancet*. 2015;385(9980):1835-1842.
 7. Vinogradova Y, Coupland C, Hippisley-Cox J. Use of hormone replacement therapy and risk of breast cancer: nested case-control studies using the QResearch and CPRD databases. *BMJ*. 2020;371:m3873.

@@ -11,7 +11,7 @@ rel: historia/las-parteras-y-la-historia-de-la-matroneria, guias/sego-y-sus-prot
 **En resumen**
 
 - **Respuesta corta:** En España, un **ginecólogo** estudia el grado en Medicina (6 años), aprueba el examen **MIR** y hace **4 años** de residencia en Obstetricia y Ginecología. Una **matrona** estudia el grado en Enfermería (4 años), aprueba el examen **EIR** y hace **2 años** de residencia en Enfermería Obstétrico-Ginecológica.
-- **Plazas:** En la convocatoria 2025-2026 el Ministerio de Sanidad ofertó **477 plazas** de matrona; para 2026-2027, **482** (examen el 23 de enero de 2027).
+- **Plazas:** El Ministerio de Sanidad fija cada año en el BOE la oferta de Formación Sanitaria Especializada; en las últimas convocatorias se han ofertado varios centenares de plazas de matrona al año.
 - **Qué hace cada uno:** La matrona atiende el embarazo, el parto y el posparto normales y buena parte de la salud sexual y reproductiva; el ginecólogo, además, diagnostica y trata la patología, opera y lleva los embarazos de riesgo.
 - **Clave:** Son profesiones complementarias que trabajan en equipo, con la mujer en el centro.
 
@@ -33,14 +33,14 @@ Las dos profesiones se forman en España por el **sistema de residencia**: tras 
 ### Ginecología y obstetricia
 
 1. **Grado en Medicina** (6 años) en una universidad española o título homologado.
-2. **Examen MIR**: una prueba de tipo test que, junto con la nota del expediente, genera un número de orden para elegir plaza. La convocatoria 2026-2027 de Formación Sanitaria Especializada ofrece **12.850 plazas** en total, de ellas **9.676** para Medicina, repartidas entre todas las especialidades.
+2. **Examen MIR**: una prueba de tipo test que, junto con la nota del expediente, genera un número de orden para elegir plaza. Cada convocatoria anual de Formación Sanitaria Especializada (BOE) ofrece varios miles de plazas para Medicina, repartidas entre todas las especialidades; las cifras exactas cambian cada año.
 3. **Residencia de 4 años** con rotaciones por paritorio, urgencias, ecografía, consultas de embarazo de alto riesgo, ginecología general, suelo pélvico, oncología ginecológica, mama y reproducción, con **guardias** y un libro del residente.
 4. **Especialista**: después, muchos completan su formación en un área concreta (medicina materno-fetal, reproducción, oncología ginecológica, endoscopia, suelo pélvico) mediante másteres, estancias o *fellowships*.
 
 ### Matrona
 
 1. **Grado en Enfermería** (4 años).
-2. **Examen EIR**: en la convocatoria 2026-2027 se ofertan **2.341 plazas** de especialidades de enfermería, **482** de ellas de matrona.
+2. **Examen EIR**: cada convocatoria oferta del orden de dos mil plazas de especialidades de enfermería, de las que la matrona es una de las que más plazas reúne; consulta la cifra exacta en la convocatoria del BOE.
 3. **Residencia de 2 años** entre hospital (paritorio, puerperio, urgencias) y atención primaria. Los programas exigen un número mínimo de partos atendidos y de controles prenatales, de acuerdo con la Directiva europea 2005/36/CE de reconocimiento de cualificaciones.
 4. **Especialista**: el título permite trabajar en toda la Unión Europea.
 

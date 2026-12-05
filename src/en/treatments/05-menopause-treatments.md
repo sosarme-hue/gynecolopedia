@@ -85,7 +85,7 @@ Seek prompt advice if you have vaginal bleeding after the menopause, calf pain w
 
 ## Availability in Spain and the UK
 
-In Spain, conventional hormone therapy, vaginal oestrogen, tibolone and SSRIs are available and mostly reimbursed. Fezolinetant (Veoza) has been licensed in the EU since December 2023 and elinzanetant (Lynkuet) since November 2025; their public reimbursement in Spain should be checked in the Ministry of Health's database. The AEMPS and the Spanish Menopause Society (AEEM) provide updated information. Follow-up is usually in [primary care](../../atencion-integral/coordinacion-con-atencion-primaria/) with gynaecology support. In the UK, NICE NG23 guides NHS care, and the British Menopause Society publishes practical guidance for clinicians.
+In Spain, conventional hormone therapy, vaginal oestrogen, tibolone and SSRIs are available; public reimbursement depends on each product. Fezolinetant (Veoza) has been licensed in the EU since December 2023 and elinzanetant (Lynkuet) since November 2025; their public reimbursement in Spain should be checked in the Ministry of Health's database. The AEMPS and the Spanish Menopause Society (AEEM) provide updated information. Follow-up is usually in [primary care](../../atencion-integral/coordinacion-con-atencion-primaria/) with gynaecology support. In the UK, NICE NG23 guides NHS care, and the British Menopause Society publishes practical guidance for clinicians.
 
 ## Sources
 

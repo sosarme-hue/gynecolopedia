@@ -11,7 +11,7 @@ rel: obstetricia/mortalidad-materna, obstetricia/mastitis-durante-la-lactancia, 
 **En resumen**
 
 - **Qué es:** La **infección puerperal** es una infección que aparece tras el parto, la cesárea o un aborto (sobre todo del útero, la herida, la orina o la mama). La **sepsis materna** es su complicación más grave: la infección provoca un fallo de órganos que puede ser mortal.
-- **Cuánto afecta:** En el estudio mundial de la OMS **GLOSS** (*Lancet Global Health*, 2020), unas **70 de cada 1.000** mujeres embarazadas o puérperas ingresadas tenían una infección y **11 de cada 1.000** nacidos vivos se asociaban a una infección con desenlace materno grave. En el Reino Unido, la sepsis fue en 2021-2023 una de las primeras causas directas de muerte materna (MBRRACE-UK).
+- **Cuánto afecta:** En el estudio mundial de la OMS **GLOSS** (*Lancet Global Health*, 2020), hubo unas **70 infecciones maternas por cada 1.000 nacidos vivos** que requirieron atención hospitalaria y unas **11 por cada 1.000** con un desenlace materno grave. En el Reino Unido, la sepsis fue en 2021-2023 una de las primeras causas directas de muerte materna (MBRRACE-UK).
 - **Síntomas o cómo se detecta:** Fiebre o temperatura baja, escalofríos, pulso y respiración rápidos, dolor abdominal, loquios malolientes, herida enrojecida, mal estado general, confusión. Se detecta con escalas de alerta obstétrica, la exploración, análisis (lactato) y cultivos.
 - **Tratamiento y seguimiento:** Antibióticos intravenosos **en la primera hora** si se sospecha sepsis, sueros, control del foco (drenaje, retirada de restos) y, si hace falta, cuidados intensivos. La prevención con higiene y profilaxis antibiótica es muy eficaz.
 
@@ -27,7 +27,7 @@ La historia de la fiebre puerperal es la historia del **lavado de manos**: en el
 
 ## Cuánto afecta
 
-- **Mundo**: el estudio **GLOSS** (Bonet y colaboradores, *Lancet Global Health*, 2020), en 713 centros de 52 países durante una semana de 2017, halló unas **70 infecciones maternas por 1.000 nacidos vivos** que requerían atención hospitalaria y **unas 11 por 1.000** con un desenlace materno grave (muerte o casi muerte); en países de ingresos bajos y medios, hasta 15 por 1.000. Las infecciones contribuyen a las muertes maternas más de lo que se pensaba. El informe de la OMS de 2025 estimó **260.000 muertes maternas** en 2023 por todas las causas.
+- **Mundo**: el estudio **GLOSS** (Bonet y colaboradores, *Lancet Global Health*, 2020), en 713 centros de 52 países durante una semana de 2017, halló unas **70 infecciones maternas por 1.000 nacidos vivos** que requerían atención hospitalaria y **unas 11 por 1.000** con un desenlace materno grave (muerte o casi muerte), con cifras más altas en los países de ingresos bajos y medios. Las infecciones contribuyen a las muertes maternas más de lo que se pensaba. El informe de la OMS de 2025 estimó **260.000 muertes maternas** en 2023 por todas las causas.
 - **Reino Unido**: en el informe de MBRRACE-UK sobre 2021-2023, la sepsis por infecciones relacionadas con el embarazo y el suicidio empataron como segunda causa directa de muerte materna, tras la trombosis. Las infecciones no obstétricas (gripe, COVID-19, neumonía) también pesan en las causas indirectas.
 - **España**: no hay cifras nacionales recientes y fiables de sepsis materna. La [mortalidad materna](../mortalidad-materna/) es baja, pero los registros sugieren que se infraestima.
 

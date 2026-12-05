@@ -98,7 +98,7 @@ Están **contraindicados en el embarazo** y la lactancia. Antes de empezar debe 
 
 ## Situación en España
 
-Los agonistas (leuprorelina, triptorelina, goserelina) y los antagonistas inyectables para FIV están autorizados desde hace años y se usan sobre todo en el hospital y en las unidades de reproducción. Ryeqo figura como autorizado y comercializado en España (autorización de noviembre de 2021). Las condiciones de financiación de los antagonistas orales pueden cambiar: consulta la ficha técnica en el CIMA de la AEMPS y pregunta en tu consulta.
+Los agonistas (leuprorelina, triptorelina, goserelina) y los antagonistas inyectables para FIV están autorizados desde hace años y se usan sobre todo en el hospital y en las unidades de reproducción. Ryeqo figura como autorizado y comercializado en España (autorización europea de julio de 2021 para los miomas, ampliada a la endometriosis en 2023). Las condiciones de financiación de los antagonistas orales pueden cambiar: consulta la ficha técnica en el CIMA de la AEMPS y pregunta en tu consulta.
 
 ## Fuentes
 

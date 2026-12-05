@@ -29,9 +29,9 @@ La **prolactina** estimula la producción y la **oxitocina** la salida de la lec
 
 ## Cuánto afecta
 
-- **Mundo**: según el *Global Breastfeeding Scorecard 2025* (OMS y UNICEF), casi la mitad de los menores de 6 meses reciben lactancia exclusiva, 8 puntos más que en 2020. La Asamblea Mundial de la Salud se ha marcado el objetivo del **60 % para 2030**.
+- **Mundo**: según el *Global Breastfeeding Scorecard 2025* (OMS y UNICEF), casi la mitad de los menores de 6 meses reciben lactancia exclusiva, con una mejora clara en la última década. La Asamblea Mundial de la Salud se ha marcado el objetivo del **60 % para 2030**.
 - **España**: la Encuesta de Salud de España 2023 mostró lactancia exclusiva en el **75 %** de los bebés a las 6 semanas, el **65,7 %** a los 3 meses y el **47 %** a los 6 meses; la lactancia de cualquier tipo a los 6 meses pasó del 38,8 % en 2006 al **66,3 %** en 2023 (Ministerio de Sanidad, agosto de 2025). Estudios en atención primaria muestran cifras más bajas en algunas poblaciones.
-- **Inglaterra**: en 2024-2025, el **55,6 %** de los bebés recibían leche materna (total o parcial) a las 6-8 semanas, la cifra más alta desde 2015-2016 (datos de OHID recogidos por UNICEF UK).
+- **Inglaterra**: en 2024-2025, **algo más de la mitad** de los bebés recibían leche materna (total o parcial) a las 6-8 semanas (datos de la Office for Health Improvement and Disparities, OHID).
 - El análisis de la serie de *The Lancet* de 2016 (Victora y colaboradores) estimó que una lactancia casi universal podría evitar unas **823.000 muertes infantiles** y unas **20.000 muertes por cáncer de mama** al año.
 
 ## Beneficios

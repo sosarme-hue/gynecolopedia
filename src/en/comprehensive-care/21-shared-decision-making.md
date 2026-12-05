@@ -84,7 +84,7 @@ Much of shared decision-making depends on how numbers are presented. The stronge
 - **Pictograms** of 100 or 1,000 figures to visualise risk.
 - **Time frame:** a risk over what period?
 
-An obstetric example: RCOG Green-top Guideline No. 45 on birth after previous caesarean estimates that planned vaginal birth ends in a vaginal birth in about **72-75 in every 100 women** and that the risk of **uterine rupture** is around **1 in 200** (0.5%). Presenting it this way helps each woman weigh it against her plans for future pregnancies, her previous experience and her fears.
+An obstetric example: RCOG Green-top Guideline No. 45 on birth after previous caesarean (2015) estimates that planned vaginal birth ends in a vaginal birth in about **72-75 in every 100 women** and that the risk of **uterine rupture** is around **1 in 200** (0.5%). Presenting it this way helps each woman weigh it against her plans for future pregnancies, her previous experience and her fears.
 
 ## Tools
 

@@ -13,7 +13,7 @@ rel: salud-reproductiva/anticoncepcion-solo-con-progestagenos, salud-reproductiv
 - **What it is:** A flexible rod 4 cm long and 2 mm wide placed under the skin of the inner upper arm that continuously releases a progestogen, **etonogestrel**. It contains no oestrogen.
 - **How common it is:** It is the most effective reversible contraceptive: with real-world use about 1 in 2,000 users becomes pregnant each year (0.05%; Trussell, 2011). In Spain, 78.5% of women aged 15 to 49 use some form of contraception (Spanish Contraception Society survey, 2024).
 - **Symptoms or how it is found:** It is fitted in clinic under local anaesthetic in a few minutes. A history is enough beforehand; no pelvic examination or blood tests are needed.
-- **Treatment and follow-up:** In Europe it is licensed for 3 years; in the US the FDA extended its use to 5 years in January 2026. Its main drawback is **unpredictable bleeding**. It can be removed at any time and fertility returns quickly.
+- **Treatment and follow-up:** In Europe it is licensed for 3 years; in the US the FDA extended its use to 5 years in 2026. Its main drawback is **unpredictable bleeding**. It can be removed at any time and fertility returns quickly.
 
 ## What it is and how it works
 
@@ -36,7 +36,7 @@ Because nothing needs remembering, real-world effectiveness matches perfect use.
 
 ### Three years or five?
 
-The European licence covers **3 years**. In **January 2026** the US FDA approved use for **5 years**, based on a phase 3 study of 399 women who had already had the implant for 36 months: there were no pregnancies in years four and five, and 38% of participants had obesity. The approval came with a mandatory training and certification programme for those who fit and remove it. Some experts noted the study had not yet been published in full. In Spain the current licence applies (check CIMA, the AEMPS database), and whether to replace it at 3 years is worth discussing in clinic. In the UK, check current CoSRH guidance.
+The European licence covers **3 years**. In **2026** the US FDA approved use for **5 years**, based on a manufacturer extension study in women who had already had the implant for 3 years, with very few pregnancies in years four and five. Earlier studies had already suggested that it stays highly effective beyond 3 years, but the full data should be read once published. In Spain the current licence applies (check CIMA, the AEMPS database), and whether to replace it at 3 years is worth discussing in clinic. In the UK, check current CoSRH guidance.
 
 Its effectiveness is reduced by **enzyme inducers** (carbamazepine, phenytoin, rifampicin, some antiretrovirals, St John's wort): people taking them should use another method, such as an IUD. Obesity does **not** meaningfully reduce its effectiveness.
 
@@ -91,7 +91,7 @@ The pattern in the first 3 months gives a guide to what follows, and it often im
 
 ## In Spain, the UK and worldwide
 
-In Spain the implant is prescription-only and its funding varies by region; Catalonia, for example, announced in 2023 free implants and copper IUDs for young people up to 29 and people in vulnerable situations at its ASSIR sexual and reproductive health centres. In the UK it is free on the NHS. Worldwide, implants are a mainstay of family planning in low-income countries.
+In Spain the implant is prescription-only and its funding varies by region; some regions, such as Catalonia, have announced free access to long-acting methods for young people and people in vulnerable situations. In the UK it is free on the NHS. Worldwide, implants are a mainstay of family planning in low-income countries.
 
 ## Myths and facts
 
@@ -111,10 +111,10 @@ In Spain the implant is prescription-only and its funding varies by region; Cata
 
 ## Sources
 
-1. U.S. Food and Drug Administration. Nexplanon (etonogestrel implant): approval for use up to 5 years. January 2026.
-2. Faculty of Sexual and Reproductive Healthcare. Progestogen-only implant. *BMJ Sex Reprod Health*. 2021;47(Suppl 1).
+1. U.S. Food and Drug Administration. Nexplanon (etonogestrel implant): approval for use up to 5 years. 2026.
+2. Faculty of Sexual and Reproductive Healthcare. FSRH Guideline: Progestogen-only implant. February 2021 (with later amendments).
 3. World Health Organization. Medical eligibility criteria for contraceptive use. 6th ed. Geneva: WHO; 2025.
-4. College of Sexual and Reproductive Healthcare. UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). *BMJ Sex Reprod Health*. 2026;52:1-138.
+4. College of Sexual and Reproductive Healthcare. UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). London: CoSRH; 2025.
 5. Nguyen AT, et al. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(4):1-126.
 6. Curtis KM, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(3).
 7. Winner B, et al. Effectiveness of long-acting reversible contraception. *N Engl J Med*. 2012;366:1998-2007.

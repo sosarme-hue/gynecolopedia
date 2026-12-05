@@ -32,7 +32,7 @@ Por eso **las tasas de distintos países no son directamente comparables**. Se d
 
 ## Cuánto afecta
 
-- **Mundo.** El informe de UN IGME publicado en marzo de 2025 estimó unos **1,9 millones de muertes fetales en 2023**. Desde el año 2000 se han reducido en algo más de un tercio, pero el ritmo de descenso es lento. Unas **900.000 ocurrieron durante el parto**, la mayoría evitables con una atención oportuna.
+- **Mundo.** El informe de UN IGME publicado en marzo de 2025 estimó unos **1,9 millones de muertes fetales en 2023**. Desde el año 2000 se han reducido en algo más de un tercio, pero el ritmo de descenso es lento. Una parte importante (más del 40 %) **ocurre durante el parto**, en su mayoría evitable con una atención oportuna.
 - **España.** El INE publica cada año las muertes fetales tardías a partir del Boletín Estadístico de Partos: rondan el **millar anual**, lo que supone **alrededor de 3 por cada 1.000 nacimientos**. Las comparaciones entre comunidades deben hacerse con prudencia por diferencias en el registro.
 - **Reino Unido.** Con el corte en 24 semanas, la tasa ronda los **3-4 por cada 1.000 nacimientos** según la vigilancia de MBRRACE-UK, con diferencias claras por etnia y por nivel de privación.
 

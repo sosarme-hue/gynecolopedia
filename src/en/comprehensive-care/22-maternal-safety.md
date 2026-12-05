@@ -33,11 +33,11 @@ The report *Trends in maternal mortality 2000 to 2023*, published by WHO and oth
 
 ### Europe and the United Kingdom
 
-The UK programme **MBRRACE-UK** confidentially investigates every maternal death. Its September 2025 report recorded **257 deaths** in 2021-2023 among just over two million women giving birth: **12.82 per 100,000 maternities**. The leading cause was **thromboembolism**, followed by **cardiac disease**. Black women are almost **three times as likely** to die as white women, and late deaths, many linked to mental health, have increased.
+The UK programme **MBRRACE-UK** confidentially investigates every maternal death. Its September 2025 report recorded **257 deaths** in 2021-2023 among just over two million women giving birth: **12.82 per 100,000 maternities**. The leading cause was **thromboembolism**, followed by **cardiac disease**. Black women are **more than twice as likely** to die as white women, and late deaths, many linked to mental health, have increased.
 
 ### Spain
 
-The **INE** recorded a ratio of **3.43 per 100,000 live births in 2023** and **5.03 in 2024**. These are low figures internationally, but official statistics are based on death certificates and capture indirect and late deaths poorly. A register run by the **Spanish Obstetric Safety Group (GESO)** estimated a ratio several times higher than the official one for 2021, although it covered only some births. Spain does not yet have a national confidential enquiry comparable to the British one.
+The **INE** recorded a ratio of **3.43 per 100,000 live births in 2023** and **5.03 in 2024**. These are low figures internationally, but official statistics are based on death certificates and capture indirect and late deaths poorly. Voluntary registers run by professional societies, such as the **Spanish Obstetric Safety Group (GESO)**, suggest that the true figure is higher than the official one, although they cover only some births. Spain does not yet have a national confidential enquiry comparable to the British one.
 
 ## Why harm happens
 

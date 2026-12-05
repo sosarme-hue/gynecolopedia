@@ -32,13 +32,13 @@ Tras la salida de la placenta, el útero se contrae con fuerza. Esas contraccion
 | **HPP secundaria o tardía** | Entre las **24 horas y las 12 semanas** posparto (a menudo por restos placentarios o infección) |
 | **HPP grave** | Habitualmente, **1.000 mL o más** o necesidad de transfusión |
 
-El cambio de 2025 se basa en un metaanálisis de la OMS con datos individuales de más de **312.000 mujeres** de 12 estudios, publicado en *The Lancet* en octubre de 2025, que mostró que una pérdida medida por debajo de 500 mL combinada con signos hemodinámicos anómalos identifica bien a las mujeres en riesgo de muerte o complicaciones graves.
+El cambio de 2025 se basa en un metaanálisis de la OMS con datos individuales de **cientos de miles de mujeres** de varios estudios, publicado en *The Lancet* en octubre de 2025, que mostró que una pérdida medida por debajo de 500 mL combinada con signos hemodinámicos anómalos identifica bien a las mujeres en riesgo de muerte o complicaciones graves.
 
 ## Cuánto afecta
 
 - **Mundo**: el informe *Trends in maternal mortality 2000 to 2023* (OMS, UNICEF, UNFPA, Banco Mundial y División de Población de la ONU, abril de 2025) estimó **260.000 muertes maternas en 2023**, con una razón de 197 por 100.000 nacidos vivos; el 70 % ocurrieron en África subsahariana. La OMS calculaba en 2023 que unos **14 millones de mujeres** sufren una HPP cada año, y en octubre de 2025 cifró en **casi 45.000** las muertes anuales; más del 85 % de ellas ocurren en África subsahariana y el sur de Asia (documentos previos de la OMS hablaban de unas 70.000).
 - **Reino Unido**: en el último informe de MBRRACE-UK (muertes de 2021-2023), la mortalidad materna fue de **11,33 por 100.000 maternidades** (excluyendo la COVID-19). La hemorragia obstétrica fue la cuarta causa directa, por detrás de la trombosis, la sepsis y el suicidio.
-- **España**: la mortalidad materna es baja, pero el INE la infraestima. Un registro impulsado por la SEGO estimó **7,1 muertes por 100.000 nacidos vivos en 2022**, más del doble de la cifra oficial de años previos. La hemorragia sigue figurando entre las primeras causas de muerte y de **morbilidad materna grave** (ingreso en UCI, histerectomía, transfusión masiva). Ver [mortalidad materna](../mortalidad-materna/).
+- **España**: la mortalidad materna es baja, pero el INE la infraestima. Los registros impulsados desde la obstetricia española (SEGO) han encontrado más muertes maternas que la estadística oficial, por lo que la cifra real es probablemente varias veces superior. La hemorragia sigue figurando entre las primeras causas de muerte y de **morbilidad materna grave** (ingreso en UCI, histerectomía, transfusión masiva). Ver [mortalidad materna](../mortalidad-materna/).
 
 ## Causas y factores de riesgo
 

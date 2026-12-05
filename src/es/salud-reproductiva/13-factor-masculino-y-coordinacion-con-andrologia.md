@@ -145,11 +145,11 @@ El pronóstico depende de la causa, de la duración de la infertilidad y, de for
 ## Fuentes
 
 1. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility: summary of recommendations](https://www.who.int/publications/i/item/B09599). Ginebra: OMS; 28 de noviembre de 2025.
-2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026;41(1):25-38. doi:10.1093/humrep/deaf212.
+2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026.
 3. World Health Organization. Infertility prevalence estimates, 1990-2021. Ginebra: OMS; 2023.
 4. World Health Organization. WHO laboratory manual for the examination and processing of human semen. 6.ª ed. Ginebra: OMS; 2021.
 5. Brannigan RE, et al. Updates to Male Infertility: AUA/ASRM Guideline (2024). *J Urol*. 2024;212(6):789-99. doi:10.1097/JU.0000000000004180.
-6. European Association of Urology Guidelines on Male Sexual and Reproductive Health: 2025 Update on Male Infertility. *Eur Urol*. 2025. doi:10.1016/j.eururo.2025.02.026.
+6. European Association of Urology Guidelines on Male Sexual and Reproductive Health: 2025 Update on Male Infertility. *Eur Urol*. 2025.
 7. Sociedad Española de Fertilidad. Registro Nacional de Actividad 2023 (presentado en diciembre de 2025). [sefertilidad.net](https://www.sefertilidad.net/).
 8. Levine H, et al. Temporal trends in sperm count: a systematic review and meta-regression analysis of samples collected globally in the 20th and 21st centuries. *Hum Reprod Update*. 2023;29(2):157-76.
 9. de Ligny W, et al. Antioxidants for male subfertility. *Cochrane Database Syst Rev*. 2022.

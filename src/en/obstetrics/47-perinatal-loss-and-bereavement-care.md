@@ -11,7 +11,7 @@ rel: obstetricia/muerte-fetal-anteparto, obstetricia/salud-mental-perinatal, obs
 **In brief**
 
 - **What it is:** The death of a baby during pregnancy (fetal death), during birth or in the first weeks of life (neonatal death), and the care given to the mother, partner and family at that time and afterwards. It also includes, with its own features, early pregnancy loss and termination of pregnancy for serious anomalies.
-- **How common it is:** According to the United Nations Inter-agency Group for Child Mortality Estimation (UN IGME), there were around **1.9 million stillbirths** from 28 weeks worldwide in 2021. In Spain and the UK stillbirth rates are low, but every year hundreds of families are affected.
+- **How common it is:** According to the United Nations Inter-agency Group for Child Mortality Estimation (UN IGME), there were around **1.9 million stillbirths** from 28 weeks worldwide in 2021, and a similar number in 2023 (2025 report). In Spain and the UK stillbirth rates are low, but every year hundreds of families are affected.
 - **Symptoms or how it is found:** Often through **reduced or absent fetal movements**, bleeding or pain, or a finding on a routine scan. Fetal death is confirmed by ultrasound.
 - **Treatment and follow-up:** Honest, warm communication, time to decide, choices about the birth, the chance to see and say goodbye to the baby, investigation of the cause, lactation support, practical arrangements and a follow-up appointment. Grief needs support and sometimes professional help.
 
@@ -141,14 +141,15 @@ After a loss, the risk of **depression, anxiety and post-traumatic stress** rise
 ## Sources
 
 1. United Nations Inter-agency Group for Child Mortality Estimation (UN IGME). *Never Forgotten: The situation of stillbirth around the globe*. New York: UNICEF; 2023.
-2. Heazell AEP, Siassakos D, Blencowe H, et al. Stillbirths: economic and psychosocial consequences. *Lancet*. 2016;387:604-16.
-3. MBRRACE-UK. *Perinatal Mortality Surveillance: UK perinatal deaths of babies born in 2022*. Leicester: The Infant Mortality and Morbidity Studies; 2024.
-4. MBRRACE-UK. *Saving Lives, Improving Mothers' Care: Confidential Enquiries into Maternal Deaths and Morbidity 2021-23*. Oxford: NPEU; September 2025.
-5. Prevalence of co-morbid anxiety and depression in pregnancy and postpartum: a systematic review and meta-analysis. *Psychol Med*. 2025.
-6. American College of Obstetricians and Gynecologists; Society for Maternal-Fetal Medicine. Management of stillbirth. Obstetric Care Consensus No. 10. *Obstet Gynecol*. 2020;135:e110-32.
-7. Royal College of Obstetricians and Gynaecologists. *Late intrauterine fetal death and stillbirth*. Green-top Guideline No. 55. London: RCOG; 2010.
-8. [National Bereavement Care Pathway](https://nbcpathway.org.uk/) (UK).
-9. Spain. Law 20/2011 of 21 July on the Civil Registry (fourth additional provision, as amended). *Boletín Oficial del Estado*.
-10. Instituto Nacional de Estadística. [Natural Population Movement: late fetal deaths](https://www.ine.es/).
+2. United Nations Inter-agency Group for Child Mortality Estimation (UN IGME). [Standing Up for Stillbirth: Current estimates and key interventions](https://data.unicef.org/resources/standing-up-for-stillbirth-report/). New York: UNICEF; 2025.
+3. Heazell AEP, Siassakos D, Blencowe H, et al. Stillbirths: economic and psychosocial consequences. *Lancet*. 2016;387:604-16.
+4. MBRRACE-UK. *Perinatal Mortality Surveillance: UK perinatal deaths of babies born in 2022*. Leicester: The Infant Mortality and Morbidity Studies; 2024.
+5. MBRRACE-UK. *Saving Lives, Improving Mothers' Care: Confidential Enquiries into Maternal Deaths and Morbidity 2021-23*. Oxford: NPEU; September 2025.
+6. Prevalence of co-morbid anxiety and depression in pregnancy and postpartum: a systematic review and meta-analysis. *Psychol Med*. 2025.
+7. American College of Obstetricians and Gynecologists; Society for Maternal-Fetal Medicine. Management of stillbirth. Obstetric Care Consensus No. 10. *Obstet Gynecol*. 2020;135:e110-32.
+8. Royal College of Obstetricians and Gynaecologists. *Late intrauterine fetal death and stillbirth*. Green-top Guideline No. 55. London: RCOG; 2010.
+9. [National Bereavement Care Pathway](https://nbcpathway.org.uk/) (UK).
+10. Spain. Law 20/2011 of 21 July on the Civil Registry (fourth additional provision, as amended). *Boletín Oficial del Estado*.
+11. Instituto Nacional de Estadística. [Natural Population Movement: late fetal deaths](https://www.ine.es/).
 
 *Sources reviewed in December 2026.*

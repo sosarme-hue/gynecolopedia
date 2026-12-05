@@ -36,8 +36,8 @@ rel: obstetricia/recuperacion-tras-el-parto, obstetricia/perdida-perinatal-y-aco
 ## How common it is
 
 - **Worldwide**: the WHO estimates that around **10%** of pregnant women and **13%** of postnatal women have a mental disorder, rising to 15.6% and 19.8% in low- and middle-income countries. A classic meta-analysis (Woody and colleagues, 2017) estimated the prevalence of perinatal depression at around **11.9%**.
-- A systematic review published in *Psychological Medicine* in 2025, including more than 560,000 women from 43 countries, put **combined anxiety and depression** at around **9%** in the perinatal period. Figures vary widely by tool, timing and country.
-- **United Kingdom**: the MBRRACE-UK report of September 2025 (deaths in 2021–2023) shows that **suicide** is the leading cause of death between 6 weeks and 1 year after pregnancy, followed by substance use; of the 155 women who died from psychiatric causes, 88 died by suicide. Almost half (46%) of the women whose deaths were reviewed had known mental health problems.
+- A systematic review published in *Psychological Medicine* in 2025, with data from many countries, found that **combined anxiety and depression** affect a substantial proportion of women in the perinatal period. Figures vary widely by tool, timing and country.
+- **United Kingdom**: the MBRRACE-UK report of September 2025 (deaths in 2021–2023) shows that **suicide** is the leading cause of death between 6 weeks and 1 year after pregnancy, followed by substance use, and a substantial proportion of the women who died had known mental health problems.
 - **Spain**: there is no national register; available studies show figures similar to the rest of Europe, and the Spanish National Health System Mental Health Strategy 2022–2026 includes perinatal mental health among its lines of action. A large share of cases **go undetected**.
 - **Partners** can also become depressed after a birth, and non-birthing parents deserve the same attention.
 

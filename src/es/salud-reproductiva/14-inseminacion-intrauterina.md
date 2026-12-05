@@ -118,7 +118,7 @@ La **cartera común de servicios del Sistema Nacional de Salud** incluye la inse
 
 1. Sociedad Española de Fertilidad. Registro Nacional de Actividad 2023 (presentado en diciembre de 2025). [sefertilidad.net](https://www.sefertilidad.net/).
 2. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility: summary of recommendations](https://www.who.int/publications/i/item/B09599). Ginebra: OMS; 2025.
-3. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026;41(1):25-38. doi:10.1093/humrep/deaf212.
+3. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026.
 4. ESHRE Guideline Group on Unexplained Infertility. Evidence-based guideline: unexplained infertility. *Hum Reprod*. 2023.
 5. ESHRE. [Ovarian stimulation for IVF/ICSI: guideline update](https://www.eshre.eu/Guidelines-and-Legal/Guidelines). Noviembre de 2025.
 6. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (CG156)](https://www.nice.org.uk/guidance/cg156). Última actualización 2017.

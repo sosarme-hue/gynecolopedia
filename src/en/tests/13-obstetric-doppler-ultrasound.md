@@ -76,7 +76,7 @@ These patterns are **a general guide**: the team integrates Doppler, gestational
 ## Sensitivity, specificity and limitations
 
 - **In high-risk pregnancies** it works: a Cochrane review (Alfirevic and colleagues, 2017) showed that umbilical Doppler **reduces perinatal death** (risk ratio 0.71) and is associated with fewer inductions and caesareans.
-- **In low-risk pregnancies**, routine Doppler does not improve outcomes (Cochrane, 2015). The **RATIO37** trial (*Lancet*, 2024), with over 11,000 low-risk women in nine hospitals in six countries, did not show that knowing the CPR at 36-37 weeks and planning birth when it was low reduced perinatal mortality.
+- **In low-risk pregnancies**, routine Doppler does not improve outcomes (Cochrane, 2015). The international **RATIO37** trial (*Lancet*, 2024), with over 11,000 low-risk women, did not show that knowing the CPR at 36-37 weeks and planning birth when it was low reduced perinatal mortality.
 - **Timing of birth in early FGR:** the **TRUFFLE** trial (*Lancet*, 2015) supported using late ductus venosus changes, together with CTG variability, to time delivery between 26 and 32 weeks. TRUFFLE 2, in late FGR, is ongoing.
 - **Variability:** indices change with heart rate, movements and technique; an isolated abnormal value is repeated.
 - **Pre-eclampsia screening:** uterine artery PI alone has only modest detection; it improves markedly when combined with blood pressure and PlGF.

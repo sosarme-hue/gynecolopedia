@@ -45,7 +45,7 @@ Randomised WHI data, however, showed that **oestrogen alone** in women without a
 
 - **NICE NG23 (2024)** provides risk tables to discuss with each woman and reminds that MHT is the most effective treatment for [hot flushes](../../ginecologia/sofocos-y-sintomas-vasomotores/).
 - **The Menopause Society (2022)** considers that for healthy women under 60 or within 10 years of menopause, benefits usually outweigh risks.
-- **FDA (November 2025)** announced removal of the 2003 boxed warning on breast cancer, cardiovascular disease and dementia from MHT products; the warning on endometrial cancer with oestrogen alone remains. In February 2026 it approved the first revised labels.
+- **FDA (November 2025)** announced removal of the 2003 boxed warning on breast cancer, cardiovascular disease and dementia from MHT products; the warning on endometrial cancer with oestrogen alone remains. The changes are being carried into each product's labelling.
 
 **Important:** softer warnings do not mean MHT is "harmless"; it is still not indicated to prevent chronic disease and is generally contraindicated after breast cancer.
 
@@ -70,6 +70,6 @@ Randomised WHI data, however, showed that **oestrogen alone** in women without a
 2. Manson JE, Crandall CJ, Rossouw JE, et al. The Women's Health Initiative randomized trials and clinical practice: a review. *JAMA*. 2024. [doi:10.1001/jama.2024.6542](https://doi.org/10.1001/jama.2024.6542)
 3. NICE. [Menopause: identification and management (NG23)](https://www.nice.org.uk/guidance/ng23). Updated November 2024.
 4. The 2022 Hormone Therapy Position Statement of The North American Menopause Society. *Menopause*. 2022;29(7):767-794.
-5. FDA. Announcement on removal of the boxed warning from menopausal hormone therapy, 10 November 2025, and approval of labelling changes, February 2026.
+5. FDA. Announcement on removal of the boxed warning from menopausal hormone therapy, 10 November 2025.
 6. Collaborative Group on Epidemiological Studies of Ovarian Cancer. Menopausal hormone use and ovarian cancer risk. *Lancet*. 2015;385(9980):1835-1842.
 7. Vinogradova Y, Coupland C, Hippisley-Cox J. Use of hormone replacement therapy and risk of breast cancer: nested case-control studies using the QResearch and CPRD databases. *BMJ*. 2020;371:m3873.

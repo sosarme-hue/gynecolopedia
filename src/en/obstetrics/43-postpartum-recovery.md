@@ -92,7 +92,7 @@ Beyond the baby blues, 10-20% of women experience **perinatal depression**, and 
 
 ### If there were complications
 
-[Pre-eclampsia](../preeclampsia-y-eclampsia/), [gestational diabetes](../diabetes-gestacional/), preterm birth or fetal growth restriction increase long-term cardiovascular and metabolic risk. They need blood pressure checks, glucose testing and a follow-up plan, covered in [postpartum follow-up of pregnancy complications](../seguimiento-posparto-de-complicaciones-del-embarazo/). In May 2026 the American College of Cardiology published, with the endorsement of ACOG and other societies, a consensus document on postpartum cardiovascular care that extends this follow-up across the whole first year.
+[Pre-eclampsia](../preeclampsia-y-eclampsia/), [gestational diabetes](../diabetes-gestacional/), preterm birth or fetal growth restriction increase long-term cardiovascular and metabolic risk. They need blood pressure checks, glucose testing and a follow-up plan, covered in [postpartum follow-up of pregnancy complications](../seguimiento-posparto-de-complicaciones-del-embarazo/). The European Society of Cardiology hypertension guideline (ESC, 2024) treats these pregnancy complications as **cardiovascular risk modifiers** that should be recorded in the medical history.
 
 ## Leave and work
 
@@ -130,7 +130,7 @@ Seek advice soon if low mood lasts more than two weeks, you have persistent urin
 1. World Health Organization. WHO recommendations on maternal and newborn care for a positive postnatal experience. Geneva: WHO; 2022.
 2. National Institute for Health and Care Excellence. [Postnatal care (NG194)](https://www.nice.org.uk/guidance/ng194). 2021.
 3. American College of Obstetricians and Gynecologists. Optimizing postpartum care. Committee Opinion No. 736. *Obstet Gynecol*. 2018;131:e140-50 (reaffirmed 2021).
-4. American College of Cardiology. Expert Consensus Decision Pathway on postpartum cardiovascular care, endorsed by ACNM, ACOG and SMFM. May 2026.
+4. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. *Eur Heart J*. 2024;45:3912-4018.
 5. Spain. Royal Decree-Law 9/2025 of 29 July extending birth and childcare leave. *BOE*, 30 July 2025.
 6. World Health Organization. WHO guidelines on physical activity and sedentary behaviour. Geneva: WHO; 2020.
 7. World Health Organization. Report of a WHO technical consultation on birth spacing. Geneva: WHO; 2005.

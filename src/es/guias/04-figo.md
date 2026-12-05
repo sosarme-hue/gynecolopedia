@@ -10,7 +10,7 @@ rel: guias/recomendaciones-de-la-oms-sobre-embarazo-y-parto, guias/esgo, guias/a
 ---
 **En resumen**
 
-- **Qué es:** La **Federación Internacional de Ginecología y Obstetricia (FIGO)** es la organización que agrupa a las sociedades nacionales de la especialidad de todo el mundo, entre ellas la [SEGO](../sego-y-sus-protocolos/). Fundada en 1954, tiene su sede en Londres y reúne a **más de 135 sociedades miembro**.
+- **Qué es:** La **Federación Internacional de Ginecología y Obstetricia (FIGO)** es la organización que agrupa a las sociedades nacionales de la especialidad de todo el mundo, entre ellas la [SEGO](../sego-y-sus-protocolos/). Fundada en 1954, tiene su sede en Londres y reúne a **más de 130 sociedades miembro**.
 - **Qué publica:** Sistemas que usa todo el mundo, como la **estadificación FIGO** del cáncer ginecológico y la clasificación **PALM-COEIN** del sangrado uterino anormal, además de recomendaciones clínicas y declaraciones sobre salud y derechos de las mujeres. Su revista es el ***International Journal of Gynecology & Obstetrics*** (IJGO).
 - **Novedad clave:** En octubre de 2025, en su XXV Congreso Mundial de Ciudad del Cabo, la FIGO presentó con la **OMS** y la Confederación Internacional de Matronas (ICM) las nuevas recomendaciones mundiales sobre **hemorragia posparto**.
 - **Cómo usarla:** Sus clasificaciones son el «idioma común» de informes, ensayos y registros. Sus recomendaciones clínicas están pensadas para contextos con recursos muy distintos y se adaptan en cada país.
@@ -19,7 +19,7 @@ rel: guias/recomendaciones-de-la-oms-sobre-embarazo-y-parto, guias/esgo, guias/a
 
 ## Quién es la FIGO
 
-La FIGO se fundó en **1954** para reunir a las sociedades nacionales de ginecología y obstetricia. Hoy agrupa a **más de 135 sociedades** de todos los continentes y mantiene relación oficial con la **OMS**. Su misión declarada es mejorar la salud y los derechos de las mujeres y reducir las desigualdades en su atención, con especial atención a los países de ingresos bajos y medios.
+La FIGO se fundó en **1954** para reunir a las sociedades nacionales de ginecología y obstetricia. Hoy agrupa a **más de 130 sociedades** de todos los continentes y mantiene relación oficial con la **OMS**. Su misión declarada es mejorar la salud y los derechos de las mujeres y reducir las desigualdades en su atención, con especial atención a los países de ingresos bajos y medios.
 
 Se gobierna mediante una asamblea general de sociedades y un consejo. En la asamblea de 2025 fue elegido presidente para 2025-2027 el alemán **Frank Louwen**, que sucedió a la keniana **Anne Kihara**.
 

@@ -10,7 +10,7 @@ rel: guias/recomendaciones-de-la-oms-sobre-embarazo-y-parto, guias/esgo, guias/a
 ---
 **In brief**
 
-- **What it is:** The **International Federation of Gynecology and Obstetrics (FIGO)** brings together the national obstetric and gynaecological societies of the world, including the RCOG and the Spanish [SEGO](../sego-y-sus-protocolos/). Founded in 1954 and based in London, it has **more than 135 member societies**.
+- **What it is:** The **International Federation of Gynecology and Obstetrics (FIGO)** brings together the national obstetric and gynaecological societies of the world, including the RCOG and the Spanish [SEGO](../sego-y-sus-protocolos/). Founded in 1954 and based in London, it has **more than 130 member societies**.
 - **What it publishes:** Systems used worldwide, such as **FIGO staging** of gynaecological cancer and the **PALM-COEIN** classification of abnormal uterine bleeding, as well as clinical recommendations and statements on women's health and rights. Its journal is the ***International Journal of Gynecology & Obstetrics*** (IJGO).
 - **Key news:** In October 2025, at its 25th World Congress in Cape Town, FIGO launched new global **postpartum haemorrhage** recommendations with the **World Health Organization (WHO)** and the International Confederation of Midwives (ICM).
 - **How to use it:** Its classifications are the "common language" of reports, trials and registries. Its clinical recommendations are designed for very different resource settings and are adapted in each country.
@@ -19,7 +19,7 @@ rel: guias/recomendaciones-de-la-oms-sobre-embarazo-y-parto, guias/esgo, guias/a
 
 ## Who FIGO is
 
-FIGO was founded in **1954** to bring national obstetric and gynaecological societies together. Today it has **more than 135 member societies** on every continent and is in official relations with the **WHO**. Its stated mission is to improve women's health and rights and to reduce inequalities in their care, with particular attention to low- and middle-income countries.
+FIGO was founded in **1954** to bring national obstetric and gynaecological societies together. Today it has **more than 130 member societies** on every continent and is in official relations with the **WHO**. Its stated mission is to improve women's health and rights and to reduce inequalities in their care, with particular attention to low- and middle-income countries.
 
 It is governed by a general assembly of member societies and a board. At the 2025 assembly, **Frank Louwen** of Germany was elected President for 2025-2027, succeeding **Anne Kihara** of Kenya.
 

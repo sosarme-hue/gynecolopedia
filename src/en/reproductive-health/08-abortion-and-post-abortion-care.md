@@ -1,6 +1,6 @@
 ---
 title: Abortion and post-abortion care
-desc: Induced abortion is safe healthcare when recommended methods are used. Spain recorded 106,172 in 2024 and England and Wales 277,970 in 2023. The law, medical and surgical methods, effectiveness, real risks, contraception afterwards, warning signs and myths.
+desc: Induced abortion is safe healthcare when recommended methods are used. Spain recorded 106,172 in 2024 and England and Wales more than 250,000 a year. The law, medical and surgical methods, effectiveness, real risks, contraception afterwards, warning signs and myths.
 img: salud--interrupcion-del-embarazo-y
 img_alt: Illustration of a health professional talking with a patient
 img_pie: Abortion care includes information, support, the procedure itself and aftercare.
@@ -11,7 +11,7 @@ rel: farmacos/misoprostol-y-mifepristona, tratamientos/legrado-y-aspiracion-uter
 **In brief**
 
 - **What it is:** Ending a pregnancy at the pregnant person's request or for medical reasons, using **medicines** (mifepristone and misoprostol) or a **surgical procedure** (vacuum aspiration). Aftercare includes checking it is complete, treating complications, offering contraception and support.
-- **How common it is:** **Spain** recorded **106,172** induced abortions in **2024**, a rate of **12.36 per 1,000** women aged 15-44 (Ministry of Health, 2025). **England and Wales** recorded **277,970** in 2023. Worldwide there are about **73 million** induced abortions a year (WHO).
+- **How common it is:** **Spain** recorded **106,172** induced abortions in **2024**, a rate of **12.36 per 1,000** women aged 15-44 (Ministry of Health, 2025). **England and Wales** record more than **250,000** a year. Worldwide there are about **73 million** induced abortions a year (WHO).
 - **How safe it is:** With recommended methods and trained staff it is one of the safest procedures in medicine. **Unsafe** abortion (without training or by dangerous methods) remains a preventable cause of maternal death worldwide.
 - **Treatment and follow-up:** Watch for bleeding, pain and fever; confirm the outcome after a medical abortion; start contraception, if wanted, **the same day**; fertility returns within weeks.
 
@@ -29,7 +29,7 @@ It is distinct from **spontaneous pregnancy loss** (miscarriage; see [early preg
 | World | **45%** of abortions were unsafe in the 2010-2014 estimates, almost all in low- and middle-income countries | WHO |
 | Spain | **106,172** abortions in 2024 (+2.98% on 2023); rate **12.36 per 1,000** women aged 15-44 | Ministry of Health, IVE 2024 report (October 2025) |
 | Spain | Only **21%** took place in public hospitals; the rest in private clinics, largely publicly funded, with wide regional differences | Ministry of Health, 2025 |
-| England and Wales | **277,970** abortions in 2023; **87%** medical, **72%** with both pills taken at home and **89%** at 9 weeks or less | Department of Health and Social Care, January 2026 |
+| England and Wales | More than **250,000** abortions a year (251,377 in 2022, more in 2023); around **9 in 10** medical and the great majority before 10 weeks | Department of Health and Social Care, 2022 and 2023 statistics |
 
 In Spain the great majority of abortions are carried out at the woman's request within the first 14 weeks, with a small proportion for health risk or severe fetal anomalies. The largest rise in the rate in 2024 was among women aged 35 to 39.
 
@@ -139,7 +139,7 @@ Where abortion is restricted, it does not disappear: it moves to unsafe methods.
 1. Ministerio de Sanidad (Spain). [Interrupciones voluntarias del embarazo. Final data for 2024](https://www.sanidad.gob.es/areas/promocionPrevencion/embarazo/docs/IVE_2024.pdf). Madrid; October 2025.
 2. World Health Organization. [Abortion: fact sheet](https://www.who.int/news-room/fact-sheets/detail/abortion). Updated December 2025.
 3. World Health Organization. *Abortion care guideline*. Geneva: WHO; 2022.
-4. Department of Health and Social Care. [Abortion statistics, England and Wales: 2023](https://www.gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2023). Published January 2026.
+4. Department of Health and Social Care. [Abortion statistics, England and Wales: 2023](https://www.gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2023).
 5. National Institute for Health and Care Excellence (NICE). [Abortion care (NG140)](https://www.nice.org.uk/guidance/ng140). 2019.
 6. Spain. Organic Law 1/2023 of 28 February amending Organic Law 2/2010 on sexual and reproductive health and voluntary termination of pregnancy. *BOE* no. 51, 1 March 2023.
 7. Ministerio de Sanidad (Spain). Common National Health System guide on voluntary termination of pregnancy: medical method. 2022.

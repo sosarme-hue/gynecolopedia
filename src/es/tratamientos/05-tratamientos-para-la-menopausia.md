@@ -85,7 +85,7 @@ Consulta pronto si tienes un sangrado vaginal después de la menopausia, dolor e
 
 ## Situación en España
 
-La terapia hormonal clásica, el estrógeno vaginal, la tibolona y los ISRS están disponibles y la mayoría financiados. El fezolinetant (Veoza) está autorizado en la UE desde diciembre de 2023 y el elinzanetant (Lynkuet) desde noviembre de 2025; su financiación pública en España debe consultarse en el nomenclátor del Ministerio de Sanidad. La AEMPS y la Asociación Española para el Estudio de la Menopausia ofrecen información actualizada. El seguimiento suele hacerse en [atención primaria](../../atencion-integral/coordinacion-con-atencion-primaria/) con apoyo de ginecología.
+La terapia hormonal clásica, el estrógeno vaginal, la tibolona y los ISRS están disponibles; la financiación pública depende de cada producto. El fezolinetant (Veoza) está autorizado en la UE desde diciembre de 2023 y el elinzanetant (Lynkuet) desde noviembre de 2025; su financiación pública en España debe consultarse en el nomenclátor del Ministerio de Sanidad. La AEMPS y la Asociación Española para el Estudio de la Menopausia ofrecen información actualizada. El seguimiento suele hacerse en [atención primaria](../../atencion-integral/coordinacion-con-atencion-primaria/) con apoyo de ginecología.
 
 ## Fuentes
 

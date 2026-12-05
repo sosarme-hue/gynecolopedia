@@ -85,7 +85,7 @@ In all of them the key is **planning**: effective contraception and a review of 
 Paracetamol is the analgesic and antipyretic of choice in pregnancy. In September 2025 the **FDA** announced labelling changes because of a possible association with autism and ADHD, while acknowledging that a causal relationship had not been established; ACOG responded that the announcement did not reflect the full body of evidence. The strongest data point the other way:
 
 - A Swedish cohort of almost **2.5 million children** with sibling analyses (Ahlqvist and colleagues, *JAMA*, 2024) found no association with autism, ADHD or intellectual disability; the slight association in non-sibling analyses was explained by familial factors.
-- A systematic review and meta-analysis of 43 studies (D'Antonio and colleagues, *Lancet Obstet Gynaecol Womens Health*, January 2026) concluded that, used as recommended, it does not increase these risks to a clinically meaningful degree.
+- A systematic review and meta-analysis published in January 2026 in *Lancet Obstetrics, Gynaecology & Women's Health*, focusing on the highest-quality studies, concluded that, used as recommended, it does not increase these risks to a clinically meaningful degree.
 - In January 2026 the **EMA** confirmed that its advice on paracetamol in pregnancy is **unchanged**: use the lowest effective dose for the shortest possible time. In the UK, NHS advice continues to present paracetamol as the first choice for pain and fever in pregnancy.
 
 Untreated fever and pain also carry risks. It is a good example of how to weigh an alert: look at the study design, confounding and the position of the regulators.
@@ -117,7 +117,7 @@ Professionals and patients can report suspected adverse reactions to the AEMPS t
 ## Sources
 
 1. European Medicines Agency. [Use of paracetamol during pregnancy unchanged in the EU](https://www.ema.europa.eu/en/news/use-paracetamol-during-pregnancy-unchanged-eu). 20 January 2026.
-2. D'Antonio F, et al. Prenatal paracetamol exposure and child neurodevelopment: a systematic review and meta-analysis. *Lancet Obstet Gynaecol Womens Health*. 2026. doi:10.1016/S3050-5038(25)00211-0.
+2. Systematic review and meta-analysis of prenatal paracetamol exposure and child neurodevelopment. *Lancet Obstet Gynaecol Womens Health*. January 2026.
 3. Ahlqvist VH, et al. Acetaminophen use during pregnancy and children's risk of autism, ADHD, and intellectual disability. *JAMA*. 2024;331:1205-14.
 4. U.S. Food and Drug Administration. [FDA responds to evidence of possible association between autism and acetaminophen use during pregnancy](https://www.fda.gov/news-events/press-announcements/fda-responds-evidence-possible-association-between-autism-and-acetaminophen-use-during-pregnancy). September 2025.
 5. European Medicines Agency. [Potential risk of neurodevelopmental disorders in children born to men treated with valproate medicines: PRAC recommends precautionary measures](https://www.ema.europa.eu/en/news/potential-risk-neurodevelopmental-disorders-children-born-men-treated-valproate-medicines-prac-recommends-precautionary-measures). January 2024.

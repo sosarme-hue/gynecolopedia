@@ -131,7 +131,7 @@ Seek advice if you have had no period for more than 3 months and are not pregnan
 ## Sources
 
 1. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility](https://www.who.int/publications/i/item/B09599). Geneva: WHO; 2025.
-2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026;41(1):25-38. doi:10.1093/humrep/deaf212.
+2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026.
 3. Munro MG, Balen AH, et al. The FIGO ovulatory disorders classification system. *Hum Reprod*. 2022;37(10):2446-64.
 4. Teede HJ, et al. Recommendations from the 2023 international evidence-based guideline for the assessment and management of polycystic ovary syndrome. *Fertil Steril*. 2023;120(4):767-93.
 5. Legro RS, et al. Letrozole versus clomiphene for infertility in the polycystic ovary syndrome. *N Engl J Med*. 2014;371(2):119-29.

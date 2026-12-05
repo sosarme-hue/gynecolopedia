@@ -11,7 +11,7 @@ rel: obstetricia/muerte-fetal-anteparto, obstetricia/salud-mental-perinatal, obs
 **En resumen**
 
 - **Qué es:** La muerte de un bebé durante el embarazo (muerte fetal), en el parto o en las primeras semanas de vida (muerte neonatal), y la atención que reciben la madre, la pareja y la familia en ese momento y después. Incluye también, con sus particularidades, la pérdida gestacional temprana y la interrupción del embarazo por anomalías graves.
-- **Cuánto afecta:** Según el Grupo Interinstitucional de las Naciones Unidas para la Estimación de la Mortalidad Infantil (UN IGME), en 2021 hubo en el mundo alrededor de **1,9 millones de muertes fetales** a partir de las 28 semanas. En España y en el Reino Unido la mortinatalidad es baja, pero cada año afecta a cientos de familias.
+- **Cuánto afecta:** Según el Grupo Interinstitucional de las Naciones Unidas para la Estimación de la Mortalidad Infantil (UN IGME), hubo en el mundo alrededor de **1,9 millones de muertes fetales** a partir de las 28 semanas en 2021, y una cifra similar en 2023 (informe de 2025). En España y en el Reino Unido la mortinatalidad es baja, pero cada año afecta a cientos de familias.
 - **Síntomas o cómo se detecta:** A menudo, por la **disminución o ausencia de movimientos fetales**, un sangrado o un dolor, o por un hallazgo en una ecografía de control. El diagnóstico de muerte fetal se confirma con ecografía.
 - **Tratamiento y seguimiento:** Una comunicación honesta y cálida, tiempo para decidir, opciones sobre el parto, posibilidad de ver y despedirse del bebé, estudio de las causas, apoyo a la lactancia, trámites y una consulta posterior. El duelo necesita acompañamiento y, a veces, ayuda profesional.
 
@@ -143,14 +143,15 @@ Tras una pérdida aumenta el riesgo de **depresión, ansiedad y estrés postraum
 ## Fuentes
 
 1. United Nations Inter-agency Group for Child Mortality Estimation (UN IGME). *Never Forgotten: The situation of stillbirth around the globe*. Nueva York: UNICEF; 2023.
-2. Heazell AEP, Siassakos D, Blencowe H, et al. Stillbirths: economic and psychosocial consequences. *Lancet*. 2016;387:604-16.
-3. MBRRACE-UK. *Perinatal Mortality Surveillance: UK perinatal deaths of babies born in 2022*. Leicester: The Infant Mortality and Morbidity Studies; 2024.
-4. MBRRACE-UK. *Saving Lives, Improving Mothers' Care: Confidential Enquiries into Maternal Deaths and Morbidity 2021-23*. Oxford: NPEU; septiembre de 2025.
-5. Prevalence of co-morbid anxiety and depression in pregnancy and postpartum: a systematic review and meta-analysis. *Psychol Med*. 2025.
-6. American College of Obstetricians and Gynecologists; Society for Maternal-Fetal Medicine. Management of stillbirth. Obstetric Care Consensus No. 10. *Obstet Gynecol*. 2020;135:e110-32.
-7. Royal College of Obstetricians and Gynaecologists. *Late intrauterine fetal death and stillbirth*. Green-top Guideline No. 55. Londres: RCOG; 2010.
-8. [National Bereavement Care Pathway](https://nbcpathway.org.uk/) (Reino Unido).
-9. Ley 20/2011, de 21 de julio, del Registro Civil (disposición adicional cuarta, en su redacción vigente). *Boletín Oficial del Estado*.
-10. Instituto Nacional de Estadística. [Movimiento Natural de la Población: muertes fetales tardías](https://www.ine.es/).
+2. United Nations Inter-agency Group for Child Mortality Estimation (UN IGME). [Standing Up for Stillbirth: Current estimates and key interventions](https://data.unicef.org/resources/standing-up-for-stillbirth-report/). Nueva York: UNICEF; 2025.
+3. Heazell AEP, Siassakos D, Blencowe H, et al. Stillbirths: economic and psychosocial consequences. *Lancet*. 2016;387:604-16.
+4. MBRRACE-UK. *Perinatal Mortality Surveillance: UK perinatal deaths of babies born in 2022*. Leicester: The Infant Mortality and Morbidity Studies; 2024.
+5. MBRRACE-UK. *Saving Lives, Improving Mothers' Care: Confidential Enquiries into Maternal Deaths and Morbidity 2021-23*. Oxford: NPEU; septiembre de 2025.
+6. Prevalence of co-morbid anxiety and depression in pregnancy and postpartum: a systematic review and meta-analysis. *Psychol Med*. 2025.
+7. American College of Obstetricians and Gynecologists; Society for Maternal-Fetal Medicine. Management of stillbirth. Obstetric Care Consensus No. 10. *Obstet Gynecol*. 2020;135:e110-32.
+8. Royal College of Obstetricians and Gynaecologists. *Late intrauterine fetal death and stillbirth*. Green-top Guideline No. 55. Londres: RCOG; 2010.
+9. [National Bereavement Care Pathway](https://nbcpathway.org.uk/) (Reino Unido).
+10. Ley 20/2011, de 21 de julio, del Registro Civil (disposición adicional cuarta, en su redacción vigente). *Boletín Oficial del Estado*.
+11. Instituto Nacional de Estadística. [Movimiento Natural de la Población: muertes fetales tardías](https://www.ine.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

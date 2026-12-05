@@ -40,8 +40,8 @@ El protocolo también describe la **disbiosis** de la flora de la leche como pos
 
 - La ABM, en su protocolo de 2014 y en la revisión de 2022, cita estimaciones de estudios prospectivos del **3 al 20 %** de las mujeres que amamantan; la mayoría de los episodios ocurren en las **6 primeras semanas**, aunque pueden aparecer en cualquier momento, también durante el destete.
 - El **absceso mamario** es poco frecuente: aparece en una pequeña minoría de las mastitis, sobre todo si el tratamiento se retrasa o se interrumpe bruscamente la lactancia.
-- La mastitis es una de las causas más habituales de **abandono precoz** de la lactancia, tanto en España como en el Reino Unido, por el dolor y por el consejo, erróneo, de dejar de amamantar.
-- La OMS dedicó a la mastitis un documento técnico (*Mastitis: causes and management*, 2000) que sigue siendo referencia, y las guías de 2024-2026 coinciden en que **faltan ensayos aleatorizados** de calidad para muchos tratamientos.
+- La mastitis es una de las causas más habituales de **abandono precoz** de la lactancia, tanto en España como en el Reino Unido, por el dolor y por el consejo, erróneo, de dejar de amamantar. Según el *Global Breastfeeding Scorecard 2025* de la OMS y UNICEF, solo casi la mitad de los bebés del mundo reciben lactancia exclusiva hasta los 6 meses, por lo que resolver bien estos problemas tiene importancia para la salud pública.
+- La OMS dedicó a la mastitis un documento técnico (*Mastitis: causes and management*, 2000) que sigue siendo referencia, y las guías más recientes coinciden en que **faltan ensayos aleatorizados** de calidad para muchos tratamientos.
 
 ## Causas y factores de riesgo
 
@@ -165,8 +165,8 @@ Para entender los cambios del cuerpo tras el parto, lee [recuperación tras el p
 
 1. Mitchell KB, Johnson HM, Rodríguez JM, et al. Academy of Breastfeeding Medicine Clinical Protocol #36: The Mastitis Spectrum, revised 2022. *Breastfeed Med*. 2022;17(5):360-76.
 2. Amir LH; Academy of Breastfeeding Medicine Protocol Committee. ABM Clinical Protocol #4: Mastitis, revised March 2014. *Breastfeed Med*. 2014;9(5):239-43.
-3. American Society of Breast Surgeons, Society of Breast Imaging, and College of American Pathology 2025 Guidelines for the Management of Infectious and Inflammatory Lesions of the Breast. *JAMA Surg*. 2026 (publicación anticipada en línea). doi:10.1001/jamasurg.2026.0613.
-4. Ammann AM, et al. Breast infections: a review of current literature. *Am J Surg*. 2024.
+3. American Society of Breast Surgeons, Society of Breast Imaging, and College of American Pathology 2025 Guidelines for the Management of Infectious and Inflammatory Lesions of the Breast. *JAMA Surg*. 2026 (publicación anticipada en línea).
+4. World Health Organization, UNICEF. [Global Breastfeeding Scorecard 2025](https://www.globalbreastfeedingcollective.org/documents/global-breastfeeding-scorecard-2025). Global Breastfeeding Collective; 2025.
 5. Organización Mundial de la Salud. *Mastitis: causes and management*. Ginebra: OMS; 2000.
 6. Jahanfar S, Ng CJ, Teng CL. Antibiotics for mastitis in breastfeeding women. *Cochrane Database Syst Rev*. 2013;(2):CD005458.
 7. Organización Mundial de la Salud. [Lactancia materna](https://www.who.int/es/health-topics/breastfeeding).

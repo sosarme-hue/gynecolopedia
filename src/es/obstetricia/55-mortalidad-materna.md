@@ -46,7 +46,7 @@ El informe *Trends in maternal mortality 2000 to 2023* (OMS, UNICEF, UNFPA, Banc
 
 - La razón mundial en 2023 fue de **197 por 100.000 nacidos vivos**, casi tres veces la meta de los **Objetivos de Desarrollo Sostenible (ODS 3.1)**: menos de **70 por 100.000** en 2030.
 - Desde el año 2000 ha bajado en torno a un **40 %**, pero el ritmo se ha frenado: desde 2016 apenas desciende un 1,5 % al año.
-- El **África subsahariana** concentra aproximadamente el **70 %** de las muertes, y Asia central y meridional casi el **17 %**. Los países en conflicto o en situación de fragilidad suman el **64 %**.
+- El **África subsahariana** concentra aproximadamente el **70 %** de las muertes, y Asia central y meridional casi el **17 %**. Una gran parte de las muertes se concentra en países en conflicto o en situación de fragilidad.
 - Los propios autores advierten que las cifras no son directamente comparables con las de informes anteriores por cambios de método.
 
 ### En España

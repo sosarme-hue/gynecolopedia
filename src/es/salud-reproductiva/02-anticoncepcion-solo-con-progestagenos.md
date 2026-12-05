@@ -25,7 +25,7 @@ Los **progestágenos** son sustancias sintéticas que imitan a la progesterona. 
 | **Píldora de drospirenona** | Drospirenona 4 mg | 24 comprimidos activos y 4 inactivos | Inhibe la ovulación |
 | **Píldoras «tradicionales»** | Levonorgestrel, noretisterona o norgestrel | Diaria continua | Sobre todo el moco cervical; no se comercializan en España |
 | **[Inyección](../inyeccion-anticonceptiva/)** | Acetato de medroxiprogesterona | Cada 12-13 semanas | Inhibe la ovulación |
-| **[Implante](../implantes-anticonceptivos/)** | Etonogestrel | 3 años (5 en EE. UU. desde 2026) | Inhibe la ovulación |
+| **[Implante](../implantes-anticonceptivos/)** | Etonogestrel | 3 años en Europa (la FDA ha ampliado el plazo en EE. UU.) | Inhibe la ovulación |
 | **[DIU hormonal](../dispositivos-intrauterinos/)** | Levonorgestrel | 3 a 8 años según el modelo | Efecto local en el útero y el moco |
 
 Esta ficha se centra en las **píldoras**; las otras formas tienen su propia ficha. La ficha de [anticonceptivos hormonales](../../farmacos/anticonceptivos-hormonales/) repasa los principios activos.
@@ -113,7 +113,7 @@ Con la drospirenona, que incluye cuatro días sin hormona, el patrón suele ser 
 
 1. Faculty of Sexual and Reproductive Healthcare. Progestogen-only pills (agosto de 2022, actualizada en julio de 2023).
 2. World Health Organization. Medical eligibility criteria for contraceptive use. 6.ª ed. Ginebra: OMS; 2025.
-3. College of Sexual and Reproductive Healthcare. UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). *BMJ Sex Reprod Health*. 2026;52:1-138.
+3. College of Sexual and Reproductive Healthcare. UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). Londres: CoSRH; 2025.
 4. Nguyen AT, et al. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(4):1-126.
 5. Curtis KM, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(3).
 6. Yonis H, et al. Stroke and myocardial infarction with contemporary hormonal contraception: real-world, nationwide, prospective cohort study. *BMJ*. 2025;388:e082801.

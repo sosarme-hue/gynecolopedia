@@ -116,7 +116,7 @@ After laparoscopy, seek advice if you have a fever, abdominal pain that gets wor
 
 1. American College of Obstetricians and Gynecologists. Practice Bulletin No. 208: Benefits and risks of sterilization. *Obstet Gynecol*. 2019;133:e194-207.
 2. American College of Obstetricians and Gynecologists. Committee Opinion No. 774: Opportunistic salpingectomy as a strategy for epithelial ovarian cancer prevention. *Obstet Gynecol*. 2019;133:e279-84.
-3. Nguyen AT, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(3):1-77.
+3. Curtis KM, Nguyen AT, Tepper NK, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(3):1-77.
 4. European Association of Urology. *EAU Guidelines on Sexual and Reproductive Health* (male contraception and vasectomy chapter). 2025 edition.
 5. Peterson HB, et al. The risk of pregnancy after tubal sterilization: findings from the U.S. Collaborative Review of Sterilization. *Am J Obstet Gynecol*. 1996;174:1161-70.
 6. Hillis SD, et al. Poststerilization regret: findings from the United States Collaborative Review of Sterilization. *Obstet Gynecol*. 1999;93:889-95.

@@ -33,7 +33,7 @@ Para la recuperación general tras el parto, ver [recuperación tras el parto](.
 - Los **trastornos hipertensivos del embarazo** ([hipertensión gestacional](../hipertension-gestacional/) y [preeclampsia](../preeclampsia-y-eclampsia/)) complican alrededor del 5-10 % de los embarazos en el mundo y son una de las principales causas de mortalidad materna.
 - La **[diabetes gestacional](../diabetes-gestacional/)** tiene una frecuencia muy variable según los criterios diagnósticos; en España, con los criterios en dos pasos que usa la mayoría de los centros, suele situarse en torno al 10-12 %.
 - El **parto prematuro** afecta a alrededor del 10 % de los nacimientos en el mundo y al 6-7 % en España.
-- En el Reino Unido, el informe MBRRACE-UK de 2025 (muertes de 2021-2023) sitúa la **trombosis y la tromboembolia** como primera causa de muerte materna directa hasta las 6 semanas, seguidas de las **cardiopatías**; más allá de las 6 semanas, el **suicidio**. Estos datos refuerzan que el seguimiento posparto debe atender a la vez al cuerpo y a la salud mental.
+- En el Reino Unido, el informe MBRRACE-UK de 2025 (muertes de 2021-2023) sitúa la **trombosis y la tromboembolia** como primera causa directa de muerte materna y las **cardiopatías** como primera causa indirecta; entre las 6 semanas y el año tras el parto destaca el **suicidio**. Estos datos refuerzan que el seguimiento posparto debe atender a la vez al cuerpo y a la salud mental.
 
 ## Qué complicaciones dejan riesgos y cuáles
 

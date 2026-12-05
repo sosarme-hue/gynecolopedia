@@ -33,11 +33,11 @@ El informe *Trends in maternal mortality 2000 to 2023*, publicado por la OMS y o
 
 ### En Europa y el Reino Unido
 
-El programa británico **MBRRACE-UK** investiga de forma confidencial todas las muertes maternas. Su informe de septiembre de 2025 registró **257 muertes** en 2021-2023 entre algo más de dos millones de mujeres que dieron a luz: **12,82 por 100.000 maternidades**. La primera causa fue el **tromboembolismo**, seguida de la **cardiopatía**. Las mujeres negras tienen casi **tres veces más riesgo** de morir que las blancas, y las muertes tardías, muchas relacionadas con la salud mental, han aumentado.
+El programa británico **MBRRACE-UK** investiga de forma confidencial todas las muertes maternas. Su informe de septiembre de 2025 registró **257 muertes** en 2021-2023 entre algo más de dos millones de mujeres que dieron a luz: **12,82 por 100.000 maternidades**. La primera causa fue el **tromboembolismo**, seguida de la **cardiopatía**. Las mujeres negras tienen **más del doble de riesgo** de morir que las blancas, y las muertes tardías, muchas relacionadas con la salud mental, han aumentado.
 
 ### En España
 
-El **INE** registró una razón de **3,43 por 100.000 nacidos vivos en 2023** y de **5,03 en 2024**. Son cifras bajas en comparación internacional, pero las estadísticas oficiales se basan en los certificados de defunción y no captan bien las muertes indirectas ni las tardías. Un registro del **Grupo Español de Seguridad Obstétrica (GESO)** estimó para 2021 una razón varias veces superior a la oficial, aunque cubrió solo parte de los nacimientos. España no dispone todavía de un sistema nacional de investigación confidencial comparable al británico.
+El **INE** registró una razón de **3,43 por 100.000 nacidos vivos en 2023** y de **5,03 en 2024**. Son cifras bajas en comparación internacional, pero las estadísticas oficiales se basan en los certificados de defunción y no captan bien las muertes indirectas ni las tardías. Los registros voluntarios de sociedades científicas, como el del **Grupo Español de Seguridad Obstétrica (GESO)**, sugieren que la cifra real es más alta que la oficial, aunque solo cubren parte de los nacimientos. España no dispone todavía de un sistema nacional de investigación confidencial comparable al británico.
 
 ## Por qué se producen los daños
 

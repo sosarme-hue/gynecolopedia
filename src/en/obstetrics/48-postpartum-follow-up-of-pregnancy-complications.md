@@ -33,7 +33,7 @@ For general recovery after birth, see [recovery after birth](../recuperacion-tra
 - **Hypertensive disorders of pregnancy** ([gestational hypertension](../hipertension-gestacional/) and [pre-eclampsia](../preeclampsia-y-eclampsia/)) complicate around 5–10% of pregnancies worldwide and are a leading cause of maternal mortality.
 - **[Gestational diabetes](../diabetes-gestacional/)** varies widely in frequency with the diagnostic criteria; in Spain, using the two-step criteria followed by most centres, it is usually around 10–12%.
 - **Preterm birth** affects around 10% of births worldwide and 6–7% in Spain.
-- In the UK, the 2025 MBRRACE-UK report (deaths in 2021–2023) found **thrombosis and thromboembolism** to be the leading direct cause of maternal death up to 6 weeks, followed by **heart disease**; beyond 6 weeks, **suicide**. These findings underline that postnatal follow-up must attend to both body and mind.
+- In the UK, the 2025 MBRRACE-UK report (deaths in 2021–2023) found **thrombosis and thromboembolism** to be the leading direct cause of maternal death and **heart disease** the leading indirect cause; between 6 weeks and 1 year after birth, **suicide** stands out. These findings underline that postnatal follow-up must attend to both body and mind.
 
 ## Which complications leave risks, and which risks
 

@@ -23,7 +23,7 @@ The method is standardised by the **World Health Organization laboratory manual*
 
 ## Why it matters
 
-Infertility is a problem **of the couple**: a male factor contributes, alone or together with a female factor, in around half of cases, according to the European Association of Urology (EAU) guideline. The EAU guideline, updated in 2025, recommends that every man with fertility problems has a **full andrological assessment** and that the female partner is investigated **in parallel**. The NICE fertility guideline (NG257, 2026) says the same: semen analysis is requested from the start, at the same time as her tests (see [male factor and coordination with andrology](../../salud-reproductiva/factor-masculino-y-coordinacion-con-andrologia/)).
+Infertility is a problem **of the couple**: a male factor contributes, alone or together with a female factor, in around half of cases, according to the European Association of Urology (EAU) guideline. The EAU guideline, updated in 2025, recommends that every man with fertility problems has a **full andrological assessment** and that the female partner is investigated **in parallel**. UK NICE guidance takes the same approach: semen analysis is requested from the start, at the same time as her tests (see [male factor and coordination with andrology](../../salud-reproductiva/factor-masculino-y-coordinacion-con-andrologia/)).
 
 ## What it is for: indications
 
@@ -91,7 +91,7 @@ The WHO itself stresses that **these are not fertility thresholds**: many men wi
 
 ### What happens after an abnormal result
 
-The NICE NG257 guideline (2026) recommends **repeating the semen analysis** if the first is abnormal, ideally **after three months**, or sooner if the deficiency is severe. If confirmed, it is completed with **testicular examination**, hormone tests and, depending on the case, scrotal ultrasound or genetic testing. The 2025 EAU guideline adds that men with abnormal semen analysis should be told they may have **a higher risk of other health problems**, which are worth assessing.
+The NICE fertility guideline (CG156, now replaced by NG257) recommended **repeating the semen analysis** if the first is abnormal, ideally **after three months**, or sooner if the deficiency is severe. If confirmed, it is completed with **testicular examination**, hormone tests and, depending on the case, scrotal ultrasound or genetic testing. The 2025 EAU guideline adds that men with abnormal semen analysis should be told they may have **a higher risk of other health problems**, which are worth assessing.
 
 ## Sensitivity, specificity and limitations
 

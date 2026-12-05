@@ -19,7 +19,7 @@ rel: obstetricia/cesarea, obstetricia/recuperacion-tras-el-parto, atencion-integ
 
 There is no single date. A [caesarean birth](../../obstetricia/cesarea/) is **major abdominal surgery** on top of the recovery from any birth: lochia, afterpains, breastfeeding, lack of sleep and hormonal change (see [recovery after birth](../../obstetricia/recuperacion-tras-el-parto/)). As a general guide, the skin heals in one or two weeks, most women feel reasonably well by **six weeks**, and abdominal strength and stamina may take **3 to 6 months or longer**. Recovery depends on whether the caesarean was planned or done in labour (after hours of labour, with more tiredness and a higher infection risk), on complications such as [postpartum haemorrhage](../../obstetricia/hemorragia-posparto/) or anaemia, on previous health and, above all, on the support available at home.
 
-It is a very common question because caesareans are common: in Spain they accounted for **22.4%** of births in public hospitals and **34.5%** in private ones in 2022 (Ministry of Health), and in England they reached **45%** in 2024-25 (NHS England).
+It is a very common question because caesareans are common: in Spain they accounted for **22.4%** of births in public hospitals and **34.5%** in private ones in 2022 (Ministry of Health), and in England they now account for **more than 40%** of births (NHS England, 2024-25).
 
 ## What to expect, step by step
 
@@ -34,7 +34,7 @@ It is a very common question because caesareans are common: in Spain they accoun
 
 ## What speeds up recovery
 
-**Enhanced recovery** programmes (ERAS or ERAC) bundle evidence-based measures: short fasting, regional anaesthesia, **multimodal analgesia** with fewer opioids, early catheter removal, **eating and moving early** and planned discharge. The ERAS Society published its updated recommendations for post-operative caesarean care in the *American Journal of Obstetrics and Gynecology* in 2025, with 13 interventions. They are explained in [enhanced recovery after surgery](../../atencion-integral/recuperacion-mejorada-tras-cirugia/).
+**Enhanced recovery** programmes (ERAS or ERAC) bundle evidence-based measures: short fasting, regional anaesthesia, **multimodal analgesia** with fewer opioids, early catheter removal, **eating and moving early** and planned discharge. The ERAS Society published its updated recommendations for post-operative caesarean care in the *American Journal of Obstetrics and Gynecology* in 2025. They are explained in [enhanced recovery after surgery](../../atencion-integral/recuperacion-mejorada-tras-cirugia/).
 
 At home, these help:
 

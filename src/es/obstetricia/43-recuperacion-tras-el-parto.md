@@ -92,7 +92,7 @@ Además de la tristeza posparto, entre el 10 % y el 20 % de las mujeres presenta
 
 ### Si hubo complicaciones
 
-La [preeclampsia](../preeclampsia-y-eclampsia/), la [diabetes gestacional](../diabetes-gestacional/), el parto prematuro o la restricción del crecimiento fetal aumentan el riesgo cardiovascular y metabólico a largo plazo. Requieren control de la tensión, análisis de glucosa y un plan de seguimiento, que se detalla en [seguimiento posparto de complicaciones del embarazo](../seguimiento-posparto-de-complicaciones-del-embarazo/). En mayo de 2026, el American College of Cardiology publicó, con el respaldo de ACOG y otras sociedades, un documento de consenso sobre atención cardiovascular posparto que extiende ese seguimiento a todo el primer año.
+La [preeclampsia](../preeclampsia-y-eclampsia/), la [diabetes gestacional](../diabetes-gestacional/), el parto prematuro o la restricción del crecimiento fetal aumentan el riesgo cardiovascular y metabólico a largo plazo. Requieren control de la tensión, análisis de glucosa y un plan de seguimiento, que se detalla en [seguimiento posparto de complicaciones del embarazo](../seguimiento-posparto-de-complicaciones-del-embarazo/). La guía de hipertensión de la Sociedad Europea de Cardiología (ESC, 2024) considera estas complicaciones del embarazo **modificadores del riesgo cardiovascular** que deben recogerse en la historia clínica.
 
 ## Permisos y trabajo
 
@@ -130,7 +130,7 @@ Consulta pronto si el ánimo bajo dura más de dos semanas, tienes pérdidas de 
 1. World Health Organization. WHO recommendations on maternal and newborn care for a positive postnatal experience. Ginebra: OMS; 2022.
 2. National Institute for Health and Care Excellence. [Postnatal care (NG194)](https://www.nice.org.uk/guidance/ng194). 2021.
 3. American College of Obstetricians and Gynecologists. Optimizing postpartum care. Committee Opinion No. 736. *Obstet Gynecol*. 2018;131:e140-50 (reafirmada en 2021).
-4. American College of Cardiology. Documento de consenso (Expert Consensus Decision Pathway) sobre atención cardiovascular posparto, con el respaldo de ACNM, ACOG y SMFM. Mayo de 2026.
+4. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. *Eur Heart J*. 2024;45:3912-4018.
 5. España. Real Decreto-ley 9/2025, de 29 de julio, por el que se amplían los permisos de nacimiento y cuidado. *BOE*, 30 de julio de 2025.
 6. World Health Organization. WHO guidelines on physical activity and sedentary behaviour. Ginebra: OMS; 2020.
 7. World Health Organization. Report of a WHO technical consultation on birth spacing. Ginebra: OMS; 2005.

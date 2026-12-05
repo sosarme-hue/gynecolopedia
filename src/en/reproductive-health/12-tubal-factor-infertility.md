@@ -66,7 +66,7 @@ The **WHO (2025)** suggests, in women with suspected tubal disease, using **HSG 
 
 ### An unexpected therapeutic effect
 
-Flushing the tubes with contrast may slightly increase the chance of pregnancy in the following months. In the **H2Oh!** trial (Dreyer and colleagues, *NEJM* 2017), with 1,119 women, the ongoing pregnancy rate at 6 months was **39.7%** with oil-based contrast versus **29.1%** with water-based contrast. Oil-based contrast has its own risks (oil embolism, rare; possible effects on the thyroid from iodine), so its use is individualised.
+Flushing the tubes with contrast may slightly increase the chance of pregnancy in the following months. In the **H2Oil** trial (Dreyer and colleagues, *NEJM* 2017), with 1,119 women, the ongoing pregnancy rate at 6 months was **39.7%** with oil-based contrast versus **29.1%** with water-based contrast. Oil-based contrast has its own risks (oil embolism, rare; possible effects on the thyroid from iodine), so its use is individualised.
 
 ## Treatment
 
@@ -120,7 +120,7 @@ If you have a history of tubal damage, tubal surgery or IVF and a positive pregn
 ## Sources
 
 1. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility](https://www.who.int/publications/i/item/B09599). Geneva: WHO; 2025.
-2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026;41(1):25-38. doi:10.1093/humrep/deaf212.
+2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026.
 3. Dreyer K, et al. Oil-based or water-based contrast for hysterosalpingography in infertile women. *N Engl J Med*. 2017;376(21):2043-52.
 4. Melo P, et al. Surgical treatment for tubal disease in women due to undergo in vitro fertilisation. *Cochrane Database Syst Rev*. 2020;10:CD002125.
 5. Practice Committee of the American Society for Reproductive Medicine. Role of tubal surgery in the era of assisted reproductive technology: a committee opinion. *Fertil Steril*. 2021;115(5):1143-50.

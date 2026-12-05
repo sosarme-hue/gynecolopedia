@@ -30,7 +30,7 @@ Conviene distinguir dos conceptos:
 
 - La fertilidad empieza a disminuir de forma gradual a partir de los 30-32 años, más deprisa después de los 35 y de forma marcada después de los 40. La edad media de la menopausia en Europa ronda los 51 años, pero la fertilidad suele terminar unos 10 años antes.
 - La [insuficiencia ovárica prematura](../../ginecologia/insuficiencia-ovarica-prematura/) (pérdida de la función ovárica antes de los 40 años) afecta aproximadamente al 1-3,5 % de las mujeres según las series más recientes.
-- En el [Registro SEF 2023](https://www.sefertilidad.net/) se vitrificaron **65.805 ovocitos** con fines de preservación de la fertilidad en España, un 13 % más que en 2022, reflejo de la preocupación por la edad y la reserva.
+- En el [Registro SEF 2023](https://www.sefertilidad.net/) sigue creciendo cada año la vitrificación de ovocitos para preservar la fertilidad, reflejo de la preocupación por la edad y la reserva.
 
 ## Causas de una reserva baja
 
@@ -118,7 +118,7 @@ Consulta si tienes menos de 40 años y tus reglas se vuelven irregulares o desap
 ## Fuentes
 
 1. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility](https://www.who.int/publications/i/item/B09599). Ginebra: OMS; 2025.
-2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026;41(1):25-38. doi:10.1093/humrep/deaf212.
+2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026.
 3. ESHRE Reproductive Endocrinology Guideline Group. [Ovarian stimulation for IVF/ICSI: guideline update 2025](https://www.eshre.eu/Guidelines-and-Legal/Guidelines). ESHRE; noviembre de 2025.
 4. Practice Committee of the American Society for Reproductive Medicine. Testing and interpreting measures of ovarian reserve: a committee opinion. *Fertil Steril*. 2020;114(6):1151-7.
 5. Steiner AZ, et al. Association between biomarkers of ovarian reserve and infertility among older women of reproductive age. *JAMA*. 2017;318(14):1367-76.

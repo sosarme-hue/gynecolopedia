@@ -31,7 +31,7 @@ Its development is told in [the contraceptive pill](../../historia/la-pildora-an
 
 ### Regimens: is a break needed?
 
-The classic 21 days on, 7 days off has no biological basis: it was designed to mimic a period. The bleed in the break is not a menstrual period but a **withdrawal bleed**. The FSRH guideline (2019, amended 2023) supports **tailored regimens**: shorter breaks (4 days), extended use without a break until troublesome bleeding occurs, or continuous use. Shortening the break lowers the risk of ovulation after a missed pill and eases [dysmenorrhoea](../../ginecologia/dismenorrea/), at the cost of some irregular spotting.
+The classic 21 days on, 7 days off has no biological basis: it was designed to mimic a period. The bleed in the break is not a menstrual period but a **withdrawal bleed**. The FSRH guideline (2019, with later amendments) supports **tailored regimens**: shorter breaks (4 days), extended use without a break until troublesome bleeding occurs, or continuous use. Shortening the break lowers the risk of ovulation after a missed pill and eases [dysmenorrhoea](../../ginecologia/dismenorrea/), at the cost of some irregular spotting.
 
 ## Effectiveness
 
@@ -88,7 +88,7 @@ Nausea, breast tenderness, headache and breakthrough spotting are common in the 
 
 ## Who can use it: eligibility criteria
 
-Medical eligibility criteria place each condition in one of four categories: **1**, no restriction; **2**, benefits generally outweigh risks; **3**, risks usually outweigh benefits; **4**, unacceptable risk. The CDC published updated criteria in 2024, the WHO published its sixth edition in 2025, and in December 2025 the UK launched **UKMEC 2025**, with new categories for multiple risk factors for thrombosis, multiple sclerosis, chronic kidney disease and sickle cell trait.
+Medical eligibility criteria place each condition in one of four categories: **1**, no restriction; **2**, benefits generally outweigh risks; **3**, risks usually outweigh benefits; **4**, unacceptable risk. The CDC published updated criteria in 2024, the WHO published its sixth edition in 2025, and in late 2025 the UK launched **UKMEC 2025**, which revises several categories; it is worth checking the current edition of each set of criteria, because some conditions change category between editions.
 
 Typical **category 4** situations (do not use):
 
@@ -144,10 +144,10 @@ In Spain combined pills need a prescription and only some formulations are funde
 ## Sources
 
 1. World Health Organization. Medical eligibility criteria for contraceptive use. 6th ed. Geneva: WHO; 2025.
-2. College of Sexual and Reproductive Healthcare (CoSRH, formerly FSRH). UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). *BMJ Sex Reprod Health*. 2026;52:1-138.
+2. College of Sexual and Reproductive Healthcare (CoSRH, formerly FSRH). UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). London: CoSRH; 2025.
 3. Nguyen AT, et al. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(4):1-126.
 4. Curtis KM, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(3).
-5. Faculty of Sexual and Reproductive Healthcare. Combined hormonal contraception (January 2019, amended October 2023).
+5. Faculty of Sexual and Reproductive Healthcare. Combined hormonal contraception (January 2019, with later amendments).
 6. Yonis H, et al. Stroke and myocardial infarction with contemporary hormonal contraception: real-world, nationwide, prospective cohort study. *BMJ*. 2025;388:e082801.
 7. Sociedad Española de Contracepción. Encuesta de Anticoncepción en España 2024.
 8. European Medicines Agency. Benefits of combined hormonal contraceptives continue to outweigh risks: CHMP endorses PRAC recommendation. 2014.

@@ -32,7 +32,7 @@ This is why **rates from different countries cannot be compared directly**. A di
 
 ## How common it is
 
-- **Worldwide.** The UN IGME report published in March 2025 estimated **about 1.9 million stillbirths in 2023**. Since 2000 they have fallen by just over a third, but progress is slow. Around **900,000 occurred during labour**, most of them preventable with timely care.
+- **Worldwide.** The UN IGME report published in March 2025 estimated **about 1.9 million stillbirths in 2023**. Since 2000 they have fallen by just over a third, but progress is slow. A large share (over 40%) **occurs during labour**, mostly preventable with timely care.
 - **Spain.** The INE publishes late fetal deaths every year from the Statistical Birth Bulletin: they number **around a thousand a year**, roughly **3 per 1,000 births**. Comparisons between regions need caution because of differences in registration.
 - **United Kingdom.** With the 24-week threshold, the rate is around **3-4 per 1,000 births** according to MBRRACE-UK surveillance, with clear differences by ethnicity and level of deprivation.
 

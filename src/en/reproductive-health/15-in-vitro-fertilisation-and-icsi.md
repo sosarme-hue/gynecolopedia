@@ -25,7 +25,7 @@ Both techniques share almost the entire process; only the method of fertilisatio
 
 ## How common it is
 
-- **Spain** is one of the most active countries in Europe. The **2023 SEF Register** records 168,372 IVF cycles and 39,555 births from assisted reproduction, almost the same as in 2022. About **20%** of these births take place in other countries, because many patients travel from abroad, mainly for egg donation. Single-embryo transfer reaches **90%** in donor-egg cycles and frozen embryo cycles.
+- **Spain** is one of the most active countries in Europe. The **2023 SEF Register** records 168,372 IVF cycles and 39,555 births from assisted reproduction. Some patients travel from abroad, mainly for egg donation, and single-embryo transfer is now the majority practice.
 - **UK:** the HFEA publishes annual national data on IVF cycles, births and multiple birth rates, and has long promoted single-embryo transfer to reduce multiple births.
 - **Worldwide:** the WHO estimates that **1 in 6 people** will experience infertility, and its **November 2025 guideline** points out that in many countries treatment is paid out of pocket, often with catastrophic costs.
 - In many countries ICSI is used in most cycles, even without male factor, a practice that recent guidelines question (see below).
@@ -124,7 +124,7 @@ Spain's **Law 14/2006 on assisted human reproduction techniques** regulates IVF,
 
 1. Sociedad Española de Fertilidad. Registro Nacional de Actividad 2023 (presented December 2025). [sefertilidad.net](https://www.sefertilidad.net/).
 2. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility: summary of recommendations](https://www.who.int/publications/i/item/B09599). Geneva: WHO; 2025.
-3. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026;41(1):25-38. doi:10.1093/humrep/deaf212.
+3. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026.
 4. ESHRE. [Ovarian stimulation for IVF/ICSI: guideline update](https://www.eshre.eu/Guidelines-and-Legal/Guidelines). November 2025.
 5. ESHRE Add-ons Working Group, Lundin K, et al. Good practice recommendations on add-ons in reproductive medicine. *Hum Reprod*. 2023.
 6. Dang VQ, et al. Intracytoplasmic sperm injection versus conventional in-vitro fertilisation in couples with infertility in whom the male partner has normal total sperm count and motility: an open-label, randomised controlled trial. *Lancet*. 2021;397:1554-63.

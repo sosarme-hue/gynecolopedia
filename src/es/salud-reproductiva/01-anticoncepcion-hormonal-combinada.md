@@ -31,7 +31,7 @@ La historia de su desarrollo se cuenta en [la píldora anticonceptiva](../../his
 
 ### Pautas: ¿hace falta descansar?
 
-La clásica pauta de 21 días con 7 de descanso no tiene ninguna razón biológica: se diseñó para imitar la regla. El sangrado del descanso no es una menstruación sino un **sangrado por deprivación**. La guía de la FSRH (2019, actualizada en 2023) avala **pautas a medida**: descansos más cortos (4 días), uso prolongado sin descanso hasta que aparezca un sangrado molesto o uso continuo. Acortarlo reduce el riesgo de ovulación tras un olvido y alivia la [dismenorrea](../../ginecologia/dismenorrea/), a cambio de algo de manchado irregular.
+La clásica pauta de 21 días con 7 de descanso no tiene ninguna razón biológica: se diseñó para imitar la regla. El sangrado del descanso no es una menstruación sino un **sangrado por deprivación**. La guía de la FSRH (2019, con modificaciones posteriores) avala **pautas a medida**: descansos más cortos (4 días), uso prolongado sin descanso hasta que aparezca un sangrado molesto o uso continuo. Acortarlo reduce el riesgo de ovulación tras un olvido y alivia la [dismenorrea](../../ginecologia/dismenorrea/), a cambio de algo de manchado irregular.
 
 ## Eficacia
 
@@ -88,7 +88,7 @@ Náuseas, tensión mamaria, cefalea y manchado intermenstrual son frecuentes los
 
 ## Quién puede usarla: criterios de elegibilidad
 
-Los criterios médicos de elegibilidad clasifican cada situación en cuatro categorías: **1**, sin restricción; **2**, los beneficios superan a los riesgos; **3**, los riesgos suelen superar a los beneficios; **4**, riesgo inaceptable. En 2024 los CDC publicaron sus criterios actualizados, en 2025 la OMS publicó la sexta edición y en diciembre de 2025 el Reino Unido presentó **UKMEC 2025**, con nuevas categorías para la suma de factores de riesgo de trombosis, la esclerosis múltiple, la enfermedad renal crónica y el rasgo falciforme.
+Los criterios médicos de elegibilidad clasifican cada situación en cuatro categorías: **1**, sin restricción; **2**, los beneficios superan a los riesgos; **3**, los riesgos suelen superar a los beneficios; **4**, riesgo inaceptable. En 2024 los CDC publicaron sus criterios actualizados, en 2025 la OMS publicó la sexta edición y a finales de 2025 el Reino Unido presentó **UKMEC 2025**, que revisa varias categorías; conviene consultar la edición vigente de cada criterio, porque algunas situaciones cambian de categoría entre ediciones.
 
 Situaciones típicas de **categoría 4** (no usar):
 
@@ -144,10 +144,10 @@ En España las píldoras combinadas necesitan receta; solo algunas formulaciones
 ## Fuentes
 
 1. World Health Organization. Medical eligibility criteria for contraceptive use. 6.ª ed. Ginebra: OMS; 2025.
-2. College of Sexual and Reproductive Healthcare (CoSRH, antes FSRH). UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). *BMJ Sex Reprod Health*. 2026;52:1-138.
+2. College of Sexual and Reproductive Healthcare (CoSRH, antes FSRH). UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). Londres: CoSRH; 2025.
 3. Nguyen AT, et al. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(4):1-126.
 4. Curtis KM, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(3).
-5. Faculty of Sexual and Reproductive Healthcare. Combined hormonal contraception (enero de 2019, actualizada en octubre de 2023).
+5. Faculty of Sexual and Reproductive Healthcare. Combined hormonal contraception (enero de 2019, con modificaciones posteriores).
 6. Yonis H, et al. Stroke and myocardial infarction with contemporary hormonal contraception: real-world, nationwide, prospective cohort study. *BMJ*. 2025;388:e082801.
 7. Sociedad Española de Contracepción. Encuesta de Anticoncepción en España 2024.
 8. Agencia Europea de Medicamentos (EMA). Benefits of combined hormonal contraceptives continue to outweigh risks: CHMP endorses PRAC recommendation. 2014.

@@ -143,7 +143,7 @@ With a good prophylaxis programme, the vast majority of RhD-negative women **nev
 
 1. National Institute for Health and Care Excellence. [Routine antenatal anti-D prophylaxis for women who are rhesus D negative (TA156)](https://www.nice.org.uk/guidance/ta156). 2008.
 2. National Institute for Health and Care Excellence. [High-throughput non-invasive prenatal testing for fetal RHD genotype (DG25)](https://www.nice.org.uk/guidance/dg25). 2016.
-3. Qureshi H, et al. BCSH guideline for the use of anti-D immunoglobulin for the prevention of haemolytic disease of the fetus and newborn. *Transfus Med*. 2014;24:8-20. Reviewed by the British Society for Haematology in 2023.
+3. Qureshi H, et al. BCSH guideline for the use of anti-D immunoglobulin for the prevention of haemolytic disease of the fetus and newborn. *Transfus Med*. 2014;24:8-20.
 4. Royal College of Obstetricians and Gynaecologists. The management of women with red cell antibodies during pregnancy. Green-top Guideline No. 65. London: RCOG; 2014.
 5. American College of Obstetricians and Gynecologists. Rh D immune globulin administration after abortion or pregnancy loss at less than 12 weeks of gestation. Clinical Practice Update. *Obstet Gynecol*. 2024;144:e140-3.
 6. Moise KJ Jr, et al. Nipocalimab in early-onset severe hemolytic disease of the fetus and newborn. *N Engl J Med*. 2024;391:526-37.

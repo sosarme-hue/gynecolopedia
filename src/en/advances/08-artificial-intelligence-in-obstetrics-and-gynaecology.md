@@ -11,7 +11,7 @@ rel: ginecologia/cribado-del-cancer-de-mama, pruebas/mamografia-y-ecografia-mama
 **In brief**
 
 - **What it is:** Software that learns patterns from large amounts of data (images, recordings, medical records) to **support** tasks such as reading a mammogram, a cervical sample or a fetal scan, or ranking embryos.
-- **What it has shown:** In **breast screening**, the Swedish **MASAI** trial (more than 105,000 women) detected **29% more cancers** with **44% less reading work** for radiologists, and its final results (*Lancet*, January 2026) showed no increase in interval cancers. In **IVF**, a randomised trial (*Nature Medicine*, 2024) **could not show** that AI selected embryos as well as embryologists.
+- **What it has shown:** In **breast screening**, the Swedish **MASAI** trial (more than 105,000 women) detected **29% more cancers** with **44% less reading work** for radiologists, and its final results (*Lancet*, 2026) showed no increase in interval cancers. In **IVF**, a randomised trial (*Nature Medicine*, 2024) **could not show** that AI selected embryos as well as embryologists.
 - **Current status:** There are products approved as medical devices for mammography, cervical cytology and fetal heart scanning; in the European Union they are governed by the medical devices regulation and by the **AI Act, Regulation (EU) 2024/1689**.
 - **What we still need to know:** Whether it improves **survival** and health outcomes, how to avoid **bias** and who is accountable when it gets things wrong.
 
@@ -27,7 +27,7 @@ In European [breast screening](../../ginecologia/cribado-del-cancer-de-mama/), e
 
 | Study | Design and population | Main result |
 |---|---|---|
-| **MASAI** (Lång, Hernström and colleagues; Sweden) | Randomised trial, more than 105,000 women, Transpara system | **29% higher** cancer detection without more false positives and **44% lower reading workload** (*Lancet Digital Health*, 2025). Final results (*Lancet*, January 2026): **non-inferior** interval cancer rate, higher sensitivity and fewer interval cancers with unfavourable features |
+| **MASAI** (Lång, Hernström and colleagues; Sweden) | Randomised trial, more than 105,000 women, Transpara system | **29% higher** cancer detection without more false positives and **44% lower reading workload** (*Lancet Digital Health*, 2025). Final results (*Lancet*, 2026): **non-inferior** interval cancer rate, higher sensitivity and fewer interval cancers with unfavourable features |
 | **PRAIM** (Eisemann and colleagues, *Nature Medicine*, 2025; Germany) | Real-world observational implementation study, 12 sites, **463,094 women** aged 50-69 | Detection of **6.7 versus 5.7 per 1,000** (17.6% more) with a similar or slightly lower recall rate (37.4 versus 38.3 per 1,000) |
 
 These are the strongest data, but they measure **detection**, not **mortality**, and detecting more may mean some **overdiagnosis**.
@@ -63,7 +63,7 @@ In [IVF](../../salud-reproductiva/fecundacion-in-vitro-e-icsi/), incubators with
 
 ## Regulation and current status
 
-- In the **European Union**, AI software with a medical purpose is a **medical device** (Regulation 2017/745) and is also covered by the **AI Act, Regulation (EU) 2024/1689**, in force since August 2024, which treats it as **high risk**. The specific obligations for these products were due in August 2027; a political agreement in May 2026 postpones them to **August 2028**, pending final publication at the time of writing. In Spain, oversight falls to the Spanish Agency for the Supervision of Artificial Intelligence (AESIA), together with the AEMPS for medical devices. In the UK, the MHRA regulates AI as a medical device.
+- In the **European Union**, AI software with a medical purpose is a **medical device** (Regulation 2017/745) and is also covered by the **AI Act, Regulation (EU) 2024/1689**, in force since August 2024, which treats it as **high risk**. The specific obligations for these products were due in August 2027; in November 2025 the European Commission proposed, in its "Digital Omnibus" package, to postpone them (to **August 2028** for regulated products such as medical devices). Check the final status of that reform. In Spain, oversight falls to the Spanish Agency for the Supervision of Artificial Intelligence (AESIA), together with the AEMPS for medical devices. In the UK, the MHRA regulates AI as a medical device.
 - In the **United States**, the FDA clears these products mainly through the 510(k) route.
 
 ## Limitations and risks

@@ -79,7 +79,7 @@ Más detalles sobre la toma de muestras en el [estudio microbiológico vaginal](
 
 ### Estrategia basada en factores de riesgo (Reino Unido)
 
-El **RCOG** (Green-top Guideline n.º 36, 2017) y el Comité Nacional de Cribado británico **no recomiendan el cribado universal**: ofrecen antibiótico en el parto según factores de riesgo y ofrecen el cultivo a las semanas 35-37 a mujeres con EGB en un embarazo anterior. El ensayo **GBS3**, un ensayo aleatorizado por conglomerados con unas **320.000 mujeres en 80 maternidades** de Inglaterra y Gales, compara la prueba rutinaria con la estrategia actual; el registro figura como completado y actualizado en diciembre de 2025, y sus resultados principales decidirán si el Reino Unido cambia de modelo.
+El **RCOG** (Green-top Guideline n.º 36, 2017) y el Comité Nacional de Cribado británico **no recomiendan el cribado universal**: ofrecen antibiótico en el parto según factores de riesgo y ofrecen el cultivo a las semanas 35-37 a mujeres con EGB en un embarazo anterior. El ensayo **GBS3**, un ensayo aleatorizado por conglomerados con unas **320.000 mujeres en 80 maternidades** de Inglaterra y Gales, compara la prueba rutinaria con la estrategia actual; sus resultados principales decidirán si el Reino Unido cambia de modelo.
 
 ### Prueba rápida en el parto
 
@@ -133,7 +133,7 @@ Los antibióticos por boca **no eliminan la colonización** de forma duradera: l
 
 La solución a largo plazo sería una **vacuna para la embarazada** que pase anticuerpos al bebé por la placenta, como ya se hace con la tos ferina o el VRS (ver [vacunación durante el embarazo](../vacunacion-durante-el-embarazo/)). Protegería también frente a la enfermedad tardía.
 
-- **GBS6** (Pfizer), una vacuna conjugada frente a seis serotipos: en un estudio de fase 2 publicado en el *New England Journal of Medicine* en 2023 (Madhi y colaboradores) fue bien tolerada y generó anticuerpos que se transfirieron al bebé. El ensayo de **fase 3 BEATRIX** (NCT07160244) empezó a reclutar embarazadas en **agosto de 2025**; su finalización principal está prevista para finales de 2028.
+- **GBS6** (Pfizer), una vacuna conjugada frente a seis serotipos: en un estudio de fase 2 publicado en el *New England Journal of Medicine* en 2023 (Madhi y colaboradores) fue bien tolerada y generó anticuerpos que se transfirieron al bebé. El ensayo de **fase 3 BEATRIX** (NCT07160244) está registrado para evaluarla en embarazadas; habrá que esperar varios años a sus resultados.
 - **GBS-NN/NN2** (MinervaX), una vacuna de proteínas, está en estudios avanzados en embarazadas.
 
 A diciembre de 2026 **no hay ninguna vacuna autorizada** frente al EGB.
@@ -171,7 +171,7 @@ Más contexto en los [protocolos de la SEGO](../../guias/sego-y-sus-protocolos/)
 6. National Institute for Health and Care Excellence. [Neonatal infection: antibiotics for prevention and treatment (NG195)](https://www.nice.org.uk/guidance/ng195). 2021.
 7. Ohlsson A, Shah VS. Intrapartum antibiotics for known maternal group B streptococcal colonization. *Cochrane Database Syst Rev*. 2014;(6):CD007467.
 8. Madhi SA, et al. Potential for maternally administered vaccine for infant group B streptococcus. *N Engl J Med*. 2023;389:215-27.
-9. ISRCTN Registry. [Ensayo GBS3 (ISRCTN49639731)](https://www.isrctn.com/ISRCTN49639731). Registro actualizado en diciembre de 2025.
-10. ClinicalTrials.gov. [BEATRIX: a study to learn about a group B streptococcus vaccine in healthy pregnant women and their infants (NCT07160244)](https://clinicaltrials.gov/study/NCT07160244). Reclutamiento iniciado en agosto de 2025.
+9. ISRCTN Registry. [Ensayo GBS3 (ISRCTN49639731)](https://www.isrctn.com/ISRCTN49639731). Registro del ensayo; consultado en 2025.
+10. ClinicalTrials.gov. [BEATRIX: a study to learn about a group B streptococcus vaccine in healthy pregnant women and their infants (NCT07160244)](https://clinicaltrials.gov/study/NCT07160244). Registro del ensayo; consultado en 2025.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

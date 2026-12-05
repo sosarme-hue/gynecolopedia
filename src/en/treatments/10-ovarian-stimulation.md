@@ -50,7 +50,7 @@ Before starting, the [infertility investigations](../../salud-reproductiva/estud
 4. **Triggering final maturation** (the "trigger shot") with hCG or, in women at risk of hyperstimulation, with a **GnRH agonist**, about 36 hours before egg collection.
 5. **Transvaginal egg collection** under sedation and then **luteal phase support** with progesterone if a fresh transfer is performed.
 
-The **ESHRE guideline on ovarian stimulation for IVF/ICSI, updated in November 2025**, contains **121 recommendations** (46 of them new); its main efficacy outcome is the **cumulative live birth rate** per started cycle and its safety outcome is moderate or severe OHSS. It keeps the preference for the antagonist protocol and, as the 2020 edition did, does not recommend (or reserves for research) many "add-ons" without evidence of benefit, such as growth hormone or DHEA in poor responders. NICE, in its new fertility guideline **NG257 (March 2026)**, which replaces CG156, does not make its own recommendations on stimulation protocols in IVF and relies on the ESHRE guideline.
+The **ESHRE guideline on ovarian stimulation for IVF/ICSI**, updated in 2025, takes as its main efficacy outcome is the **cumulative live birth rate** per started cycle, and as its safety outcome moderate or severe OHSS. Like the previous edition (2020), it prefers the antagonist protocol and does not recommend (or reserves for research) many "add-ons" without evidence of benefit, such as growth hormone or DHEA in poor responders. In the UK, the new NICE fertility guideline (**NG257**, 2026) replaces CG156.
 
 ## Effectiveness
 
@@ -91,7 +91,7 @@ In Spain, assisted reproduction is regulated by **Law 14/2006**. The National He
 
 ## Sources
 
-1. ESHRE Guideline Group on Ovarian Stimulation. ESHRE guideline: ovarian stimulation for IVF/ICSI: an update in 2025. ESHRE; November 2025. Published in *Hum Reprod*. 2026.
+1. ESHRE Guideline Group on Ovarian Stimulation. ESHRE guideline: ovarian stimulation for IVF/ICSI: an update in 2025. ESHRE; 2025.
 2. National Institute for Health and Care Excellence. [Fertility problems: assessment and treatment (NG257)](https://www.nice.org.uk/guidance/ng257). London: NICE; 31 March 2026.
 3. Practice Committee of the American Society for Reproductive Medicine. Prevention of moderate and severe ovarian hyperstimulation syndrome: a guideline. *Fertil Steril*. 2024;121(2):230-45. doi:10.1016/j.fertnstert.2023.11.013.
 4. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility](https://www.who.int/publications/i/item/B09599). Geneva: WHO; 2025.

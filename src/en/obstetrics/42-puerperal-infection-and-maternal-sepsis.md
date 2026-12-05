@@ -11,7 +11,7 @@ rel: obstetricia/mortalidad-materna, obstetricia/mastitis-durante-la-lactancia, 
 **In brief**
 
 - **What it is:** **Puerperal infection** is an infection that develops after birth, caesarean or miscarriage/abortion (mainly of the uterus, wound, urinary tract or breast). **Maternal sepsis** is its most serious complication: the infection causes organ failure that can be fatal.
-- **How common it is:** In the WHO global **GLOSS** study (*Lancet Global Health*, 2020), about **70 in every 1,000** pregnant or recently pregnant women in hospital had an infection, and **11 per 1,000** live births were linked to an infection with a severe maternal outcome. In the UK, sepsis was among the leading direct causes of maternal death in 2021-2023 (MBRRACE-UK).
+- **How common it is:** In the WHO global **GLOSS** study (*Lancet Global Health*, 2020), there were about **70 maternal infections per 1,000 live births** needing hospital care, and about **11 per 1,000** with a severe maternal outcome. In the UK, sepsis was among the leading direct causes of maternal death in 2021-2023 (MBRRACE-UK).
 - **Symptoms or how it is found:** Fever or low temperature, shivering, fast pulse and breathing, abdominal pain, foul-smelling lochia, a red wound, feeling very unwell, confusion. It is detected with obstetric early warning scores, examination, blood tests (lactate) and cultures.
 - **Treatment and follow-up:** Intravenous antibiotics **within the first hour** if sepsis is suspected, fluids, source control (drainage, removal of retained tissue) and, if needed, intensive care. Prevention through hygiene and antibiotic prophylaxis is highly effective.
 
@@ -27,7 +27,7 @@ The history of puerperal fever is the history of **handwashing**: in the 19th ce
 
 ## How common it is
 
-- **Worldwide**: the **GLOSS** study (Bonet and colleagues, *Lancet Global Health*, 2020), in 713 facilities in 52 countries over one week in 2017, found about **70 maternal infections per 1,000 live births** needing hospital care and **about 11 per 1,000** with a severe maternal outcome (death or near-miss); in low- and middle-income countries, up to 15 per 1,000. Infections contribute to maternal deaths more than previously thought. The 2025 WHO report estimated **260,000 maternal deaths** in 2023 from all causes.
+- **Worldwide**: the **GLOSS** study (Bonet and colleagues, *Lancet Global Health*, 2020), in 713 facilities in 52 countries over one week in 2017, found about **70 maternal infections per 1,000 live births** needing hospital care and **about 11 per 1,000** with a severe maternal outcome (death or near-miss), with higher figures in low- and middle-income countries. Infections contribute to maternal deaths more than previously thought. The 2025 WHO report estimated **260,000 maternal deaths** in 2023 from all causes.
 - **United Kingdom**: in the MBRRACE-UK report on 2021-2023, sepsis from pregnancy-related infections and suicide were joint second among direct causes of maternal death, after thrombosis. Non-obstetric infections (influenza, COVID-19, pneumonia) also weigh heavily among indirect causes.
 - **Spain**: there are no recent reliable national figures on maternal sepsis. [Maternal mortality](../mortalidad-materna/) is low, but registries suggest it is underestimated.
 

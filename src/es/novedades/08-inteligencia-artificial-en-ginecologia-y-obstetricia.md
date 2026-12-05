@@ -11,7 +11,7 @@ rel: ginecologia/cribado-del-cancer-de-mama, pruebas/mamografia-y-ecografia-mama
 **En resumen**
 
 - **Qué es:** Programas que aprenden patrones a partir de grandes cantidades de datos (imágenes, registros, historias clínicas) para **apoyar** tareas como leer una mamografía, una citología o una ecografía fetal, o clasificar embriones.
-- **Qué ha demostrado:** En el **cribado del cáncer de mama**, el ensayo sueco **MASAI** (más de 105.000 mujeres) detectó un **29 % más de cánceres** con un **44 % menos de lecturas** para los radiólogos, y sus resultados finales (*Lancet*, enero de 2026) mostraron que no aumentaron los cánceres de intervalo. En **FIV**, un ensayo aleatorizado (*Nature Medicine*, 2024) **no logró demostrar** que la IA seleccionara embriones tan bien como el embriólogo.
+- **Qué ha demostrado:** En el **cribado del cáncer de mama**, el ensayo sueco **MASAI** (más de 105.000 mujeres) detectó un **29 % más de cánceres** con un **44 % menos de lecturas** para los radiólogos, y sus resultados finales (*Lancet*, 2026) mostraron que no aumentaron los cánceres de intervalo. En **FIV**, un ensayo aleatorizado (*Nature Medicine*, 2024) **no logró demostrar** que la IA seleccionara embriones tan bien como el embriólogo.
 - **Estado actual:** Hay productos aprobados como productos sanitarios para mamografía, citología cervical y ecografía cardiaca fetal; en la Unión Europea se rigen por el reglamento de productos sanitarios y por el **Reglamento de IA (UE) 2024/1689**.
 - **Qué falta por saber:** Si mejora la **supervivencia** y los resultados de salud, cómo evitar los **sesgos** y quién responde cuando se equivoca.
 
@@ -27,7 +27,7 @@ En el [cribado del cáncer de mama](../../ginecologia/cribado-del-cancer-de-mama
 
 | Estudio | Diseño y población | Resultado principal |
 |---|---|---|
-| **MASAI** (Lång, Hernström y colaboradores; Suecia) | Ensayo aleatorizado, más de 105.000 mujeres, sistema Transpara | Detección de cáncer un **29 % mayor** sin más falsos positivos y **44 % menos de carga de lectura** (*Lancet Digital Health*, 2025). Resultados finales (*Lancet*, enero de 2026): tasa de cánceres de intervalo **no inferior**, mayor sensibilidad y menos cánceres de intervalo de características desfavorables |
+| **MASAI** (Lång, Hernström y colaboradores; Suecia) | Ensayo aleatorizado, más de 105.000 mujeres, sistema Transpara | Detección de cáncer un **29 % mayor** sin más falsos positivos y **44 % menos de carga de lectura** (*Lancet Digital Health*, 2025). Resultados finales (*Lancet*, 2026): tasa de cánceres de intervalo **no inferior**, mayor sensibilidad y menos cánceres de intervalo de características desfavorables |
 | **PRAIM** (Eisemann y colaboradores, *Nature Medicine*, 2025; Alemania) | Estudio observacional de implantación real, 12 centros, **463.094 mujeres** de 50 a 69 años | Detección de **6,7 frente a 5,7 por 1.000** (un 17,6 % más) con una tasa de rellamada similar o algo menor (37,4 frente a 38,3 por 1.000) |
 
 Son los datos más sólidos, pero miden **detección**, no **mortalidad**, y detectar más puede suponer algo de **sobrediagnóstico**.
@@ -63,7 +63,7 @@ En la [fecundación in vitro](../../salud-reproductiva/fecundacion-in-vitro-e-ic
 
 ## Regulación y estado actual
 
-- En la **Unión Europea**, el software de IA con finalidad médica es un **producto sanitario** (Reglamento 2017/745) y además está sujeto al **Reglamento de IA (UE) 2024/1689**, en vigor desde agosto de 2024, que lo considera de **alto riesgo**. Las obligaciones específicas para estos productos estaban previstas para agosto de 2027; un acuerdo político de mayo de 2026 las aplaza a **agosto de 2028**, pendiente de publicación definitiva a fecha de redacción. En España supervisa la Agencia Española de Supervisión de la Inteligencia Artificial (AESIA), junto con la AEMPS para los productos sanitarios.
+- En la **Unión Europea**, el software de IA con finalidad médica es un **producto sanitario** (Reglamento 2017/745) y además está sujeto al **Reglamento de IA (UE) 2024/1689**, en vigor desde agosto de 2024, que lo considera de **alto riesgo**. Las obligaciones específicas para estos productos estaban previstas para agosto de 2027; en noviembre de 2025 la Comisión Europea propuso, dentro del paquete «Ómnibus digital», aplazarlas (hasta **agosto de 2028** para los productos regulados como los sanitarios). Conviene comprobar el estado final de esa reforma. En España supervisa la Agencia Española de Supervisión de la Inteligencia Artificial (AESIA), junto con la AEMPS para los productos sanitarios.
 - En **Estados Unidos**, la FDA autoriza estos productos sobre todo por la vía 510(k).
 
 ## Límites y riesgos

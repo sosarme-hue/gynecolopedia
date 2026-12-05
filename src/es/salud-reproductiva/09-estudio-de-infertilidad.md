@@ -143,7 +143,7 @@ Durante el estudio o un tratamiento, consulta pronto si tienes fiebre o dolor p�
 ## Fuentes
 
 1. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility](https://www.who.int/publications/i/item/B09599). Ginebra: OMS; 2025.
-2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026;41(1):25-38. doi:10.1093/humrep/deaf212.
+2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026.
 3. World Health Organization. Infertility prevalence estimates, 1990-2021. Ginebra: OMS; 2023.
 4. Sociedad Española de Fertilidad, Ministerio de Sanidad. [Registro Nacional de Actividad 2023 – Registro SEF](https://www.sefertilidad.net/). Presentado en diciembre de 2025.
 5. ESHRE Guideline Group on Unexplained Infertility; Romualdi D, et al. Evidence-based guideline: unexplained infertility. *Hum Reprod*. 2023;38(10):1881-90.

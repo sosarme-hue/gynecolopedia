@@ -144,7 +144,7 @@ During assessment or treatment, seek advice promptly if you develop fever or sev
 ## Sources
 
 1. World Health Organization. [Guideline for the prevention, diagnosis and treatment of infertility](https://www.who.int/publications/i/item/B09599). Geneva: WHO; 2025.
-2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026;41(1):25-38. doi:10.1093/humrep/deaf212.
+2. Recommendations from the WHO guideline for the prevention, diagnosis, and treatment of infertility. *Hum Reprod*. 2026.
 3. World Health Organization. Infertility prevalence estimates, 1990-2021. Geneva: WHO; 2023.
 4. Sociedad Española de Fertilidad, Ministerio de Sanidad. [Registro Nacional de Actividad 2023 – Registro SEF](https://www.sefertilidad.net/). Presented December 2025.
 5. ESHRE Guideline Group on Unexplained Infertility; Romualdi D, et al. Evidence-based guideline: unexplained infertility. *Hum Reprod*. 2023;38(10):1881-90.

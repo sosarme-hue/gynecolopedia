@@ -52,14 +52,14 @@ Between 2015 and 2020 dozens of case series reported large improvements, but the
 |---|---|---|
 | **Li et al.**, *JAMA* 2021 (Sydney) | 85 women, CO2 vs sham, 12 months | No differences in symptoms, quality of life, vaginal health index or histology |
 | **Page et al.**, *BJOG* 2023 (Leuven) | 60 women, CO2 vs sham, double-blind | Most bothersome symptom improved by 23.6% with laser and 13.2% with sham at 12 weeks: difference not significant |
-| **LIGHT**, Mension et al., *JAMA Netw Open* 2023 (Barcelona) | 84 breast cancer survivors on aromatase inhibitors; CO2 vs sham | Similar improvement in sexual function at 6 months |
+| **LIGHT**, Mension et al., *JAMA Netw Open* 2023 (Barcelona) | Breast cancer survivors on aromatase inhibitors; CO2 vs sham | Similar improvement in sexual function at 6 months |
 | **Pessoa et al.**, *Rev Bras Ginecol Obstet* 2024 | Meta-analysis of 12 randomised trials (CO2 or erbium vs sham, no treatment or oestrogen) | Some improvement with CO2 in dryness and dyspareunia, with **low certainty**: not recommended for routine use |
 
 Trials against **vaginal oestrogen** are small, short and unblinded: they do not show that the two are equivalent, and we do not know what happens with repeated sessions over years.
 
 ### Stress urinary incontinence
 
-The **Cochrane review by Ippolito and colleagues (2025)**, searched to April 2024, concludes that the evidence on vaginal laser for stress incontinence is of **very low certainty**: there are few, small studies with a risk that participants knew what they received, so **we do not know** whether it is better than sham or other options. Later trials (such as a European multicentre trial of erbium laser against sham, *BJOG* 2026) include mild or moderate cases with follow-up of only 6-12 months. By contrast, **pelvic floor muscle training** has strong evidence and is the first step according to NICE; see [pelvic floor rehabilitation](../../atencion-integral/rehabilitacion-del-suelo-pelvico/).
+The **Cochrane review by Ippolito and colleagues (2025)**, searched to April 2024, concludes that the evidence on vaginal laser for stress incontinence is of **very low certainty**: there are few, small studies with a risk that participants knew what they received, so **we do not know** whether it is better than sham or other options. Later sham-controlled trials tend to include mild or moderate cases with follow-up of only 6-12 months. By contrast, **pelvic floor muscle training** has strong evidence and is the first step according to NICE; see [pelvic floor rehabilitation](../../atencion-integral/rehabilitacion-del-suelo-pelvico/).
 
 ### Lichen sclerosus
 
@@ -133,11 +133,10 @@ Deciding with this information is part of [shared decision-making](../../atencio
 4. Pessoa LLMN, et al. Laser therapy for genitourinary syndrome of menopause: systematic review and meta-analysis of randomized controlled trial. *Rev Bras Ginecol Obstet*. 2024;46. [doi:10.61622/rbgo/2024rbgo38](https://doi.org/10.61622/rbgo/2024rbgo38).
 5. Ippolito GM, et al. Vaginal lasers for treating stress urinary incontinence in women. *Cochrane Database Syst Rev*. 2025;(7):CD013643. [doi:10.1002/14651858.CD013643.pub2](https://doi.org/10.1002/14651858.CD013643.pub2).
 6. The AUA/SUFU/AUGS Guideline on Genitourinary Syndrome of Menopause. *J Urol*. 2025;214(3):242-50.
-7. Phillips C, et al. Vaginal erbium laser for the treatment of mild-to-moderate stress urinary incontinence: a multicentre randomised sham-controlled trial. *BJOG*. 2026;133(4):609-17.
-8. NICE. [Transvaginal laser therapy for stress urinary incontinence (IPG696)](https://www.nice.org.uk/guidance/ipg696) and [Transvaginal laser therapy for urogenital atrophy (IPG697)](https://www.nice.org.uk/guidance/ipg697). May 2021.
-9. Phillips C, et al. Laser treatment for genitourinary syndrome of menopause. Scientific Impact Paper No. 72. *BJOG*. 2022;129(12):e89-94.
-10. The 2020 genitourinary syndrome of menopause position statement of The North American Menopause Society. *Menopause*. 2020;27(9):976-92.
-11. U.S. Food and Drug Administration. FDA warns against use of energy-based devices to perform vaginal "rejuvenation" or vaginal cosmetic procedures. July 2018.
-12. Mitchell L, et al. (CO2 laser vs sham) and Burkett LS, et al. (CO2 laser vs clobetasol) in vulval lichen sclerosus: randomised trials. *Obstet Gynecol*. 2021.
+7. NICE. [Transvaginal laser therapy for stress urinary incontinence (IPG696)](https://www.nice.org.uk/guidance/ipg696) and [Transvaginal laser therapy for urogenital atrophy (IPG697)](https://www.nice.org.uk/guidance/ipg697). May 2021.
+8. Phillips C, et al. Laser treatment for genitourinary syndrome of menopause. Scientific Impact Paper No. 72. *BJOG*. 2022;129(12):e89-94.
+9. The 2020 genitourinary syndrome of menopause position statement of The North American Menopause Society. *Menopause*. 2020;27(9):976-92.
+10. U.S. Food and Drug Administration. FDA warns against use of energy-based devices to perform vaginal "rejuvenation" or vaginal cosmetic procedures. July 2018.
+11. Mitchell L, et al. (CO2 laser vs sham) and Burkett LS, et al. (CO2 laser vs clobetasol) in vulval lichen sclerosus: randomised trials. *Obstet Gynecol*. 2021.
 
 *Sources reviewed and updated in December 2026.*

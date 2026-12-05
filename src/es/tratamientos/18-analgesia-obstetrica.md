@@ -96,7 +96,7 @@ En España la analgesia epidural está incluida en la cartera de servicios del S
 
 1. Kearns RJ, et al. Epidural analgesia during labour and severe maternal morbidity: population based study. *BMJ*. 2024;385:e077190.
 2. Hernández González L, et al. National survey on clinical practice in obstetric analgesia in Spain. *Rev Esp Anestesiol Reanim (Engl Ed)*. 2024;71:732-9.
-3. National Institute for Health and Care Excellence. [Intrapartum care (NG235)](https://www.nice.org.uk/guidance/ng235). 2023, actualizada en 2025.
+3. National Institute for Health and Care Excellence. [Intrapartum care (NG235)](https://www.nice.org.uk/guidance/ng235). 2023, con actualizaciones posteriores.
 4. American College of Obstetricians and Gynecologists. First and second stage labor management. Clinical Practice Guideline No. 8. *Obstet Gynecol*. 2024;143:144-62.
 5. Anim-Somuah M, et al. Epidural versus non-epidural or no analgesia for pain management in labour. *Cochrane Database Syst Rev*. 2018;5:CD000331.
 6. Wilson MJA, et al. Intravenous remifentanil patient-controlled analgesia versus intramuscular pethidine for pain relief in labour (RESPITE). *Lancet*. 2018;392:662-72.

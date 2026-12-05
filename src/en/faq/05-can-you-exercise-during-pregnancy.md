@@ -21,7 +21,7 @@ For a long time pregnant women were told to "rest". We now know that, unless the
 
 ## What are the benefits?
 
-- **Gestational diabetes**: a 2023 meta-analysis of 18 trials found a 34% lower risk with exercise (RR 0.66); the one behind the Canadian guideline (*BJSM*, 2018) estimated reductions of around 40% in gestational diabetes, gestational hypertension and [pre-eclampsia](../../obstetricia/preeclampsia-y-eclampsia/). See [gestational diabetes](../../obstetricia/diabetes-gestacional/).
+- **Gestational diabetes**: a 2023 meta-analysis of 18 trials found a 34% lower risk with exercise (RR 0.66); the one behind the Canadian guideline (*BJSM*, 2018) estimated reductions of around 40% in gestational diabetes, gestational hypertension and [pre-eclampsia](../../obstetricia/preeclampsia-y-eclampsia/). A 2024 meta-review (*Life*) pooling the published systematic reviews reached the same protective conclusion for gestational diabetes. See [gestational diabetes](../../obstetricia/diabetes-gestacional/).
 - Less **excessive weight gain**, better fitness and more energy.
 - Fewer **depressive symptoms** in pregnancy and after birth (see [perinatal mental health](../../obstetricia/salud-mental-perinatal/)).
 - Less **pelvic girdle and low back pain** and, with pelvic floor training, less urinary incontinence.
@@ -66,3 +66,4 @@ After an uncomplicated birth, walking and pelvic floor exercises can start early
 4. Davenport MH, Ruchat SM, Poitras VJ, et al. Prenatal exercise for the prevention of gestational diabetes mellitus and hypertensive disorders of pregnancy: a systematic review and meta-analysis. *Br J Sports Med*. 2018;52:1367-1375.
 5. Paulsen et al. The effects of exercise during pregnancy on gestational diabetes mellitus, preeclampsia, and spontaneous abortion among healthy women: a systematic review and meta-analysis. *Int J Environ Res Public Health*. 2023;20(12):6069.
 6. National Institute for Health and Care Excellence. Pelvic floor dysfunction: prevention and non-surgical management (NG210). London: NICE; 2021.
+7. Physical activity during pregnancy and risk of gestational diabetes mellitus: a meta-review. *Life (Basel)*. 2024;14(6):755.

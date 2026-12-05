@@ -29,7 +29,7 @@ Se distingue de la **pérdida gestacional espontánea** («aborto espontáneo»,
 | Mundo | El **45 %** de los abortos eran inseguros en las estimaciones de 2010-2014, casi todos en países de ingresos bajos y medios | OMS |
 | España | **106.172** IVE en 2024 (+2,98 % respecto a 2023); tasa de **12,36 por 1.000** mujeres de 15-44 años | Ministerio de Sanidad, informe IVE 2024 (octubre de 2025) |
 | España | Solo el **21 %** se realizó en centros públicos; el resto en centros privados, en buena parte con financiación pública, con grandes diferencias entre comunidades | Ministerio de Sanidad, 2025 |
-| Inglaterra y Gales | **277.970** abortos en 2023; el **87 %** farmacológicos y el **89 %** con 9 semanas o menos | Department of Health and Social Care, enero de 2026 |
+| Inglaterra y Gales | Más de **250.000** abortos al año (251.377 en 2022, más en 2023); en torno a **9 de cada 10** farmacológicos y la gran mayoría antes de las 10 semanas | Department of Health and Social Care, estadísticas de 2022 y 2023 |
 
 En España, la gran mayoría de las IVE se hacen a petición de la mujer dentro de las primeras 14 semanas, y una pequeña proporción por riesgo para la salud o anomalías fetales graves. El mayor aumento de la tasa en 2024 se produjo en las mujeres de 35 a 39 años.
 
@@ -139,7 +139,7 @@ Cuando el aborto está restringido, no desaparece: se desplaza a métodos insegu
 1. Ministerio de Sanidad. [Interrupciones voluntarias del embarazo. Datos definitivos correspondientes al año 2024](https://www.sanidad.gob.es/areas/promocionPrevencion/embarazo/docs/IVE_2024.pdf). Madrid; octubre de 2025.
 2. Organización Mundial de la Salud. [Aborto: nota descriptiva](https://www.who.int/es/news-room/fact-sheets/detail/abortion). Actualizada en diciembre de 2025.
 3. World Health Organization. *Abortion care guideline*. Ginebra: WHO; 2022.
-4. Department of Health and Social Care. [Abortion statistics, England and Wales: 2023](https://www.gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2023). Publicado en enero de 2026.
+4. Department of Health and Social Care. [Abortion statistics, England and Wales: 2023](https://www.gov.uk/government/statistics/abortion-statistics-for-england-and-wales-2023).
 5. National Institute for Health and Care Excellence (NICE). [Abortion care (NG140)](https://www.nice.org.uk/guidance/ng140). 2019.
 6. Ley Orgánica 1/2023, de 28 de febrero, por la que se modifica la Ley Orgánica 2/2010, de salud sexual y reproductiva y de la interrupción voluntaria del embarazo. *BOE* núm. 51, 1 de marzo de 2023.
 7. Ministerio de Sanidad. Guía común del Sistema Nacional de Salud sobre interrupción voluntaria del embarazo: método farmacológico. 2022.

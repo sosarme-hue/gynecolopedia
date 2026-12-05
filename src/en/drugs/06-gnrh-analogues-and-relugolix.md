@@ -98,7 +98,7 @@ They are **contraindicated in pregnancy** and breastfeeding. Pregnancy must be e
 
 ## Availability in Spain and the UK
 
-In Spain, agonists (leuprorelin, triptorelin, goserelin) and injectable antagonists for IVF have been licensed for years and are used mainly in hospitals and fertility units. Ryeqo is listed as licensed and marketed in Spain (authorised in November 2021). Reimbursement conditions for oral antagonists may change: check the product information on the AEMPS CIMA database and ask your clinician. In the UK, relugolix combination therapy is available on the NHS for fibroids in line with NICE TA832.
+In Spain, agonists (leuprorelin, triptorelin, goserelin) and injectable antagonists for IVF have been licensed for years and are used mainly in hospitals and fertility units. Ryeqo is listed as licensed and marketed in Spain (EU marketing authorisation in July 2021 for fibroids, extended to endometriosis in 2023). Reimbursement conditions for oral antagonists may change: check the product information on the AEMPS CIMA database and ask your clinician. In the UK, relugolix combination therapy is available on the NHS for fibroids in line with NICE TA832.
 
 ## Sources
 

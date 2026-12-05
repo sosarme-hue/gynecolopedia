@@ -95,7 +95,7 @@ Otros posibles efectos del DIU hormonal: acné, tensión mamaria y quistes ovár
 
 ## En España
 
-El DIU de cobre es de los métodos más baratos a largo plazo. La financiación del DIU varía según la comunidad autónoma; por ejemplo, Cataluña anunció en 2023 la financiación gratuita del DIU de cobre y del implante para jóvenes hasta 29 años y personas en situación de vulnerabilidad en sus centros de atención a la salud sexual y reproductiva (ASSIR).
+El DIU de cobre es de los métodos más baratos a largo plazo. La financiación del DIU varía según la comunidad autónoma; algunas comunidades, como Cataluña, han anunciado programas de acceso gratuito a métodos de larga duración para jóvenes y personas en situación de vulnerabilidad en sus centros de atención a la salud sexual y reproductiva.
 
 ## Mitos y realidades
 
@@ -117,7 +117,7 @@ El DIU de cobre es de los métodos más baratos a largo plazo. La financiación 
 
 1. Faculty of Sexual and Reproductive Healthcare. Intrauterine contraception. *BMJ Sex Reprod Health*. 2023;49(Suppl 1):1-142.
 2. World Health Organization. Medical eligibility criteria for contraceptive use. 6.ª ed. Ginebra: OMS; 2025.
-3. College of Sexual and Reproductive Healthcare. UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). *BMJ Sex Reprod Health*. 2026;52:1-138.
+3. College of Sexual and Reproductive Healthcare. UK Medical Eligibility Criteria for Contraceptive Use (UKMEC 2025). Londres: CoSRH; 2025.
 4. Nguyen AT, et al. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(4):1-126.
 5. Curtis KM, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(3).
 6. Yonis H, et al. Stroke and myocardial infarction with contemporary hormonal contraception: real-world, nationwide, prospective cohort study. *BMJ*. 2025;388:e082801.

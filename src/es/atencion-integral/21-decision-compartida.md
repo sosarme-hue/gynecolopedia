@@ -84,7 +84,7 @@ Buena parte de la decisión compartida depende de cómo se presentan los número
 - **Pictogramas** de 100 o 1.000 figuras para visualizar riesgos.
 - **Horizonte temporal**: riesgo ¿en qué plazo?
 
-Un ejemplo de obstetricia: la guía Green-top n.º 45 del RCOG sobre parto tras cesárea estima que el intento de parto vaginal termina en parto vaginal en aproximadamente **72-75 de cada 100 mujeres** y que el riesgo de **rotura uterina** es de alrededor de **1 de cada 200** (0,5 %). Presentarlo así ayuda a que cada mujer lo pondere con sus planes de futuros embarazos, su experiencia previa y sus temores.
+Un ejemplo de obstetricia: la guía Green-top n.º 45 del RCOG sobre parto tras cesárea (2015) estima que el intento de parto vaginal termina en parto vaginal en aproximadamente **72-75 de cada 100 mujeres** y que el riesgo de **rotura uterina** es de alrededor de **1 de cada 200** (0,5 %). Presentarlo así ayuda a que cada mujer lo pondere con sus planes de futuros embarazos, su experiencia previa y sus temores.
 
 ## Herramientas
 

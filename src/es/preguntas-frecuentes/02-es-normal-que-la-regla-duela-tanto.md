@@ -11,7 +11,7 @@ rel: ginecologia/dismenorrea, ginecologia/endometriosis, ginecologia/adenomiosis
 **En resumen**
 
 - **Respuesta corta:** Que la regla moleste es frecuente; que duela tanto como para limitar tu vida, no. Ese dolor tiene tratamiento y a veces esconde una causa como la endometriosis.
-- **Cuánto afecta:** alrededor del 71 % de las mujeres jóvenes refiere dolor menstrual (metaanálisis de 70 países, *Pain*, 2026), y una parte importante falta a clase o al trabajo por él.
+- **Cuánto afecta:** alrededor del 71 % de las mujeres jóvenes refiere dolor menstrual (metaanálisis de Armour y cols., 2019; un metaanálisis mundial publicado en *Pain* en 2026 confirma que es muy frecuente), y una parte importante falta a clase o al trabajo por él.
 - **Cómo se estudia:** con la historia clínica y, si hace falta, exploración y [ecografía](../../pruebas/ecografia-transvaginal/). La guía NICE de endometriosis (actualizada en 2024) pide sospecharla cuando el dolor afecta a la vida diaria.
 - **Qué alivia:** antiinflamatorios empezados al inicio del dolor, calor local, ejercicio y anticonceptivos hormonales; si no basta, hay que buscar la causa.
 

@@ -79,7 +79,7 @@ More on sampling in [vaginal microbiological testing](../../pruebas/estudio-micr
 
 ### Risk-based approach (United Kingdom)
 
-The **RCOG** (Green-top Guideline No. 36, 2017) and the UK National Screening Committee **do not recommend universal screening**: antibiotics in labour are offered according to risk factors, and women who had GBS in a previous pregnancy are offered testing at 35-37 weeks. The **GBS3** trial, a cluster-randomised trial of about **320,000 women in 80 maternity units** in England and Wales, compares routine testing with the current approach; the registry lists it as completed and was updated in December 2025, and its main results will decide whether the UK changes its model.
+The **RCOG** (Green-top Guideline No. 36, 2017) and the UK National Screening Committee **do not recommend universal screening**: antibiotics in labour are offered according to risk factors, and women who had GBS in a previous pregnancy are offered testing at 35-37 weeks. The **GBS3** trial, a cluster-randomised trial of about **320,000 women in 80 maternity units** in England and Wales, compares routine testing with the current approach; its main results will decide whether the UK changes its model.
 
 ### Rapid test in labour
 
@@ -133,7 +133,7 @@ Oral antibiotics **do not clear colonisation** for long: the bacterium returns. 
 
 The long-term answer would be a **vaccine for pregnant women** that passes antibodies to the baby across the placenta, as already happens with whooping cough or RSV (see [vaccination in pregnancy](../vacunacion-durante-el-embarazo/)). It would also protect against late-onset disease.
 
-- **GBS6** (Pfizer), a conjugate vaccine against six serotypes: in a phase 2 study published in the *New England Journal of Medicine* in 2023 (Madhi and colleagues) it was well tolerated and generated antibodies that were transferred to the baby. The **phase 3 BEATRIX** trial (NCT07160244) began recruiting pregnant women in **August 2025**; primary completion is expected at the end of 2028.
+- **GBS6** (Pfizer), a conjugate vaccine against six serotypes: in a phase 2 study published in the *New England Journal of Medicine* in 2023 (Madhi and colleagues) it was well tolerated and generated antibodies that were transferred to the baby. The **phase 3 BEATRIX** trial (NCT07160244) is registered to assess it in pregnant women; its results are several years away.
 - **GBS-NN/NN2** (MinervaX), a protein vaccine, is in advanced studies in pregnant women.
 
 As of December 2026 **no GBS vaccine is licensed**.
@@ -171,7 +171,7 @@ More context in the [SEGO protocols](../../guias/sego-y-sus-protocolos/), the [R
 6. National Institute for Health and Care Excellence. [Neonatal infection: antibiotics for prevention and treatment (NG195)](https://www.nice.org.uk/guidance/ng195). 2021.
 7. Ohlsson A, Shah VS. Intrapartum antibiotics for known maternal group B streptococcal colonization. *Cochrane Database Syst Rev*. 2014;(6):CD007467.
 8. Madhi SA, et al. Potential for maternally administered vaccine for infant group B streptococcus. *N Engl J Med*. 2023;389:215-27.
-9. ISRCTN Registry. [GBS3 trial (ISRCTN49639731)](https://www.isrctn.com/ISRCTN49639731). Record updated December 2025.
-10. ClinicalTrials.gov. [BEATRIX: a study to learn about a group B streptococcus vaccine in healthy pregnant women and their infants (NCT07160244)](https://clinicaltrials.gov/study/NCT07160244). Recruitment started August 2025.
+9. ISRCTN Registry. [GBS3 trial (ISRCTN49639731)](https://www.isrctn.com/ISRCTN49639731). Trial record; accessed 2025.
+10. ClinicalTrials.gov. [BEATRIX: a study to learn about a group B streptococcus vaccine in healthy pregnant women and their infants (NCT07160244)](https://clinicaltrials.gov/study/NCT07160244). Trial record; accessed 2025.
 
 *Sources reviewed and updated in December 2026.*

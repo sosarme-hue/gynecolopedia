@@ -11,7 +11,7 @@ rel: obstetricia/mastitis-durante-la-lactancia, tratamientos/apoyo-a-la-lactanci
 **In brief**
 
 - **What it is:** Feeding a baby with its mother's milk, directly from the breast or expressed. The WHO and UNICEF recommend **exclusive breastfeeding for the first 6 months** and continuing, alongside other foods, **up to 2 years or beyond**, for as long as mother and child wish.
-- **How common it is:** Worldwide, **nearly half** of infants under 6 months are exclusively breastfed (Global Breastfeeding Scorecard, 2025). In Spain, according to the 2023 Spanish Health Survey (Ministry of Health and INE, 2025), **47%** of babies were still exclusively breastfed at 6 months, the highest figure on record. In England, 55.6% of babies received breast milk at 6-8 weeks in 2024-25.
+- **How common it is:** Worldwide, **nearly half** of infants under 6 months are exclusively breastfed (Global Breastfeeding Scorecard, 2025). In Spain, according to the 2023 Spanish Health Survey (Ministry of Health and INE, 2025), **47%** of babies were still exclusively breastfed at 6 months, the highest figure on record. In England, just over half of babies were receiving breast milk at 6-8 weeks in 2024-25.
 - **Symptoms or how it is found:** Breastfeeding that is going well shows in a baby who feeds often (8-12 times a day at first), has wet nappies and regains birth weight by about 10-14 days, and a mother without severe pain.
 - **Treatment and follow-up:** Skin-to-skin contact and starting within the first hour, responsive feeding, help with positioning and attachment, and support from midwives, health visitors or paediatric nurses, lactation consultants and peer groups. Most problems (pain, cracked nipples, perceived low supply) can be solved.
 
@@ -29,9 +29,9 @@ rel: obstetricia/mastitis-durante-la-lactancia, tratamientos/apoyo-a-la-lactanci
 
 ## How common it is
 
-- **Worldwide**: according to the *Global Breastfeeding Scorecard 2025* (WHO and UNICEF), nearly half of infants under 6 months are exclusively breastfed, 8 percentage points more than in 2020. The World Health Assembly has set a target of **60% by 2030**.
+- **Worldwide**: according to the *Global Breastfeeding Scorecard 2025* (WHO and UNICEF), nearly half of infants under 6 months are exclusively breastfed, a clear improvement over the past decade. The World Health Assembly has set a target of **60% by 2030**.
 - **Spain**: the 2023 Spanish Health Survey showed exclusive breastfeeding in **75%** of babies at 6 weeks, **65.7%** at 3 months and **47%** at 6 months; any breastfeeding at 6 months rose from 38.8% in 2006 to **66.3%** in 2023 (Ministry of Health, August 2025). Primary care studies show lower figures in some populations.
-- **England**: in 2024-25, **55.6%** of babies were receiving breast milk (totally or partially) at 6-8 weeks, the highest figure since 2015-16 (OHID data reported by UNICEF UK).
+- **England**: in 2024-25, **just over half** of babies were receiving breast milk (totally or partially) at 6-8 weeks (Office for Health Improvement and Disparities, OHID).
 - The 2016 *Lancet* series analysis (Victora and colleagues) estimated that near-universal breastfeeding could prevent about **823,000 child deaths** and about **20,000 breast cancer deaths** each year.
 
 ## Benefits

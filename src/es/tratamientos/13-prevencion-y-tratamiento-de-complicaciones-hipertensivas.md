@@ -62,7 +62,7 @@ Hoy las principales guías coinciden: tratar a partir de **140/90 mmHg** y mante
 | **Metildopa** | Larga experiencia; más somnolencia y efectos sobre el ánimo, se evita después del parto |
 | **IECA, ARA-II, inhibidores de la renina, diuréticos como tratamiento habitual** | **Contraindicados** durante el embarazo los tres primeros (daño renal fetal); los diuréticos no se usan de forma rutinaria |
 
-El ensayo británico **Giant PANDA** comparó nifedipino y labetalol como primera opción en más de 2.000 embarazadas; los resultados comunicados apuntan a una eficacia y seguridad comparables. Las dosis se ajustan siempre de forma individual.
+El ensayo británico **Giant PANDA** compara nifedipino y labetalol como primera opción en más de 2.000 embarazadas (protocolo publicado en 2023); mientras se publican sus resultados completos, las guías consideran ambos fármacos opciones de primera línea. Las dosis se ajustan siempre de forma individual.
 
 ### Hipertensión grave: una urgencia
 

@@ -123,7 +123,7 @@ Si el preservativo se rompe, se desliza o se retira, puedes usar [anticoncepció
 ## Fuentes
 
 1. Nguyen AT, et al. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(4):1-126.
-2. Nguyen AT, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(3):1-77.
+2. Curtis KM, Nguyen AT, Tepper NK, et al. U.S. Selected Practice Recommendations for Contraceptive Use, 2024. *MMWR Recomm Rep*. 2024;73(3):1-77.
 3. Trussell J, Aiken ARA, Micks E, Guthrie KA. Efficacy, safety, and personal considerations. En: Hatcher RA, et al. *Contraceptive Technology*. 21.ª ed. Nueva York: Ayer Company; 2018.
 4. Organización Mundial de la Salud y Johns Hopkins CCP. *Family Planning: A Global Handbook for Providers*. Edición de 2022.
 5. Winer RL, et al. Condom use and the risk of genital human papillomavirus infection in young women. *N Engl J Med*. 2006;354:2645-54.
