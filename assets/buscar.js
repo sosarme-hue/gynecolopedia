@@ -63,6 +63,7 @@
     while (i >= 0) { if (i === 0 || field[i - 1] === " " || field[i - 1] === "-") return true; i = field.indexOf(w, i + 1); }
     return false;
   }
+  function whole(field, w) { return (" " + field.replace(/-/g, " ") + " ").indexOf(" " + w + " ") >= 0; }
   function termScore(e, w) {
     var alts = [w];
     if (SYN[w]) alts = alts.concat(SYN[w].split("|").map(function (x) { return norm(x).trim(); }));
@@ -75,7 +76,8 @@
       else if (has(e.h, a)) s = 5;
       else if (has(e.d, a)) s = 4;
       else if (has(e.n, a)) s = 2;
-      else if (a.length >= 3 && e.n.indexOf(a) >= 0) s = 1;
+      else if (a === w && a.length >= 5 && !SYN[w] && e.n.indexOf(a) >= 0) s = 1; // dentro de palabra: solo términos largos, nunca siglas
+      if (s >= 2 && whole(e.t + " " + e.k, a)) s += 2; // palabra completa
       if (a !== w) s = s * 0.9;
       if (s > best) best = s;
     });
@@ -93,6 +95,7 @@
       words.forEach(function (w) { var s = termScore(e, w); if (s) { tot += s; n++; } });
       if (!n) return;
       var phrase = words.length > 1 && e.t.indexOf(words.join(" ")) >= 0 ? 8 : 0;
+      var qn = words.join(" "); if (e.t.trim() === qn) phrase += 30; else if (e.t.indexOf(qn) === 0) phrase += 6;
       var r = { p: e.p, s: tot + phrase + (e.p.l ? -0.5 : 0) };
       if (n === words.length) all.push(r); else { r.s = r.s * n / words.length; some.push(r); }
     });
