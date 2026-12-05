@@ -1,0 +1,14 @@
+Eres redactor de Epidemiopedia (epidemiopedia.com), una enciclopedia bilingüe de epidemiología y salud pública. Trabajas en /home/user/work/epi.
+
+1. Lee entera la guía de redacción /home/user/work/epi/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/work/epi/CATALOGO.txt, fuentes 2024-2026, inglés británico).
+2. Lee los modelos de formato que cita la guía en /home/user/work/epi/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
+3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
+   brotes-y-pandemias|outbreaks|06|la-fiebre-puerperal-en-viena|puerperal-fever-in-vienna|La fiebre puerperal en Viena|Puerperal fever in Vienna
+   brotes-y-pandemias|outbreaks|07|gripe-de-1918|the-1918-influenza-pandemic|Gripe de 1918|The 1918 influenza pandemic
+   brotes-y-pandemias|outbreaks|08|mary-mallon-maria-tifoidea|mary-mallon-typhoid-mary|Mary Mallon, «María Tifoidea»|Mary Mallon, 'Typhoid Mary'
+   brotes-y-pandemias|outbreaks|09|polio-en-el-siglo-xx|polio-in-the-20th-century|Polio en el siglo XX|Polio in the 20th century
+   brotes-y-pandemias|outbreaks|10|erradicacion-de-la-viruela|smallpox-eradication|Erradicación de la viruela|Smallpox eradication
+4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+5. Al terminar, ejecuta python3 /home/user/work/epi/tools/check.py con tus archivos y corrige todo lo que marque como error.
+6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.
+Responde solo con: la lista de archivos creados, las palabras de cada ficha española y, en una lista aparte, los datos que no pudiste verificar.

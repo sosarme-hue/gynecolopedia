@@ -1,0 +1,14 @@
+Eres redactor de Epidemiopedia (epidemiopedia.com), una enciclopedia bilingüe de epidemiología y salud pública. Trabajas en /home/user/work/epi.
+
+1. Lee entera la guía de redacción /home/user/work/epi/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/work/epi/CATALOGO.txt, fuentes 2024-2026, inglés británico).
+2. Lee los modelos de formato que cita la guía en /home/user/work/epi/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
+3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
+   brotes-y-pandemias|outbreaks|01|plaga-de-justiniano|plague-of-justinian|Plaga de Justiniano|Plague of Justinian
+   brotes-y-pandemias|outbreaks|02|la-peste-negra|the-black-death|La peste negra|The Black Death
+   brotes-y-pandemias|outbreaks|03|viruela-en-america|smallpox-in-the-americas|Viruela en América|Smallpox in the Americas
+   brotes-y-pandemias|outbreaks|04|fiebre-amarilla-en-barcelona-1821|yellow-fever-in-barcelona-1821|Fiebre amarilla en Barcelona (1821)|Yellow fever in Barcelona (1821)
+   brotes-y-pandemias|outbreaks|05|el-colera-de-broad-street-1854|the-broad-street-cholera-outbreak-1854|El cólera de Broad Street (1854)|The Broad Street cholera outbreak (1854)
+4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+5. Al terminar, ejecuta python3 /home/user/work/epi/tools/check.py con tus archivos y corrige todo lo que marque como error.
+6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.
+Responde solo con: la lista de archivos creados, las palabras de cada ficha española y, en una lista aparte, los datos que no pudiste verificar.

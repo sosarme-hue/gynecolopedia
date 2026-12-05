@@ -1,0 +1,906 @@
+{
+"D": [
+{
+"area": "ginecologia",
+"es": "Menstruación y endocrinología",
+"en": "Menstruation and endocrinology",
+"desc": "Ciclo menstrual y trastornos hormonales a lo largo de la vida.",
+"descen": "The menstrual cycle and hormonal disorders throughout life.",
+"topics": [
+[
+"Sangrado uterino anormal",
+"Abnormal uterine bleeding"
+],
+[
+"Sangrado menstrual abundante",
+"Heavy menstrual bleeding"
+],
+[
+"Amenorrea",
+"Amenorrhoea"
+],
+[
+"Dismenorrea",
+"Dysmenorrhoea"
+],
+[
+"Síndrome de ovario poliquístico",
+"Polycystic ovary syndrome"
+],
+[
+"Insuficiencia ovárica prematura",
+"Premature ovarian insufficiency"
+],
+[
+"Síndrome premenstrual",
+"Premenstrual syndrome"
+],
+[
+"Trastorno disfórico premenstrual",
+"Premenstrual dysphoric disorder"
+]
+]
+},
+{
+"area": "ginecologia",
+"es": "Útero, ovarios y dolor pélvico",
+"en": "Uterus, ovaries and pelvic pain",
+"desc": "Patología benigna y problemas que afectan a la calidad de vida.",
+"descen": "Benign conditions and problems affecting quality of life.",
+"topics": [
+[
+"Endometriosis",
+"Endometriosis"
+],
+[
+"Adenomiosis",
+"Adenomyosis"
+],
+[
+"Miomas uterinos",
+"Uterine fibroids"
+],
+[
+"Pólipos endometriales",
+"Endometrial polyps"
+],
+[
+"Quistes ováricos",
+"Ovarian cysts"
+],
+[
+"Torsión anexial",
+"Adnexal torsion"
+],
+[
+"Dolor pélvico crónico",
+"Chronic pelvic pain"
+],
+[
+"Malformaciones müllerianas",
+"Müllerian anomalies"
+]
+]
+},
+{
+"area": "ginecologia",
+"es": "Infecciones, vulva y vagina",
+"en": "Infections, vulva and vagina",
+"desc": "Infecciones y enfermedades inflamatorias, dermatológicas y dolorosas.",
+"descen": "Infectious, inflammatory, dermatological and pain conditions.",
+"topics": [
+[
+"Candidiasis vulvovaginal",
+"Vulvovaginal candidiasis"
+],
+[
+"Vaginosis bacteriana",
+"Bacterial vaginosis"
+],
+[
+"Tricomoniasis",
+"Trichomoniasis"
+],
+[
+"Enfermedad inflamatoria pélvica",
+"Pelvic inflammatory disease"
+],
+[
+"Infección por VPH",
+"HPV infection"
+],
+[
+"Liquen escleroso vulvar",
+"Vulvar lichen sclerosus"
+],
+[
+"Vulvodinia",
+"Vulvodynia"
+],
+[
+"Quiste y absceso de Bartolino",
+"Bartholin cyst and abscess"
+]
+]
+},
+{
+"area": "ginecologia",
+"es": "Oncología y prevención",
+"en": "Oncology and prevention",
+"desc": "Cribado, lesiones precursoras y tumores ginecológicos.",
+"descen": "Screening, precursor lesions and gynaecological cancers.",
+"topics": [
+[
+"Cribado del cáncer de cuello uterino",
+"Cervical cancer screening"
+],
+[
+"Lesiones intraepiteliales cervicales",
+"Cervical intraepithelial lesions"
+],
+[
+"Cáncer de cuello uterino",
+"Cervical cancer"
+],
+[
+"Hiperplasia endometrial",
+"Endometrial hyperplasia"
+],
+[
+"Cáncer de endometrio",
+"Endometrial cancer"
+],
+[
+"Cáncer de ovario y trompa",
+"Ovarian and fallopian tube cancer"
+],
+[
+"Cáncer de vulva y vagina",
+"Vulvar and vaginal cancer"
+],
+[
+"Predisposición hereditaria al cáncer ginecológico",
+"Hereditary gynaecological cancer predisposition"
+]
+]
+},
+{
+"area": "ginecologia",
+"es": "Suelo pélvico y uroginecología",
+"en": "Pelvic floor and urogynaecology",
+"desc": "Función urinaria, soporte pélvico y recuperación funcional.",
+"descen": "Urinary function, pelvic support and functional recovery.",
+"topics": [
+[
+"Prolapso de órganos pélvicos",
+"Pelvic organ prolapse"
+],
+[
+"Incontinencia urinaria de esfuerzo",
+"Stress urinary incontinence"
+],
+[
+"Vejiga hiperactiva",
+"Overactive bladder"
+],
+[
+"Incontinencia urinaria mixta",
+"Mixed urinary incontinence"
+],
+[
+"Disfunción del suelo pélvico",
+"Pelvic floor dysfunction"
+],
+[
+"Fístulas urogenitales",
+"Urogenital fistulas"
+],
+[
+"Dolor vesical",
+"Bladder pain"
+],
+[
+"Lesiones perineales y secuelas",
+"Perineal injuries and sequelae"
+]
+]
+},
+{
+"area": "ginecologia",
+"es": "Etapas vitales y salud sexual",
+"en": "Life stages and sexual health",
+"desc": "Atención desde la adolescencia hasta la posmenopausia.",
+"descen": "Care from adolescence through postmenopause.",
+"topics": [
+[
+"Ginecología de la adolescencia",
+"Adolescent gynaecology"
+],
+[
+"Perimenopausia",
+"Perimenopause"
+],
+[
+"Menopausia",
+"Menopause"
+],
+[
+"Síndrome genitourinario de la menopausia",
+"Genitourinary syndrome of menopause"
+],
+[
+"Salud ósea tras la menopausia",
+"Bone health after menopause"
+],
+[
+"Dispareunia",
+"Dyspareunia"
+],
+[
+"Salud sexual y deseo",
+"Sexual health and desire"
+],
+[
+"Patología mamaria y coordinación asistencial",
+"Breast conditions and coordinated care"
+]
+]
+},
+{
+"area": "obstetricia",
+"es": "Preconcepción y embarazo normal",
+"en": "Preconception and routine pregnancy",
+"desc": "Una sección obstétrica completa desde antes de la gestación.",
+"descen": "Comprehensive obstetric coverage starting before conception.",
+"topics": [
+[
+"Consulta preconcepcional",
+"Preconception care"
+],
+[
+"Adaptaciones fisiológicas del embarazo",
+"Physiological changes in pregnancy"
+],
+[
+"Primera visita prenatal",
+"First antenatal visit"
+],
+[
+"Seguimiento por trimestres",
+"Trimester-based antenatal care"
+],
+[
+"Nutrición y suplementación en el embarazo",
+"Nutrition and supplementation in pregnancy"
+],
+[
+"Vacunación durante el embarazo",
+"Vaccination during pregnancy"
+],
+[
+"Actividad física y trabajo",
+"Physical activity and work"
+],
+[
+"Medicamentos y exposiciones en el embarazo",
+"Medicines and exposures in pregnancy"
+]
+]
+},
+{
+"area": "obstetricia",
+"es": "Medicina fetal y diagnóstico prenatal",
+"en": "Fetal medicine and prenatal diagnosis",
+"desc": "Cribado, diagnóstico y seguimiento del bienestar fetal.",
+"descen": "Screening, diagnosis and monitoring of fetal wellbeing.",
+"topics": [
+[
+"Cribado de aneuploidías",
+"Aneuploidy screening"
+],
+[
+"ADN fetal libre circulante",
+"Cell-free DNA screening"
+],
+[
+"Ecografía morfológica",
+"Fetal anomaly scan"
+],
+[
+"Anomalías congénitas",
+"Congenital anomalies"
+],
+[
+"Restricción del crecimiento fetal",
+"Fetal growth restriction"
+],
+[
+"Feto grande para la edad gestacional",
+"Large for gestational age fetus"
+],
+[
+"Embarazo múltiple",
+"Multiple pregnancy"
+],
+[
+"Infecciones congénitas",
+"Congenital infections"
+]
+]
+},
+{
+"area": "obstetricia",
+"es": "Complicaciones maternas",
+"en": "Maternal complications",
+"desc": "Patología propia del embarazo y enfermedades concurrentes.",
+"descen": "Pregnancy-specific conditions and concurrent disease.",
+"topics": [
+[
+"Hipertensión gestacional",
+"Gestational hypertension"
+],
+[
+"Preeclampsia y eclampsia",
+"Pre-eclampsia and eclampsia"
+],
+[
+"Diabetes gestacional",
+"Gestational diabetes"
+],
+[
+"Hiperémesis gravídica",
+"Hyperemesis gravidarum"
+],
+[
+"Colestasis intrahepática del embarazo",
+"Intrahepatic cholestasis of pregnancy"
+],
+[
+"Anemia en el embarazo",
+"Anaemia in pregnancy"
+],
+[
+"Enfermedad tromboembólica en el embarazo",
+"Thromboembolic disease in pregnancy"
+],
+[
+"Cardiopatía y embarazo",
+"Heart disease and pregnancy"
+]
+]
+},
+{
+"area": "obstetricia",
+"es": "Complicaciones gestacionales y placenta",
+"en": "Pregnancy and placental complications",
+"desc": "Problemas de la gestación temprana, placenta y prematuridad.",
+"descen": "Early pregnancy problems, placental disorders and prematurity.",
+"topics": [
+[
+"Pérdida gestacional temprana",
+"Early pregnancy loss"
+],
+[
+"Embarazo ectópico",
+"Ectopic pregnancy"
+],
+[
+"Enfermedad trofoblástica gestacional",
+"Gestational trophoblastic disease"
+],
+[
+"Placenta previa",
+"Placenta praevia"
+],
+[
+"Espectro de acretismo placentario",
+"Placenta accreta spectrum"
+],
+[
+"Desprendimiento de placenta",
+"Placental abruption"
+],
+[
+"Rotura prematura de membranas",
+"Prelabour rupture of membranes"
+],
+[
+"Amenaza de parto prematuro",
+"Threatened preterm labour"
+]
+]
+},
+{
+"area": "obstetricia",
+"es": "Trabajo de parto y nacimiento",
+"en": "Labour and birth",
+"desc": "Atención al parto, decisiones compartidas y procedimientos.",
+"descen": "Labour care, shared decisions and procedures.",
+"topics": [
+[
+"Inicio y fases del parto",
+"Onset and stages of labour"
+],
+[
+"Inducción del parto",
+"Induction of labour"
+],
+[
+"Analgesia y acompañamiento",
+"Pain relief and labour support"
+],
+[
+"Monitorización fetal intraparto",
+"Intrapartum fetal monitoring"
+],
+[
+"Distocia de progresión",
+"Labour dystocia"
+],
+[
+"Parto vaginal instrumental",
+"Assisted vaginal birth"
+],
+[
+"Cesárea",
+"Caesarean birth"
+],
+[
+"Parto vaginal después de cesárea",
+"Vaginal birth after caesarean"
+]
+]
+},
+{
+"area": "obstetricia",
+"es": "Puerperio, lactancia y urgencias",
+"en": "Postpartum, breastfeeding and emergencies",
+"desc": "La obstetricia continúa después del nacimiento.",
+"descen": "Obstetric care continues after birth.",
+"topics": [
+[
+"Hemorragia posparto",
+"Postpartum haemorrhage"
+],
+[
+"Infección puerperal y sepsis materna",
+"Puerperal infection and maternal sepsis"
+],
+[
+"Recuperación tras el parto",
+"Postpartum recovery"
+],
+[
+"Lactancia materna",
+"Breastfeeding"
+],
+[
+"Mastitis durante la lactancia",
+"Lactational mastitis"
+],
+[
+"Salud mental perinatal",
+"Perinatal mental health"
+],
+[
+"Pérdida perinatal y acompañamiento",
+"Perinatal loss and bereavement care"
+],
+[
+"Seguimiento posparto de complicaciones del embarazo",
+"Postpartum follow-up of pregnancy complications"
+]
+]
+},
+{
+"area": "reproduccion",
+"es": "Anticoncepción y decisiones reproductivas",
+"en": "Contraception and reproductive decisions",
+"desc": "Información para decisiones informadas según necesidades y contexto.",
+"descen": "Information to support informed decisions in context.",
+"topics": [
+[
+"Anticoncepción hormonal combinada",
+"Combined hormonal contraception"
+],
+[
+"Anticoncepción solo con progestágenos",
+"Progestogen-only contraception"
+],
+[
+"Dispositivos intrauterinos",
+"Intrauterine devices"
+],
+[
+"Implantes anticonceptivos",
+"Contraceptive implants"
+],
+[
+"Anticoncepción de urgencia",
+"Emergency contraception"
+],
+[
+"Métodos de barrera",
+"Barrier methods"
+],
+[
+"Anticoncepción definitiva",
+"Permanent contraception"
+],
+[
+"Interrupción del embarazo y atención posterior",
+"Abortion and post-abortion care"
+]
+]
+},
+{
+"area": "reproduccion",
+"es": "Fertilidad y reproducción asistida",
+"en": "Fertility and assisted reproduction",
+"desc": "Evaluación de la fertilidad y opciones terapéuticas.",
+"descen": "Fertility assessment and treatment options.",
+"topics": [
+[
+"Estudio de infertilidad",
+"Infertility assessment"
+],
+[
+"Reserva ovárica",
+"Ovarian reserve"
+],
+[
+"Trastornos de la ovulación",
+"Ovulatory disorders"
+],
+[
+"Factor tubárico",
+"Tubal factor infertility"
+],
+[
+"Factor masculino y coordinación con andrología",
+"Male factor infertility and andrology"
+],
+[
+"Inseminación intrauterina",
+"Intrauterine insemination"
+],
+[
+"Fecundación in vitro e ICSI",
+"In vitro fertilisation and ICSI"
+],
+[
+"Preservación de la fertilidad",
+"Fertility preservation"
+]
+]
+},
+{
+"area": "reproduccion",
+"es": "Genética y situaciones complejas",
+"en": "Genetics and complex reproductive care",
+"desc": "Consejo, seguridad y continuidad del proceso reproductivo.",
+"descen": "Counselling, safety and continuity in reproductive care.",
+"topics": [
+[
+"Pérdida gestacional recurrente",
+"Recurrent pregnancy loss"
+],
+[
+"Consejo genético reproductivo",
+"Reproductive genetic counselling"
+],
+[
+"Estudio genético preimplantacional",
+"Preimplantation genetic testing"
+],
+[
+"Donación de gametos",
+"Gamete donation"
+],
+[
+"Síndrome de hiperestimulación ovárica",
+"Ovarian hyperstimulation syndrome"
+],
+[
+"Fertilidad y endometriosis",
+"Fertility and endometriosis"
+],
+[
+"Oncofertilidad",
+"Oncofertility"
+],
+[
+"Apoyo emocional en reproducción",
+"Emotional support in fertility care"
+]
+]
+},
+{
+"area": "transversal",
+"es": "Prevención y atención integral",
+"en": "Prevention and comprehensive care",
+"desc": "Continuidad asistencial y prevención adaptada a cada etapa.",
+"descen": "Continuity and prevention adapted to each life stage.",
+"topics": [
+[
+"Vacunación frente al VPH",
+"HPV vaccination"
+],
+[
+"Prevención de infecciones de transmisión sexual",
+"Sexually transmitted infection prevention"
+],
+[
+"Atención informada por el trauma",
+"Trauma-informed care"
+],
+[
+"Consentimiento en la exploración",
+"Consent for examination"
+],
+[
+"Violencia de pareja y salud",
+"Intimate partner violence and health"
+],
+[
+"Accesibilidad y discapacidad",
+"Accessibility and disability"
+],
+[
+"Diversidad y atención respetuosa",
+"Diversity and respectful care"
+],
+[
+"Coordinación con atención primaria",
+"Coordination with primary care"
+]
+]
+},
+{
+"area": "transversal",
+"es": "Cirugía y recuperación",
+"en": "Surgery and recovery",
+"desc": "Abordajes, seguridad y cuidados alrededor de la intervención.",
+"descen": "Surgical approaches, safety and perioperative care.",
+"topics": [
+[
+"Cirugía mínimamente invasiva",
+"Minimally invasive surgery"
+],
+[
+"Histeroscopia quirúrgica",
+"Operative hysteroscopy"
+],
+[
+"Laparoscopia ginecológica",
+"Gynaecological laparoscopy"
+],
+[
+"Histerectomía",
+"Hysterectomy"
+],
+[
+"Cirugía conservadora de la fertilidad",
+"Fertility-sparing surgery"
+],
+[
+"Recuperación mejorada tras cirugía",
+"Enhanced recovery after surgery"
+],
+[
+"Complicaciones posoperatorias",
+"Postoperative complications"
+],
+[
+"Rehabilitación del suelo pélvico",
+"Pelvic floor rehabilitation"
+]
+]
+},
+{
+"area": "transversal",
+"es": "Aprendizaje y práctica profesional",
+"en": "Learning and professional practice",
+"desc": "Recursos para un futuro desarrollo docente y clínico.",
+"descen": "Resources for future educational and clinical development.",
+"topics": [
+[
+"Anatomía pélvica",
+"Pelvic anatomy"
+],
+[
+"Embriología y desarrollo fetal",
+"Embryology and fetal development"
+],
+[
+"Farmacología en ginecología y obstetricia",
+"Obstetric and gynaecological pharmacology"
+],
+[
+"Lectura crítica de guías",
+"Critical appraisal of guidelines"
+],
+[
+"Decisión compartida",
+"Shared decision-making"
+],
+[
+"Seguridad materna",
+"Maternal safety"
+],
+[
+"Investigación y ensayos clínicos",
+"Research and clinical trials"
+],
+[
+"Casos clínicos y autoevaluación",
+"Clinical cases and self-assessment"
+]
+]
+}
+],
+"T": [
+[
+"Exploración ginecológica",
+"Gynaecological examination"
+],
+[
+"Ecografía transvaginal",
+"Transvaginal ultrasound"
+],
+[
+"Ecografía pélvica abdominal",
+"Transabdominal pelvic ultrasound"
+],
+[
+"Citología cervical y prueba de VPH",
+"Cervical cytology and HPV testing"
+],
+[
+"Colposcopia",
+"Colposcopy"
+],
+[
+"Biopsia endometrial",
+"Endometrial biopsy"
+],
+[
+"Histeroscopia diagnóstica",
+"Diagnostic hysteroscopy"
+],
+[
+"Estudio hormonal",
+"Hormone testing"
+],
+[
+"Estudio de permeabilidad tubárica",
+"Tubal patency testing"
+],
+[
+"Seminograma",
+"Semen analysis"
+],
+[
+"Ecografía obstétrica del primer trimestre",
+"First-trimester ultrasound"
+],
+[
+"Ecografía morfológica fetal",
+"Fetal anomaly ultrasound"
+],
+[
+"Doppler obstétrico",
+"Obstetric Doppler ultrasound"
+],
+[
+"Cribado prenatal con ADN libre",
+"Cell-free DNA prenatal screening"
+],
+[
+"Biopsia corial",
+"Chorionic villus sampling"
+],
+[
+"Amniocentesis",
+"Amniocentesis"
+],
+[
+"Cribado de diabetes gestacional",
+"Gestational diabetes screening"
+],
+[
+"Cardiotocografía",
+"Cardiotocography"
+],
+[
+"Estudio microbiológico vaginal",
+"Vaginal microbiological testing"
+],
+[
+"Resonancia magnética pélvica y fetal",
+"Pelvic and fetal MRI"
+]
+],
+"R": [
+[
+"Tratamiento del sangrado uterino",
+"Treatment of uterine bleeding"
+],
+[
+"Tratamientos hormonales",
+"Hormonal treatments"
+],
+[
+"Tratamiento médico de la endometriosis",
+"Medical treatment of endometriosis"
+],
+[
+"Tratamiento de infecciones ginecológicas",
+"Treatment of gynaecological infections"
+],
+[
+"Tratamientos para la menopausia",
+"Menopause treatments"
+],
+[
+"Pesarios y rehabilitación pélvica",
+"Pessaries and pelvic rehabilitation"
+],
+[
+"Cirugía de miomas",
+"Fibroid surgery"
+],
+[
+"Cirugía ginecológica oncológica",
+"Gynaecological cancer surgery"
+],
+[
+"Tratamiento sistémico del cáncer ginecológico",
+"Systemic treatment of gynaecological cancer"
+],
+[
+"Estimulación ovárica",
+"Ovarian stimulation"
+],
+[
+"Reproducción asistida",
+"Assisted reproduction"
+],
+[
+"Anticoncepción individualizada",
+"Individualised contraception"
+],
+[
+"Prevención y tratamiento de complicaciones hipertensivas",
+"Prevention and treatment of hypertensive complications"
+],
+[
+"Tratamiento de la diabetes gestacional",
+"Gestational diabetes treatment"
+],
+[
+"Corticoides antenatales",
+"Antenatal corticosteroids"
+],
+[
+"Tocolisis en situaciones seleccionadas",
+"Tocolysis in selected circumstances"
+],
+[
+"Inducción y conducción del parto",
+"Induction and augmentation of labour"
+],
+[
+"Analgesia obstétrica",
+"Obstetric analgesia"
+],
+[
+"Tratamiento de la hemorragia posparto",
+"Postpartum haemorrhage treatment"
+],
+[
+"Apoyo a la lactancia y recuperación posparto",
+"Breastfeeding support and postpartum recovery"
+]
+]
+}

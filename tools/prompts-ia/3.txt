@@ -1,0 +1,14 @@
+Eres redactor de Epidemiopedia (epidemiopedia.com), una enciclopedia bilingüe de epidemiología y salud pública. Trabajas en /home/user/work/epi.
+
+1. Lee entera la guía de redacción /home/user/work/epi/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/work/epi/CATALOGO.txt, fuentes 2024-2026, inglés británico).
+2. Lee los modelos de formato que cita la guía en /home/user/work/epi/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
+3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
+   ia-en-epidemiologia|ai-in-epidemiology|09|ia-en-el-cribado-de-cancer|ai-in-cancer-screening|IA en el cribado de cáncer|AI in cancer screening
+   ia-en-epidemiologia|ai-in-epidemiology|10|sesgos-equidad-y-validacion-de-algoritmos|bias-fairness-and-validation-of-algorithms|Sesgos, equidad y validación de algoritmos|Bias, fairness and validation of algorithms
+   ia-en-epidemiologia|ai-in-epidemiology|11|guias-para-publicar-estudios-con-ia|reporting-guidelines-for-ai-studies|Guías para publicar estudios con IA|Reporting guidelines for AI studies
+   ia-en-epidemiologia|ai-in-epidemiology|12|regulacion-y-etica-de-la-ia-en-salud|regulation-and-ethics-of-ai-in-health|Regulación y ética de la IA en salud|Regulation and ethics of AI in health
+   Son fichas de la sección nueva «IA en epidemiología» (pedida por Alex): sigue la estructura «IA en epidemiología» de la guía. Además de los slugs del catálogo, puedes enlazar entre sí las 12 fichas de esta sección (están en CATALOGO.txt aunque otras aún no existan) y a novedades/inteligencia-artificial-en-epidemiologia, que ya existe: léela para no repetirla.
+4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+5. Al terminar, ejecuta python3 /home/user/work/epi/tools/check.py con tus archivos y corrige todo lo que marque como error.
+6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.
+Responde solo con: la lista de archivos creados, las palabras de cada ficha española y, en una lista aparte, los datos que no pudiste verificar.

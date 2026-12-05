@@ -1,0 +1,14 @@
+Eres redactor de Epidemiopedia (epidemiopedia.com), una enciclopedia bilingüe de epidemiología y salud pública. Trabajas en /home/user/work/epi.
+
+1. Lee entera la guía de redacción /home/user/work/epi/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/work/epi/CATALOGO.txt, fuentes 2024-2026, inglés británico).
+2. Lee los modelos de formato que cita la guía en /home/user/work/epi/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
+3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
+   conceptos-y-metodos|methods|06|transicion-epidemiologica-y-demografica|epidemiological-and-demographic-transition|Transición epidemiológica y demográfica|Epidemiological and demographic transition
+   conceptos-y-metodos|methods|07|incidencia-y-prevalencia|incidence-and-prevalence|Incidencia y prevalencia|Incidence and prevalence
+   conceptos-y-metodos|methods|08|tasas-de-mortalidad-y-letalidad|mortality-and-case-fatality-rates|Tasas de mortalidad y letalidad|Mortality and case fatality rates
+   conceptos-y-metodos|methods|09|estandarizacion-de-tasas|standardisation-of-rates|Estandarización de tasas|Standardisation of rates
+   conceptos-y-metodos|methods|10|anos-de-vida-ajustados-por-discapacidad|disability-adjusted-life-years|Años de vida ajustados por discapacidad (AVAD)|Disability-adjusted life years (DALYs)
+4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+5. Al terminar, ejecuta python3 /home/user/work/epi/tools/check.py con tus archivos y corrige todo lo que marque como error.
+6. No toques ningún otro archivo, no ejecutes build.py y no uses /mnt/project-files.
+Responde solo con: la lista de archivos creados, las palabras de cada ficha española y, en una lista aparte, los datos que no pudiste verificar.
