@@ -199,9 +199,9 @@ def home(lang, g, allsec):
             f'<section class="wrap gh-hero"><div class="gh-hgrid"><div><span class="eyebrow">{esc_(h["eyebrow"])}</span><h1>{h["h1"]}</h1><p class="lead">{esc_(h["lead"])}</p></div>{hfig}</div>'
             f'<div class="gh-hb"><form class="search" id="hero-search" role="search"><input id="hero-q" type="search" placeholder="{esc_(h["ph"])}" aria-label="{esc_(h["go"])}" autocomplete="off"><button type="submit">{esc_(h["go"])}</button></form>'
             f'<p class="gh-ed">{h["edition"]}</p></div><p class="gh-meta">{esc_(meta)}</p>'
-            f'<div class="gh-portals"><a class="gh-portal g" href="#ginecologia" data-letter="G"><div><span class="eyebrow">{esc_(h["core"])}</span><h2>{esc_(S_TITLE[sec_of("ginecologia")])}</h2><p>{esc_(h["g_p"])}</p></div><strong>{esc_(h["g_a"])}</strong></a>'
-            f'<a class="gh-portal o" href="#obstetricia" data-letter="O"><div><span class="eyebrow">{esc_(h["core"])}</span><h2>{esc_(S_TITLE[sec_of("obstetricia")])}</h2><p>{esc_(h["o_p"])}</p></div><strong>{esc_(h["o_a"])}</strong></a></div>'
-            f'<div class="gh-fb"><div><span class="eyebrow">{esc_(h["fb_e"])}</span><h3>{esc_(h["fb_h"])}</h3></div><a class="btn primary" href="#reproduccion">{esc_(h["fb_a"])}</a></div>'
+            f'<div class="gh-portals"><a class="gh-portal g" href="{sec_of("ginecologia")}/" data-letter="G"><div><span class="eyebrow">{esc_(h["core"])}</span><h2>{esc_(S_TITLE[sec_of("ginecologia")])}</h2><p>{esc_(h["g_p"])}</p></div><strong>{esc_(h["g_a"])}</strong></a>'
+            f'<a class="gh-portal o" href="{sec_of("obstetricia")}/" data-letter="O"><div><span class="eyebrow">{esc_(h["core"])}</span><h2>{esc_(S_TITLE[sec_of("obstetricia")])}</h2><p>{esc_(h["o_p"])}</p></div><strong>{esc_(h["o_a"])}</strong></a></div>'
+            f'<div class="gh-fb"><div><span class="eyebrow">{esc_(h["fb_e"])}</span><h3>{esc_(h["fb_h"])}</h3></div><a class="btn primary" href="{sec_of("salud-reproductiva")}/">{esc_(h["fb_a"])}</a></div>'
             f'<div class="gh-alert"><strong>{esc_(h["al_h"])}</strong><p>{esc_(h["al_p"])}</p></div></section>')
 
     def area(ses, anchor, dark=False):
@@ -282,7 +282,26 @@ def home(lang, g, allsec):
     who = (f'<div><span class="gh-al">{esc_(h["author_e"])}</span><h2>{esc_(h["author_h"])}</h2><p>{esc_(h["author_p"])}</p>'
            f'<p><a href="{g["PROJECT"][lang][0][0]}/">{esc_(h["author_a"])}</a> · <a href="{g["PROJECT"][lang][1][0]}/">{esc_(h["ed_a"])}</a></p></div>')
     learn = (f'<section class="gh-area plain"><div class="wrap gh-two"><div><span class="gh-al">{esc_(h["lc_e"])}</span><h2>{esc_(h["lc_h"])}</h2><p>{esc_(h["lc_p"])}</p><div class="gh-res2 one">{lc}</div></div>{who}</div></section>')
-    body = hero + areas + dx + tx + mp + guides + nov + bl + edit + ppl + learn
+    # «Qué necesitas consultar»: accesos por tipo de contenido; los listados completos quedan en cada sección
+    NEED = {"es": ("Qué necesitas consultar", "Elige por dónde empezar", "Los listados completos están en cada sección y en «Todos los temas».", "Todos los temas →", "temas", "{n} temas →"),
+            "en": ("What do you need?", "Choose where to start", "The full lists are on each section page and in “All topics”.", "All topics →", "topics", "{n} topics →")}[lang]
+    NEED_S = {"es": {"preguntas-frecuentes": "Dudas y síntomas", "ginecologia": "Enfermedades ginecológicas", "obstetricia": "Embarazo, parto y posparto", "pruebas": "Pruebas", "tratamientos": "Tratamientos", "farmacos": "Fármacos", "guias": "Guías", "atencion-integral": "Prevención y cirugía"},
+              "en": {"preguntas-frecuentes": "Questions and symptoms", "ginecologia": "Gynaecological conditions", "obstetricia": "Pregnancy, birth and after", "pruebas": "Tests", "tratamientos": "Treatments", "farmacos": "Drugs", "guias": "Guidelines", "atencion-integral": "Prevention and surgery"}}[lang]
+    SD = {s[0]: s[3] for s in g["SECTIONS"][lang]}
+    def short(t, n=150):
+        return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    nc = "".join(f'<a class="card" href="{sec_of(k)}/"><span class="tag">{esc_(lab)}</span><h3>{esc_(S_TITLE[sec_of(k)])}</h3><p>{esc_(short(SD[sec_of(k)]))}</p><span class="more">{esc_(NEED[5].format(n=len(allsec.get(sec_of(k), []))))}</span></a>' for k, lab in NEED_S.items())
+    need = (f'<section class="wrap section" id="consultar"><div class="shead"><span class="eyebrow">{esc_(NEED[0])}</span><h2>{esc_(NEED[1])}</h2><p>{esc_(NEED[2])}</p></div>'
+            f'<div class="grid">{nc}</div><p><a href="{"temas" if es else "topics"}/">{esc_(NEED[3])}</a></p></section>')
+    FEAT = [("ginecologia", 9), ("ginecologia", 5), ("ginecologia", 43), ("ginecologia", 25), ("obstetricia", 18), ("obstetricia", 19), ("obstetricia", 41), ("salud-reproductiva", 25), ("salud-reproductiva", 15)]
+    fc = []
+    for ses_, num_ in FEAT:
+        u_, it_ = url_of(ses_, f"{num_:02d}")
+        if u_:
+            fc.append(f'<a class="card" href="{u_}"><span class="tag">{esc_(S_TITLE[sec_of(ses_)])}</span><h3>{esc_(it_["title"])}</h3><p>{esc_(short(it_["desc"], 130))}</p></a>')
+    FT = {"es": ("Temas destacados", "Lo más consultado"), "en": ("Featured topics", "Most consulted")}[lang]
+    feat = f'<section class="wrap section"><div class="shead"><span class="eyebrow">{esc_(FT[0])}</span><h2>{esc_(FT[1])}</h2></div><div class="grid">{"".join(fc)}</div></section>' if fc else ""
+    body = hero + need + feat + nov + bl + mp + ppl + edit + learn
     html_ = g["page"](lang, path, h["title"], h["desc"], body, full_title=True)
     g["write"](path, html_)
 

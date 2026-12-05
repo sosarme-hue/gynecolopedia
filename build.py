@@ -92,6 +92,7 @@ T = {
                disclaimer="Educational information with sources. It does not replace advice from your midwife, doctor or gynaecologist. For heavy bleeding, severe pain, high fever after birth or reduced baby movements, go to A&E or call emergency services.",
                posts="Latest posts", allposts="All posts", locale="en_GB"),
 }
+NET_CERCA = ("Medpedia", "Farmacos.ai", "Oncolopedia", "Hormonapedia", "Geneticapedia", "Enfermeria.si")
 NETWORK = [("Medpedia", "https://medpedia.net"), ("Medicapedia", "https://medicapedia.org"), ("Farmacos.ai", "https://farmacos.ai"), ("Oncolopedia", "https://oncolopedia.com"), ("Hormonapedia", "https://hormonapedia.com"), ("Geneticapedia", "https://geneticapedia.com"), ("Uronephropedia", "https://uronephropedia.com"), ("Epidemiopedia", "https://epidemiopedia.com"), ("Microbiolopedia", "https://microbiolopedia.com"), ("Rheumatopedia", "https://rheumatopedia.com"), ("Gastroenteropedia", "https://gastroenteropedia.com"), ("Pulmonopedia", "https://pulmonopedia.com"), ("Cardiolopedia", "https://cardiolopedia.com"), ("Neurolopedia", "https://neurolopedia.com"),
            ("Psycholopedia", "https://psycholopedia.com"), ("Enfermeria.si", "https://enfermeria.si"), ("Enciclopedias.si", "https://enciclopedias.si")]
 MONTHS = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
@@ -203,7 +204,7 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
     if lang == "en" and not sections_links:
         sections_links = "".join(f'<a href="{r}{es[0]}/" hreflang="es">{esc(en[1])} <small>(ES)</small></a>' for es, en in zip(SECTIONS["es"], SECTIONS["en"])) + "".join(f'<a href="{r}{es}/" hreflang="es">{esc(n)} <small>(ES)</small></a>' for (es, _), (_, n) in zip(EXTRA["es"], EXTRA["en"]))
     proj_links = "".join(f'<a href="{base}{u}/">{esc(n)}</a>' for u, n in PROJECT[lang])
-    net_links = "".join(f'<a href="{u}" rel="noopener">{n}</a>' for n, u in NETWORK)
+    net_links = "".join(f'<a href="{u}" rel="noopener">{n}</a>' for n, u in NETWORK if n in NET_CERCA) + ('<a href="https://medpedia.net" rel="noopener">Toda la red →</a>' if lang == "es" else '<a href="https://medpedia.net" rel="noopener">The whole network →</a>')
     rss = f'<link rel="alternate" type="application/rss+xml" title="{NAME}" href="{base}blog/feed.xml">' if "blog" in avail(lang) else ""
     noindex = '<meta name="robots" content="noindex">' if path.endswith("404.html") or path in ("buscar/", "en/search/") else ""
     canon = "" if path.endswith("404.html") else f'<link rel="canonical" href="{url}">'
@@ -777,6 +778,18 @@ def main():
             tf.write(c)
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "examenes", "build_examen.py"), tf.name], check=True)
         os.unlink(tf.name)
+    import hashlib
+    LMF = os.path.join(ROOT, "tools", "lastmod.json")
+    LM = json.load(open(LMF)) if os.path.exists(LMF) else {}
+    def lastmod(u):
+        h = open(os.path.join(OUT, u, "index.html"), encoding="utf-8").read()
+        h = re.sub(r"<main.*?>|</main>", "", h)
+        m = re.search(r"<main[^>]*>(.*)</main>", open(os.path.join(OUT, u, "index.html"), encoding="utf-8").read(), re.S)
+        dig = hashlib.sha1((m.group(1) if m else h).encode()).hexdigest()
+        old = LM.get(u)
+        if not old or old[0] != dig:
+            LM[u] = [dig, TODAY]
+        return LM[u][1]
     urls = []
     for dp, dn, fn in os.walk(OUT):
         for f in fn:
@@ -786,7 +799,8 @@ def main():
                     urls.append(u_)
     urls.sort(key=lambda u: (u.startswith("en/"), u.count("/"), u))
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-        f"<url><loc>{SITE}{u}</loc><lastmod>{TODAY}</lastmod></url>\n" for u in urls) + "</urlset>\n"
+        f"<url><loc>{SITE}{u}</loc><lastmod>{lastmod(u)}</lastmod></url>\n" for u in urls) + "</urlset>\n"
+    json.dump(LM, open(LMF, "w"), indent=0, sort_keys=True)
     open(os.path.join(OUT, "sitemap.xml"), "w").write(sm)
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n")
     open(os.path.join(OUT, "5c2e9a71d4b84f0e8a3c6b19f27d40e1.txt"), "w").write("5c2e9a71d4b84f0e8a3c6b19f27d40e1")  # clave IndexNow
