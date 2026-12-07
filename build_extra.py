@@ -410,7 +410,7 @@ def blog_posts(lang, g):
             continue
         meta, body = g["read_md"](os.path.join(d, fn))
         meta.update(date=m.group(1), slug=m.group(2), body=body)
-        if meta.get("date") <= g["TODAY"] or os.environ.get("BLOG_FUTURO") == "1":
+        if meta.get("date") <= __import__("datetime").date.today().isoformat() or os.environ.get("BLOG_FUTURO") == "1":
             out.append(meta)
     return out
 

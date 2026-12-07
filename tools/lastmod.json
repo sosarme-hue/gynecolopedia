@@ -1,7 +1,7 @@
 {
 "": [
-"cd7fe3aeeba33a41434627aa844774e7dfc25896",
-"2026-12-05"
+"379cf36b06bf4bde554b0e8d66ce10e301dab354",
+"2026-12-07"
 ],
 "atencion-integral/": [
 "82f9a4fff7bcfc08f55cd3162879871d166aa710",
@@ -108,8 +108,8 @@
 "2026-12-05"
 ],
 "blog/": [
-"7263e5bea6ac6c54900654073f67fc5770ed9ffe",
-"2026-12-05"
+"472a20a1132f8bae6ab9e356dd6ed7236764044e",
+"2026-12-07"
 ],
 "blog/cinco-cambios-de-2026-en-ginecologia-y-obstetricia/": [
 "f66b09fef0049b672938b78042b95a57da5fecac",
@@ -118,6 +118,10 @@
 "blog/depresion-posparto-que-aporta-la-zuranolona/": [
 "f40d4bc7ea364c6648ece49cb9d00c87a8cec1ad",
 "2026-12-05"
+],
+"blog/mounjaro-y-la-pildora-que-cambia-con-la-tirzepatida/": [
+"cd93efc45715770e8ff5d4cd338a37c605e2eb38",
+"2026-12-07"
 ],
 "blog/paracetamol-en-el-embarazo-que-dicen-los-estudios/": [
 "28361a62b1d23ae10f3ab7c07f7e83d464c92846",
@@ -132,8 +136,8 @@
 "2026-12-05"
 ],
 "en/": [
-"9ce9520bfa24d36b6dfad826bb1b24187b0428e4",
-"2026-12-05"
+"807ea905f182f947a318eb54bd153711440f8c42",
+"2026-12-07"
 ],
 "en/about/": [
 "906a24acc282507589527e558b49f4bc5e6a8ae1",
@@ -176,12 +180,16 @@
 "2026-12-05"
 ],
 "en/blog/": [
-"4aee50f2cf18585b89dccbd6d71e340646f69cba",
-"2026-12-05"
+"220f9f84dad5a41425c24244d30bf8638926ade9",
+"2026-12-07"
 ],
 "en/blog/five-changes-in-2026-in-obstetrics-and-gynaecology/": [
 "f9cc4e3779071546a630bc24e76702a592a2f751",
 "2026-12-05"
+],
+"en/blog/mounjaro-and-the-pill-what-changes-with-tirzepatide/": [
+"839b4bfea84af694e3986db4f3103e75008b56a7",
+"2026-12-07"
 ],
 "en/blog/paracetamol-in-pregnancy-what-the-studies-say/": [
 "e9165fee9a199d03648af7c1f5fdd4f32ed69a43",

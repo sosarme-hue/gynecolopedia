@@ -12,7 +12,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
 OUT = os.path.join(ROOT, "dist")
 SITE = "https://gynecolopedia.com/"
-TODAY = __import__("datetime").date.today().isoformat()  # fecha de la generación: publica las entradas del blog con fecha de hoy o anterior
+TODAY = "2026-12-05"
 MAIL = "partenopides@gmail.com"
 V = "4"
 NAME = "Gynecolopedia"
@@ -788,7 +788,7 @@ def main():
         dig = hashlib.sha1((m.group(1) if m else h).encode()).hexdigest()
         old = LM.get(u)
         if not old or old[0] != dig:
-            LM[u] = [dig, TODAY]
+            LM[u] = [dig, __import__("datetime").date.today().isoformat()]
         return LM[u][1]
     urls = []
     for dp, dn, fn in os.walk(OUT):
