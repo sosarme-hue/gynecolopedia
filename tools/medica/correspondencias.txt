@@ -1,0 +1,90 @@
+ginecologia/sangrado-uterino-anormal hemorragia-uterina-disfuncional
+ginecologia/sangrado-menstrual-abundante hemorragia-uterina-disfuncional trastorno-menstrual
+ginecologia/amenorrea amenorrea
+ginecologia/dismenorrea dismenorrea
+ginecologia/insuficiencia-ovarica-prematura fallo-ovarico-prematuro
+ginecologia/trastorno-disforico-premenstrual trastorno-disforico-premenstrual
+ginecologia/endometriosis endometriosis endometrioma
+ginecologia/adenomiosis adenomiosis
+ginecologia/miomas-uterinos mioma-uterino leiomioma
+ginecologia/polipos-endometriales polipos-endometriales
+ginecologia/quistes-ovaricos quiste-ovarico
+ginecologia/torsion-anexial torsion-ovarica
+ginecologia/malformaciones-mullerianas malformacion-uterina sindrome-de-rokitansky-kuster-hauser septo-uterino
+ginecologia/candidiasis-vulvovaginal candidiasis-vaginal
+ginecologia/vaginosis-bacteriana vaginosis-bacteriana
+ginecologia/tricomoniasis tricomoniasis
+ginecologia/enfermedad-inflamatoria-pelvica enfermedad-pelvica-inflamatoria absceso-tuboovarico
+ginecologia/infeccion-por-vph virus-del-papiloma-humano
+ginecologia/liquen-escleroso-vulvar liquen-escleroso
+ginecologia/vulvodinia vulvodinia
+ginecologia/quiste-y-absceso-de-bartolino bartolinitis
+ginecologia/cribado-del-cancer-de-cuello-uterino cancer-cervical
+ginecologia/lesiones-intraepiteliales-cervicales neoplasia-cervical-intraepitelial
+ginecologia/cancer-de-cuello-uterino cancer-cervical
+ginecologia/hiperplasia-endometrial hiperplasia-endometrial
+ginecologia/cancer-de-endometrio cancer-de-endometrio
+ginecologia/cancer-de-ovario-y-trompa cancer-de-ovario cancer-de-trompa-de-falopio
+ginecologia/cancer-de-vulva-y-vagina cancer-vulvar cancer-de-vagina
+ginecologia/prolapso-de-organos-pelvicos prolapso-genital prolapso-uterino
+ginecologia/incontinencia-urinaria-de-esfuerzo incontinencia-urinaria
+ginecologia/vejiga-hiperactiva sindrome-de-vejiga-hiperactiva
+ginecologia/incontinencia-urinaria-mixta incontinencia-urinaria
+ginecologia/disfuncion-del-suelo-pelvico disfuncion-del-piso-pelvico
+ginecologia/fistulas-urogenitales fistula-obstetrica fistula-rectovaginal
+ginecologia/dolor-vesical cistitis-intersticial
+ginecologia/sindrome-genitourinario-de-la-menopausia vaginitis-atrofica
+ginecologia/salud-osea-tras-la-menopausia osteoporosis
+ginecologia/dispareunia dispareunia
+ginecologia/salud-sexual-y-deseo disfuncion-sexual
+ginecologia/cancer-de-mama cancer-de-mama
+ginecologia/cribado-del-cancer-de-mama cancer-de-mama
+ginecologia/bultos-benignos-de-mama-y-fibroadenoma fibroadenoma quiste-mamario
+ginecologia/secrecion-por-el-pezon secrecion-del-pezon galactorrea
+ginecologia/sarcomas-uterinos sarcoma-uterino
+ginecologia/tumores-borderline-de-ovario cancer-epitelial-del-ovario
+ginecologia/sindrome-de-lynch-y-cancer-de-endometrio sindrome-de-lynch cancer-de-endometrio
+ginecologia/hiperprolactinemia hiperprolactinemia
+ginecologia/hirsutismo hirsutismo hiperandrogenismo
+ginecologia/clamidia infeccion-por-clamidia
+ginecologia/gonorrea gonorrea
+ginecologia/sifilis sifilis
+ginecologia/herpes-genital herpes-genital
+ginecologia/infeccion-urinaria-en-la-mujer infeccion-urinaria cistitis
+obstetricia/cribado-de-aneuploidias aneuploidia
+obstetricia/anomalias-congenitas malformacion-congenita
+obstetricia/restriccion-del-crecimiento-fetal restriccion-del-crecimiento-intrauterino
+obstetricia/infecciones-congenitas infeccion-congenita-por-citomegalovirus toxoplasmosis sindrome-de-rubeola-congenita sifilis-congenita
+obstetricia/hipertension-gestacional hipertension-gestacional
+obstetricia/preeclampsia-y-eclampsia preeclampsia eclampsia
+obstetricia/diabetes-gestacional diabetes-mellitus-gestacional
+obstetricia/hiperemesis-gravidica hiperemesis-gravidica
+obstetricia/colestasis-intrahepatica-del-embarazo colestasis-del-embarazo
+obstetricia/anemia-en-el-embarazo anemia-ferropenica
+obstetricia/enfermedad-tromboembolica-en-el-embarazo trombosis-venosa trombosis-pulmonar
+obstetricia/perdida-gestacional-temprana aborto-espontaneo sangrado-en-la-etapa-inicial-del-embarazo
+obstetricia/embarazo-ectopico embarazo-ectopico
+obstetricia/enfermedad-trofoblastica-gestacional enfermedad-trofoblastica-gestacional mola-hidatiforme coriocarcinoma
+obstetricia/placenta-previa placenta-previa
+obstetricia/espectro-de-acretismo-placentario placenta-acreta
+obstetricia/desprendimiento-de-placenta desprendimiento-prematuro-de-placenta
+obstetricia/rotura-prematura-de-membranas ruptura-prematura-de-membrana corioamnionitis
+obstetricia/amenaza-de-parto-prematuro parto-pretermino incompetencia-cervical
+obstetricia/distocia-de-progresion distocia distocia-de-hombros
+obstetricia/infeccion-puerperal-y-sepsis-materna infeccion-puerperal
+obstetricia/salud-mental-perinatal depresion-postparto psicosis-posparto
+obstetricia/seguimiento-posparto-de-complicaciones-del-embarazo complicaciones-del-embarazo
+obstetricia/estreptococo-del-grupo-b infeccion-por-estreptococo-del-grupo-b
+obstetricia/incompatibilidad-rh incompatibilidad-rh
+obstetricia/tiroides-y-embarazo hipotiroidismo hipertiroidismo
+obstetricia/presentacion-de-nalgas-y-version-externa parto-de-nalgas
+obstetricia/muerte-fetal-anteparto muerte-fetal
+obstetricia/mortalidad-materna muerte-materna
+obstetricia/embarazo-multiple
+salud-reproductiva/estudio-de-infertilidad infertilidad
+salud-reproductiva/factor-masculino-y-coordinacion-con-andrologia infertilidad-masculina
+salud-reproductiva/perdida-gestacional-recurrente aborto-recurrente
+salud-reproductiva/sindrome-de-hiperestimulacion-ovarica sindrome-de-hiperestimulacion-ovarico
+salud-reproductiva/fertilidad-y-endometriosis endometriosis infertilidad
+salud-reproductiva/infertilidad-cuando-consultar infertilidad
+salud-reproductiva/anticoncepcion-y-riesgo-de-trombosis trombosis-venosa
