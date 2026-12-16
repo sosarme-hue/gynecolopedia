@@ -36,4 +36,4 @@ Separamos lo que está demostrado de lo que se está investigando y de lo que es
 
 ## Correcciones
 
-Si ves un error, escríbenos a [partenopides@gmail.com](mailto:partenopides@gmail.com). Corregimos y actualizamos la fecha de la ficha.
+Si ves un error, escríbenos a [info@medpedia.net](mailto:info@medpedia.net). Corregimos y actualizamos la fecha de la ficha.

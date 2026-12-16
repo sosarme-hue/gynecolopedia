@@ -13,7 +13,7 @@ SRC = os.path.join(ROOT, "src")
 OUT = os.path.join(ROOT, "dist")
 SITE = "https://gynecolopedia.com/"
 TODAY = "2026-12-05"
-MAIL = "partenopides@gmail.com"
+MAIL = "info@medpedia.net"
 V = "5"
 NAME = "Gynecolopedia"
 
